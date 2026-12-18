@@ -3,53 +3,65 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Station Cinema - What's On</title>
+<title>The Station Cinema - What's On</title>
 <style>
-  :root { --bg:#fafaf7; --card:#fff; --ink:#1c1c1a; --muted:#6b6b66; --line:#e4e2da; --accent:#a4262c; --chip:#f1efe8; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#141413; --card:#1f1f1d; --ink:#f0eee6; --muted:#9a988f; --line:#33322e; --accent:#e8737a; --chip:#2a2926; }
+  :root {
+    --bg:#560128; --card:rgba(0,0,0,.24); --gold:#d9b45a; --gold-soft:rgba(217,180,90,.35);
+    --cream:#f8efdd; --muted:#c9a9b4;
   }
   * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
-  main { max-width: 860px; margin: 0 auto; padding: 16px; }
-  h1 { font-size: 1.4rem; margin: 8px 0 2px; }
-  .sub { color: var(--muted); font-size: .85rem; margin-bottom: 14px; }
-  .days { display:flex; gap:8px; overflow-x:auto; padding-bottom:8px; margin-bottom:12px; scrollbar-width:thin; }
-  .days button { flex:none; border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:999px; padding:6px 14px; font:inherit; font-size:.9rem; cursor:pointer; }
-  .days button[aria-pressed="true"] { background:var(--accent); border-color:var(--accent); color:#fff; }
-  .row { display:grid; grid-template-columns: 84px 1fr; gap:14px; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px; margin-bottom:10px; }
-  .poster { width:84px; aspect-ratio: 2/3; object-fit:cover; border-radius:6px; background:var(--chip); }
-  .title { font-weight:600; font-size:1.05rem; margin:0 0 4px; }
-  .title a { color:inherit; text-decoration:none; }
-  .title a:hover { text-decoration:underline; }
-  .meta { display:flex; gap:8px; align-items:center; color:var(--muted); font-size:.85rem; margin-bottom:8px; }
-  .badge { border:1px solid var(--muted); border-radius:4px; padding:0 6px; font-size:.75rem; font-weight:600; }
-  .times { display:flex; flex-wrap:wrap; gap:6px; }
-  .t { background:var(--chip); border:1px solid var(--line); color:var(--ink); border-radius:8px; padding:4px 10px; font-size:.95rem; text-decoration:none; font-variant-numeric: tabular-nums; }
-  a.t:hover { border-color:var(--accent); }
-  .t.past { opacity:.4; text-decoration: line-through; }
-  .note { padding:14px; border:1px dashed var(--line); border-radius:12px; color:var(--muted); }
-  .warn { background:#fff4d6; color:#5a4300; border:1px solid #e6c866; border-radius:8px; padding:8px 12px; margin-bottom:12px; font-size:.9rem; }
-  @media (min-width: 640px) {
-    .row { grid-template-columns: 84px 1fr 120px; align-items:start; }
-    .dur { text-align:right; color:var(--muted); font-size:.9rem; }
-    .meta .dur-inline { display:none; }
+  html, body { height:100%; margin:0; overflow:hidden; cursor:none; }
+  body {
+    background: radial-gradient(ellipse at 50% 0%, #6b0a37 0%, var(--bg) 60%, #430120 100%);
+    color:var(--cream); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    display:flex; flex-direction:column; padding:2.2vh 2.2vw 1.6vh; gap:1.8vh;
   }
-  @media (max-width: 639px) { .dur { display:none; } }
+  header { flex:none; height:12.5vh; display:flex; align-items:center; justify-content:space-between;
+    border-bottom:2px solid var(--gold-soft); padding-bottom:1.4vh; }
+  #logoWrap { height:100%; aspect-ratio: 2.05; overflow:hidden; display:flex; align-items:center; }
+  #logo { width:100%; height:100%; object-fit:cover; display:block; mix-blend-mode:lighten; }
+  #logoText { font-family: Georgia, "Times New Roman", serif; font-style:italic; font-size:5vh; color:var(--gold); }
+  .day { text-align:center; }
+  #dayLabel { font-family: Georgia, "Times New Roman", serif; font-size:6vh; line-height:1; color:var(--gold); letter-spacing:.04em; text-transform:uppercase; }
+  #dateFull { font-size:2.6vh; color:var(--cream); margin-top:.8vh; opacity:.9; }
+  #clock { font-size:6vh; font-variant-numeric: tabular-nums; color:var(--cream); min-width:22vh; text-align:right; font-weight:300; }
+
+  main { flex:1; min-height:0; display:grid; gap:1.6vh 1.4vw;
+    grid-template-columns: repeat(var(--cols,3), minmax(0,1fr));
+    grid-template-rows: repeat(var(--rows,2), minmax(0,1fr)); font-size: var(--fs, 3vh); }
+  .card { display:flex; gap:1.2vw; min-height:0; min-width:0; padding:1.2vh 1vw;
+    background:var(--card); border:1px solid var(--gold-soft); border-radius:1.2vh; }
+  .pw { flex:none; height:100%; aspect-ratio: 2/3; border-radius:.7vh; overflow:hidden; background:rgba(255,255,255,.06); }
+  .pw img { width:100%; height:100%; object-fit:cover; display:block; }
+  .info { flex:1; min-width:0; display:flex; flex-direction:column; justify-content:center; gap:.5em; }
+  .title { font-family: Georgia, "Times New Roman", serif; font-weight:700; font-size:1em; line-height:1.12; color:var(--cream);
+    display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+  .meta { display:flex; align-items:center; gap:.6em; font-size:.62em; color:var(--muted); }
+  .badge { border:.12em solid var(--gold); color:var(--gold); border-radius:.3em; padding:0 .45em; font-weight:700; }
+  .times { display:flex; flex-wrap:wrap; gap:.4em; }
+  .t { font-size:.78em; font-variant-numeric: tabular-nums; border:.1em solid var(--gold); color:var(--gold);
+    border-radius:.45em; padding:.05em .5em; font-weight:600; }
+  .t.past { opacity:.3; text-decoration:line-through; }
+  .empty { grid-column:1 / -1; grid-row:1 / -1; display:flex; align-items:center; justify-content:center;
+    font-family: Georgia, serif; font-size:4vh; color:var(--muted); text-align:center; padding:4vw; }
+  footer { flex:none; font-size:1.5vh; color:var(--muted); text-align:right; opacity:.8; height:2vh; }
+  footer.stale { color:#ff9c9c; opacity:1; }
 </style>
 </head>
 <body>
-<main>
-  <h1>Station Cinema, Richmond</h1>
-  <div class="sub" id="updated">Loading...</div>
-  <div id="warn"></div>
-  <div class="days" id="days" role="group" aria-label="Choose a day"></div>
-  <div id="list"></div>
-</main>
+<header>
+  <div id="logoWrap"><img id="logo" alt="The Station Cinema"></div>
+  <div class="day"><div id="dayLabel"></div><div id="dateFull"></div></div>
+  <div id="clock"></div>
+</header>
+<main id="grid"></main>
+<footer id="foot"></footer>
 
 <script>
 (function () {
   var TZ = "Europe/London";
+  var LOGOS = ["logo.jpg", "logo.jpeg", "logo.png", "IMG_1408.jpeg"];
+  var data = null, lastKey = "";
 
   function londonNow() {
     var f = new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit",
@@ -64,103 +76,132 @@
     if (text != null) n.textContent = text;
     return n;
   }
-  function dayLabel(iso, today) {
-    if (iso === today) return "Today";
-    return new Date(iso + "T12:00:00Z").toLocaleDateString("en-GB",
-      { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" });
+  function addDays(iso, n) {
+    var d = new Date(iso + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + n);
+    return d.toISOString().slice(0, 10);
   }
   function fmtRuntime(m) {
     if (!m) return "";
     var h = Math.floor(m / 60), r = m % 60;
-    return (h ? h + "h " : "") + (r ? r + "m" : (h ? "" : m + "m"));
+    return (h ? h + "h" : "") + (r ? (h ? " " : "") + r + "m" : "");
+  }
+  function layout(n) {
+    if (n <= 1) return [1, 1, 5.2];
+    if (n === 2) return [2, 1, 4.4];
+    if (n <= 4) return [2, 2, 3.3];
+    if (n <= 6) return [3, 2, 3.0];
+    if (n <= 9) return [3, 3, 2.3];
+    var rows = Math.ceil(n / 4);
+    return [4, rows, rows <= 3 ? 2.2 : 1.8];
   }
 
-  var data, now = londonNow(), selected = null;
+  // Choose which day to show: today while films remain, otherwise the next day with films.
+  function pick(now) {
+    var days = (data.days || []).filter(function (d) { return d.date >= now.date; });
+    for (var i = 0; i < days.length; i++) {
+      var d = days[i], films = d.films;
+      if (d.date === now.date) {
+        films = films.filter(function (f) {
+          return f.times.some(function (t) { return t.time >= now.time; }) || !f.times.length;
+        });
+      }
+      if (films.length) return { date: d.date, films: films };
+    }
+    return null;
+  }
 
   function render() {
-    var daysEl = document.getElementById("days"), listEl = document.getElementById("list");
-    daysEl.textContent = "";
-    listEl.textContent = "";
-    var days = (data.days || []).filter(function (d) { return d.date >= now.date; });
-    if (!days.length) {
-      listEl.appendChild(el("div", "note", "No upcoming screenings found. The listing refreshes automatically each morning."));
+    var now = londonNow();
+    document.getElementById("clock").textContent = now.time;
+    if (!data) return;
+    var day = pick(now);
+    var key = now.date + "|" + now.time + "|" + (day ? day.date + day.films.length : "none") + "|" + data.generated;
+    if (key === lastKey) return;
+    lastKey = key;
+
+    var grid = document.getElementById("grid");
+    grid.textContent = "";
+    var label = document.getElementById("dayLabel"), full = document.getElementById("dateFull");
+
+    if (!day) {
+      label.textContent = ""; full.textContent = "";
+      grid.appendChild(el("div", "empty", data.generated ? "No upcoming screenings listed." : "Waiting for the first listings update."));
       return;
     }
-    if (!selected || !days.some(function (d) { return d.date === selected; })) selected = days[0].date;
+    var isToday = day.date === now.date;
+    var dt = new Date(day.date + "T12:00:00Z");
+    label.textContent = isToday ? "Today" : (day.date === addDays(now.date, 1) ? "Tomorrow" : dt.toLocaleDateString("en-GB", { weekday: "long", timeZone: "UTC" }));
+    full.textContent = dt.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" });
 
-    days.forEach(function (d) {
-      var b = el("button", null, dayLabel(d.date, now.date));
-      b.type = "button";
-      b.setAttribute("aria-pressed", d.date === selected ? "true" : "false");
-      b.onclick = function () { selected = d.date; render(); };
-      daysEl.appendChild(b);
-    });
-
-    var day = days.filter(function (d) { return d.date === selected; })[0];
     var films = day.films.slice().sort(function (a, b) {
       var ta = a.times.length ? a.times[0].time : "99:99", tb = b.times.length ? b.times[0].time : "99:99";
       return ta < tb ? -1 : ta > tb ? 1 : a.title.localeCompare(b.title);
     });
+    var L = layout(films.length);
+    grid.style.setProperty("--cols", L[0]);
+    grid.style.setProperty("--rows", L[1]);
+    grid.style.setProperty("--fs", L[2] + "vh");
 
     films.forEach(function (f) {
-      var row = el("div", "row");
-      var img = el("img", "poster");
-      img.alt = f.title + " poster";
-      img.loading = "lazy";
-      img.referrerPolicy = "no-referrer";
+      var card = el("div", "card");
+      var pw = el("div", "pw");
+      var img = el("img");
+      img.alt = f.title; img.referrerPolicy = "no-referrer";
       if (f.poster) img.src = f.poster;
-      img.onerror = function () { img.removeAttribute("src"); };
-      row.appendChild(img);
+      img.onerror = function () { img.style.display = "none"; };
+      pw.appendChild(img); card.appendChild(pw);
 
-      var mid = el("div");
-      var h = el("h2", "title");
-      var link = el("a", null, f.title);
-      link.href = f.url; link.target = "_blank"; link.rel = "noopener";
-      h.appendChild(link);
-      mid.appendChild(h);
-
+      var info = el("div", "info");
+      info.appendChild(el("div", "title", f.title));
       var meta = el("div", "meta");
       if (f.rating) meta.appendChild(el("span", "badge", f.rating));
-      if (f.runtime) meta.appendChild(el("span", "dur-inline", fmtRuntime(f.runtime)));
-      mid.appendChild(meta);
-
+      if (f.runtime) meta.appendChild(el("span", null, fmtRuntime(f.runtime)));
+      info.appendChild(meta);
       var times = el("div", "times");
       f.times.forEach(function (t) {
-        var past = day.date === now.date && t.time < now.time;
-        var chip;
-        if (t.url) { chip = el("a", "t", t.time); chip.href = t.url; chip.target = "_blank"; chip.rel = "noopener"; }
-        else chip = el("span", "t", t.time);
-        if (past) chip.className += " past";
-        times.appendChild(chip);
+        var c = el("span", "t" + (isToday && t.time < now.time ? " past" : ""), t.time);
+        times.appendChild(c);
       });
-      mid.appendChild(times);
-      row.appendChild(mid);
-
-      row.appendChild(el("div", "dur", f.runtime ? fmtRuntime(f.runtime) + " (" + f.runtime + " min)" : ""));
-      listEl.appendChild(row);
+      info.appendChild(times);
+      card.appendChild(info);
+      grid.appendChild(card);
     });
+
+    var foot = document.getElementById("foot");
+    if (data.generated) {
+      var gen = new Date(data.generated);
+      foot.textContent = "Listings updated " + gen.toLocaleString("en-GB", { timeZone: TZ, day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+      foot.className = (Date.now() - gen.getTime() > 3 * 86400000) ? "stale" : "";
+      if (foot.className) foot.textContent += " - listings may be out of date";
+    }
   }
 
-  fetch("films.json?v=" + Date.now())
-    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(function (j) {
-      data = j;
-      var u = document.getElementById("updated");
-      if (j.generated) {
-        var gen = new Date(j.generated);
-        u.textContent = "Listings updated " + gen.toLocaleString("en-GB", { timeZone: TZ, day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
-        if (Date.now() - gen.getTime() > 3 * 86400000) {
-          var w = el("div", "warn", "These listings are more than 3 days old - the daily update may have failed.");
-          document.getElementById("warn").appendChild(w);
-        }
-      } else {
-        u.textContent = "No listings yet - run the update workflow once (see README).";
-      }
-      render();
-    })
-    .catch(function () {
-      document.getElementById("updated").textContent = "Could not load listings.";
-    });
+  function load() {
+    fetch("films.json?v=" + Date.now())
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (j) { data = j; lastKey = ""; render(); })
+      .catch(function () { /* keep showing the last good data */ });
+  }
+
+  // Logo: try each candidate file name; fall back to text.
+  (function () {
+    var img = document.getElementById("logo"), i = 0;
+    img.onerror = function () {
+      i++;
+      if (i < LOGOS.length) { img.src = LOGOS[i]; return; }
+      var wrap = document.getElementById("logoWrap");
+      wrap.textContent = "";
+      wrap.appendChild(el("div", null, "")).id = "logoText";
+      document.getElementById("logoText").textContent = "The Station Cinema";
+      wrap.style.aspectRatio = "auto";
+    };
+    img.src = LOGOS[0];
+  })();
+
+  document.getElementById("clock").textContent = londonNow().time;
+  load();
+  setInterval(render, 15000);        // clock, fading past times, rolling to the next day
+  setInterval(load, 30 * 60 * 1000); // re-read films.json every 30 minutes
 })();
 </script>
 </body>
