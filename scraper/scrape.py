@@ -11,6 +11,7 @@ import json
 import re
 import sys
 import urllib.request
+from collections import Counter
 from datetime import date, datetime, timedelta, timezone
 from html.parser import HTMLParser
 from urllib.parse import urljoin
@@ -37,6 +38,8 @@ TAB_FIND_RE = re.compile(
     re.I,
 )
 HEADINGS = {"h1", "h2", "h3", "h4"}
+VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta",
+        "param", "source", "track", "wbr"}
 
 
 def fetch(url):
@@ -77,9 +80,14 @@ class Page(HTMLParser):
         self.a_href = None
         self.skip = 0
         self.want_rt = False
+        self.stack = []  # open elements as (tag, unique id), used to find day containers
+        self.n = 0
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
+        if tag not in VOID:
+            self.n += 1
+            self.stack.append((tag, self.n))
         if tag in ("script", "style"):
             self.skip += 1
         elif tag == "a":
@@ -116,10 +124,16 @@ class Page(HTMLParser):
                     "rating": "",
                     "runtime": None,
                     "times": [],
+                    "path": tuple(i for _, i in self.stack),
                 }
                 self.poster = None
                 self.want_rt = False
                 self.films.append(self.cur)
+        # close the matching open element (tolerates sloppy HTML)
+        for k in range(len(self.stack) - 1, -1, -1):
+            if self.stack[k][0] == tag:
+                del self.stack[k:]
+                break
 
     def handle_data(self, data):
         if self.skip:
@@ -180,22 +194,27 @@ def parse_tabs(labels, today):
     return dates
 
 
+def common_len(a, b):
+    n = 0
+    for x, y in zip(a, b):
+        if x != y:
+            break
+        n += 1
+    return n
+
+
 def split_days(films):
-    """The page lists each day's films alphabetically, so a title that sorts
-    at or before the previous one (or repeats within a day) starts a new day."""
-    groups, prev = [], None
-    for f in films:
-        key = f["title"].casefold()
-        new_day = (
-            prev is None
-            or key <= prev
-            or any(g["id"] == f["id"] for g in groups[-1])
-        )
-        if new_day:
+    """Group films by day using the page structure. Two films from the same day
+    share the same day container, so they have the deepest shared ancestry;
+    a shallower overlap means the next film belongs to a different day."""
+    lcas = [common_len(films[i]["path"], films[i + 1]["path"]) for i in range(len(films) - 1)]
+    top = max(lcas) if lcas else 0
+    groups = [[films[0]]]
+    for f, l in zip(films[1:], lcas):
+        if l < top:
             groups.append([])
         groups[-1].append(f)
-        prev = key
-    return groups
+    return groups, lcas
 
 
 def build(html, today):
@@ -218,12 +237,13 @@ def build(html, today):
     if not labels:
         raise ValueError("No date tabs found. Text before first film: " + repr(p.pre_texts[-40:])[:900])
     dates = parse_tabs(labels, today)
-    groups = split_days(p.films)
+    groups, lcas = split_days(p.films)
     if len(groups) != len(dates):
         raise ValueError(
             f"Found {len(groups)} day-groups of films but {len(dates)} date tabs; "
             f"cannot safely assign dates. Tabs: {labels[:6]}... "
-            f"Films per group: {[len(g) for g in groups]}"
+            f"Films per group: {[len(g) for g in groups]} "
+            f"Overlap depths: {sorted(Counter(lcas).items())}"
         )
 
     days = []
@@ -231,6 +251,7 @@ def build(html, today):
         out = []
         for f in films:
             f = dict(f)
+            f.pop("path", None)
             f["times"] = sorted(f["times"], key=lambda t: t["time"])
             out.append(f)
         days.append({"date": d.isoformat(), "films": out})
