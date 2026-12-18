@@ -29,8 +29,13 @@ TAB_RE = re.compile(
     re.I,
 )
 TIME_RE = re.compile(r"^(\d{1,2}):(\d{2})$")
-RUNTIME_RE = re.compile(r"Running time:\s*(\d+)\s*min", re.I)
-EVENT_RE = re.compile(r"/event/(\d+)")
+MINS_RE = re.compile(r"(\d+)\s*min", re.I)
+EVENT_RE = re.compile(r"event/(\d+)")  # real links are relative: href="event/105952"
+TAB_FIND_RE = re.compile(
+    r"\b(Today|Tomorrow|(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)\w* \d{1,2} "
+    r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\w*)\b",
+    re.I,
+)
 HEADINGS = {"h1", "h2", "h3", "h4"}
 
 
@@ -71,6 +76,7 @@ class Page(HTMLParser):
         self.title_href = None
         self.a_href = None
         self.skip = 0
+        self.want_rt = False
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -112,6 +118,7 @@ class Page(HTMLParser):
                     "times": [],
                 }
                 self.poster = None
+                self.want_rt = False
                 self.films.append(self.cur)
 
     def handle_data(self, data):
@@ -126,10 +133,19 @@ class Page(HTMLParser):
         if self.cur is None:
             self.pre_texts.append(t)
             return
-        m = RUNTIME_RE.search(t)
-        if m:
-            self.cur["runtime"] = int(m.group(1))
+        if "running time" in t.lower():
+            m = MINS_RE.search(t)
+            if m:
+                self.cur["runtime"] = int(m.group(1))
+            else:
+                self.want_rt = True  # the number is in the next text node
             return
+        if self.want_rt:
+            m = MINS_RE.search(t)
+            if m:
+                self.cur["runtime"] = int(m.group(1))
+                self.want_rt = False
+                return
         m = TIME_RE.match(t)
         if m:
             href = self.a_href or ""
@@ -189,16 +205,25 @@ def build(html, today):
     if not p.films:
         raise ValueError("No films found - the page layout may have changed.")
 
-    labels = [t for t in p.pre_texts if TAB_RE.match(t)]
+    # Day tabs: scan the text before the first film (tolerates labels split across tags).
+    joined = " ".join(p.pre_texts)
+    labels = [re.sub(r"\s+", " ", m.group(1)).strip() for m in TAB_FIND_RE.finditer(joined)]
+    labels = [  # normalise e.g. "Sunday 20 December" -> "Sun 20 Dec"
+        l if l.lower() in ("today", "tomorrow") else re.sub(r"^(\w{3})\w* (\d{1,2}) (\w{3})\w*$", r"\1 \2 \3", l)
+        for l in labels
+    ]
     half = len(labels) // 2
     if labels and len(labels) % 2 == 0 and labels[:half] == labels[half:]:
         labels = labels[:half]  # tab list duplicated (e.g. mobile + desktop)
+    if not labels:
+        raise ValueError("No date tabs found. Text before first film: " + repr(p.pre_texts[-40:])[:900])
     dates = parse_tabs(labels, today)
     groups = split_days(p.films)
     if len(groups) != len(dates):
         raise ValueError(
             f"Found {len(groups)} day-groups of films but {len(dates)} date tabs; "
-            "cannot safely assign dates."
+            f"cannot safely assign dates. Tabs: {labels[:6]}... "
+            f"Films per group: {[len(g) for g in groups]}"
         )
 
     days = []
