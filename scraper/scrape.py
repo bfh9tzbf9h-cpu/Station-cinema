@@ -1,5 +1,12 @@
 #!/usr/bin/env python3
-"""Scrape The Station Cinema "What's On" page into films.json (standard library only)."""
+"""Scrape The Station Cinema "What's On" page into films.json.
+
+Standard library only, so it runs anywhere with Python 3.9+.
+
+Usage:
+    python scraper/scrape.py              # fetch the live page
+    python scraper/scrape.py --file x.html  # parse a saved copy (for testing)
+"""
 import json
 import re
 import sys
@@ -30,13 +37,20 @@ HEADINGS = {"h1", "h2", "h3", "h4"}
 def fetch(url):
     req = urllib.request.Request(
         url,
-        headers={"User-Agent": "Mozilla/5.0 (compatible; PersonalListingsPage/1.0)"},
+        headers={
+            "User-Agent": (
+                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+            ),
+            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+            "Accept-Language": "en-GB,en;q=0.9",
+        },
     )
     with urllib.request.urlopen(req, timeout=30) as r:
         raw = r.read()
         charset = (r.headers.get_content_charset() or "cp1252").lower()
     if charset in ("iso-8859-1", "latin-1", "latin1"):
-        charset = "cp1252"
+        charset = "cp1252"  # superset; fixes curly quotes etc.
     try:
         return raw.decode(charset, errors="replace")
     except LookupError:
@@ -44,10 +58,12 @@ def fetch(url):
 
 
 class Page(HTMLParser):
+    """Walks the page in order and collects one record per film block."""
+
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.films = []
-        self.pre_texts = []
+        self.pre_texts = []  # visible text seen before the first film (day tabs live here)
         self.cur = None
         self.poster = None
         self.in_title = False
@@ -126,6 +142,7 @@ class Page(HTMLParser):
 
 
 def parse_tabs(labels, today):
+    """Turn ['Tomorrow', 'Sun 20 Dec', ...] into real dates."""
     dates, year, prev = [], today.year, today
     for lab in labels:
         low = lab.lower()
@@ -148,6 +165,8 @@ def parse_tabs(labels, today):
 
 
 def split_days(films):
+    """The page lists each day's films alphabetically, so a title that sorts
+    at or before the previous one (or repeats within a day) starts a new day."""
     groups, prev = [], None
     for f in films:
         key = f["title"].casefold()
@@ -173,7 +192,7 @@ def build(html, today):
     labels = [t for t in p.pre_texts if TAB_RE.match(t)]
     half = len(labels) // 2
     if labels and len(labels) % 2 == 0 and labels[:half] == labels[half:]:
-        labels = labels[:half]
+        labels = labels[:half]  # tab list duplicated (e.g. mobile + desktop)
     dates = parse_tabs(labels, today)
     groups = split_days(p.films)
     if len(groups) != len(dates):
@@ -197,6 +216,28 @@ def build(html, today):
     }
 
 
+def diagnose(html):
+    """Print a short description of what the server actually sent (for debugging)."""
+    flat = re.sub(r"\s+", " ", html)
+    title = re.search(r"<title[^>]*>(.*?)</title>", flat, re.I)
+    print("--- DIAGNOSTICS ---", file=sys.stderr)
+    print(f"length={len(html)} title={title.group(1)[:80] if title else None}", file=sys.stderr)
+    print(
+        f"count: /event/={flat.count('/event/')} 'Running time'={flat.count('Running time')} "
+        f"<h2={flat.lower().count('<h2')} perfCode={flat.count('perfCode')} "
+        f"customFilmImages={flat.count('customFilmImages')}",
+        file=sys.stderr,
+    )
+    i = flat.find("Running time")
+    if i < 0:
+        i = flat.find("/event/")
+    if i >= 0:
+        print("excerpt:", flat[max(0, i - 500): i + 300], file=sys.stderr)
+    else:
+        text = re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style).*?</\1>", " ", flat))
+        print("page text:", re.sub(r"\s+", " ", text)[:600], file=sys.stderr)
+
+
 def main():
     html = None
     try:
@@ -206,12 +247,13 @@ def main():
         else:
             html = fetch(URL)
         data = build(html, datetime.now(LONDON).date())
-    except Exception as e:
+    except Exception as e:  # fail loudly; never overwrite good data with bad
         print(f"ERROR: {e}", file=sys.stderr)
         if html:
             with open(DEBUG_OUT, "w", encoding="utf-8") as fh:
                 fh.write(html)
             print(f"Saved raw page to {DEBUG_OUT}", file=sys.stderr)
+            diagnose(html)
         sys.exit(1)
 
     with open(OUT, "w", encoding="utf-8") as fh:
