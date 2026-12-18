@@ -1,1 +1,1408 @@
-{"generated": null, "source": "https://www.stationcinema.com/whatson", "days": []}
+{
+ "generated": "2026-12-18T23:12:53+00:00",
+ "source": "https://www.stationcinema.com/whatson",
+ "days": [
+  {
+   "date": "2026-12-19",
+   "films": [
+    {
+     "id": "105952",
+     "title": "Avengers: Doomsday",
+     "url": "https://www.stationcinema.com/event/105952",
+     "poster": "https://www.stationcinema.com/customFilmImages/105952_0.jpg",
+     "rating": "12A",
+     "runtime": 151,
+     "times": [
+      {
+       "time": "13:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49002"
+      },
+      {
+       "time": "15:15",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48771"
+      },
+      {
+       "time": "19:15",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48772"
+      }
+     ]
+    },
+    {
+     "id": "113257",
+     "title": "EBENEZER",
+     "url": "https://www.stationcinema.com/event/113257",
+     "poster": "https://www.stationcinema.com/customFilmImages/113257_0.jpg",
+     "rating": "12A",
+     "runtime": 115,
+     "times": [
+      {
+       "time": "19:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49007"
+      }
+     ]
+    },
+    {
+     "id": "2578",
+     "title": "Elf",
+     "url": "https://www.stationcinema.com/event/2578",
+     "poster": "https://www.stationcinema.com/customFilmImages/2578_0.jpg",
+     "rating": "PG",
+     "runtime": 97,
+     "times": [
+      {
+       "time": "16:45",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49006"
+      }
+     ]
+    },
+    {
+     "id": "7323",
+     "title": "It's a Wonderful Life",
+     "url": "https://www.stationcinema.com/event/7323",
+     "poster": "https://www.stationcinema.com/customFilmImages/7323_0.jpg",
+     "rating": "U",
+     "runtime": 132,
+     "times": [
+      {
+       "time": "19:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49005"
+      }
+     ]
+    },
+    {
+     "id": "100429",
+     "title": "The Cat In The Hat",
+     "url": "https://www.stationcinema.com/event/100429",
+     "poster": "https://www.stationcinema.com/customFilmImages/100429_0.jpg",
+     "rating": "PG",
+     "runtime": 113,
+     "times": [
+      {
+       "time": "13:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49003"
+      }
+     ]
+    },
+    {
+     "id": "9001",
+     "title": "The Muppets Christmas Carol",
+     "url": "https://www.stationcinema.com/event/9001",
+     "poster": "https://www.stationcinema.com/customFilmImages/9001_0.jpg",
+     "rating": "U",
+     "runtime": 85,
+     "times": [
+      {
+       "time": "16:45",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49004"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "films": [
+    {
+     "id": "105952",
+     "title": "Avengers: Doomsday",
+     "url": "https://www.stationcinema.com/event/105952",
+     "poster": "https://www.stationcinema.com/customFilmImages/105952_0.jpg",
+     "rating": "12A",
+     "runtime": 151,
+     "times": [
+      {
+       "time": "13:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48774"
+      },
+      {
+       "time": "17:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48773"
+      }
+     ]
+    },
+    {
+     "id": "113257",
+     "title": "EBENEZER",
+     "url": "https://www.stationcinema.com/event/113257",
+     "poster": "https://www.stationcinema.com/customFilmImages/113257_0.jpg",
+     "rating": "12A",
+     "runtime": 115,
+     "times": [
+      {
+       "time": "17:45",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49010"
+      }
+     ]
+    },
+    {
+     "id": "110905",
+     "title": "RBO 26/27: The Nutcracker",
+     "url": "https://www.stationcinema.com/event/110905",
+     "poster": "https://www.stationcinema.com/filmimages/small/110905.jpg",
+     "rating": "LIVE",
+     "runtime": 140,
+     "times": [
+      {
+       "time": "14:00",
+       "url": null
+      }
+     ]
+    },
+    {
+     "id": "100429",
+     "title": "The Cat In The Hat",
+     "url": "https://www.stationcinema.com/event/100429",
+     "poster": "https://www.stationcinema.com/customFilmImages/100429_0.jpg",
+     "rating": "PG",
+     "runtime": 113,
+     "times": [
+      {
+       "time": "14:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49009"
+      }
+     ]
+    },
+    {
+     "id": "4879",
+     "title": "White Christmas",
+     "url": "https://www.stationcinema.com/event/4879",
+     "poster": "https://www.stationcinema.com/customFilmImages/4879_0.jpg",
+     "rating": "U",
+     "runtime": 120,
+     "times": [
+      {
+       "time": "17:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49008"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "films": [
+    {
+     "id": "105952",
+     "title": "Avengers: Doomsday",
+     "url": "https://www.stationcinema.com/event/105952",
+     "poster": "https://www.stationcinema.com/customFilmImages/105952_0.jpg",
+     "rating": "12A",
+     "runtime": 151,
+     "times": [
+      {
+       "time": "13:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49016"
+      },
+      {
+       "time": "15:15",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48776"
+      },
+      {
+       "time": "19:15",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48775"
+      }
+     ]
+    },
+    {
+     "id": "114148",
+     "title": "Breakfast with Santa: The Snowman & Snowdog",
+     "url": "https://www.stationcinema.com/event/114148",
+     "poster": "https://www.stationcinema.com/customFilmImages/114148_0.jpg",
+     "rating": "U",
+     "runtime": 60,
+     "times": [
+      {
+       "time": "09:00",
+       "url": null
+      }
+     ]
+    },
+    {
+     "id": "113257",
+     "title": "EBENEZER",
+     "url": "https://www.stationcinema.com/event/113257",
+     "poster": "https://www.stationcinema.com/customFilmImages/113257_0.jpg",
+     "rating": "12A",
+     "runtime": 115,
+     "times": [
+      {
+       "time": "19:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49013"
+      }
+     ]
+    },
+    {
+     "id": "568",
+     "title": "Home Alone",
+     "url": "https://www.stationcinema.com/event/568",
+     "poster": "https://www.stationcinema.com/customFilmImages/568_0.jpg",
+     "rating": "PG",
+     "runtime": 103,
+     "times": [
+      {
+       "time": "16:45",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49017"
+      }
+     ]
+    },
+    {
+     "id": "2575",
+     "title": "Love Actually",
+     "url": "https://www.stationcinema.com/event/2575",
+     "poster": "https://www.stationcinema.com/customFilmImages/2575_0.jpg",
+     "rating": "15",
+     "runtime": 135,
+     "times": [
+      {
+       "time": "19:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49018"
+      }
+     ]
+    },
+    {
+     "id": "112582",
+     "title": "THE ANGRY BIRDS MOVIE 3",
+     "url": "https://www.stationcinema.com/event/112582",
+     "poster": "https://www.stationcinema.com/customFilmImages/112582_0.jpg",
+     "rating": "U",
+     "runtime": 98,
+     "times": [
+      {
+       "time": "12:45",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49015"
+      }
+     ]
+    },
+    {
+     "id": "100429",
+     "title": "The Cat In The Hat",
+     "url": "https://www.stationcinema.com/event/100429",
+     "poster": "https://www.stationcinema.com/customFilmImages/100429_0.jpg",
+     "rating": "PG",
+     "runtime": 113,
+     "times": [
+      {
+       "time": "13:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49011"
+      }
+     ]
+    },
+    {
+     "id": "9001",
+     "title": "The Muppets Christmas Carol",
+     "url": "https://www.stationcinema.com/event/9001",
+     "poster": "https://www.stationcinema.com/customFilmImages/9001_0.jpg",
+     "rating": "U",
+     "runtime": 85,
+     "times": [
+      {
+       "time": "16:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49012"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "films": [
+    {
+     "id": "105952",
+     "title": "Avengers: Doomsday",
+     "url": "https://www.stationcinema.com/event/105952",
+     "poster": "https://www.stationcinema.com/customFilmImages/105952_0.jpg",
+     "rating": "12A",
+     "runtime": 151,
+     "times": [
+      {
+       "time": "13:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49022"
+      },
+      {
+       "time": "15:15",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48778"
+      },
+      {
+       "time": "19:15",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48777"
+      }
+     ]
+    },
+    {
+     "id": "9017",
+     "title": "Die Hard",
+     "url": "https://www.stationcinema.com/event/9017",
+     "poster": "https://www.stationcinema.com/customFilmImages/9017_0.jpg",
+     "rating": "15",
+     "runtime": 125,
+     "times": [
+      {
+       "time": "19:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49024"
+      }
+     ]
+    },
+    {
+     "id": "113257",
+     "title": "EBENEZER",
+     "url": "https://www.stationcinema.com/event/113257",
+     "poster": "https://www.stationcinema.com/customFilmImages/113257_0.jpg",
+     "rating": "12A",
+     "runtime": 115,
+     "times": [
+      {
+       "time": "19:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49020"
+      }
+     ]
+    },
+    {
+     "id": "112582",
+     "title": "THE ANGRY BIRDS MOVIE 3",
+     "url": "https://www.stationcinema.com/event/112582",
+     "poster": "https://www.stationcinema.com/customFilmImages/112582_0.jpg",
+     "rating": "U",
+     "runtime": 98,
+     "times": [
+      {
+       "time": "12:45",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49021"
+      },
+      {
+       "time": "16:45",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49023"
+      }
+     ]
+    },
+    {
+     "id": "100429",
+     "title": "The Cat In The Hat",
+     "url": "https://www.stationcinema.com/event/100429",
+     "poster": "https://www.stationcinema.com/customFilmImages/100429_0.jpg",
+     "rating": "PG",
+     "runtime": 113,
+     "times": [
+      {
+       "time": "13:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49019"
+      }
+     ]
+    },
+    {
+     "id": "59350",
+     "title": "The Polar Express.",
+     "url": "https://www.stationcinema.com/event/59350",
+     "poster": "https://www.stationcinema.com/customFilmImages/59350_0.jpg",
+     "rating": "U",
+     "runtime": 100,
+     "times": [
+      {
+       "time": "16:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49034"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "films": [
+    {
+     "id": "105952",
+     "title": "Avengers: Doomsday",
+     "url": "https://www.stationcinema.com/event/105952",
+     "poster": "https://www.stationcinema.com/customFilmImages/105952_0.jpg",
+     "rating": "12A",
+     "runtime": 151,
+     "times": [
+      {
+       "time": "13:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49029"
+      },
+      {
+       "time": "15:15",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48780"
+      },
+      {
+       "time": "19:15",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48779"
+      }
+     ]
+    },
+    {
+     "id": "113257",
+     "title": "EBENEZER",
+     "url": "https://www.stationcinema.com/event/113257",
+     "poster": "https://www.stationcinema.com/customFilmImages/113257_0.jpg",
+     "rating": "12A",
+     "runtime": 115,
+     "times": [
+      {
+       "time": "19:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49028"
+      }
+     ]
+    },
+    {
+     "id": "568",
+     "title": "Home Alone",
+     "url": "https://www.stationcinema.com/event/568",
+     "poster": "https://www.stationcinema.com/customFilmImages/568_0.jpg",
+     "rating": "PG",
+     "runtime": 103,
+     "times": [
+      {
+       "time": "16:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49027"
+      }
+     ]
+    },
+    {
+     "id": "7323",
+     "title": "It's a Wonderful Life",
+     "url": "https://www.stationcinema.com/event/7323",
+     "poster": "https://www.stationcinema.com/customFilmImages/7323_0.jpg",
+     "rating": "U",
+     "runtime": 132,
+     "times": [
+      {
+       "time": "19:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49031"
+      }
+     ]
+    },
+    {
+     "id": "112582",
+     "title": "THE ANGRY BIRDS MOVIE 3",
+     "url": "https://www.stationcinema.com/event/112582",
+     "poster": "https://www.stationcinema.com/customFilmImages/112582_0.jpg",
+     "rating": "U",
+     "runtime": 98,
+     "times": [
+      {
+       "time": "12:45",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49026"
+      }
+     ]
+    },
+    {
+     "id": "100429",
+     "title": "The Cat In The Hat",
+     "url": "https://www.stationcinema.com/event/100429",
+     "poster": "https://www.stationcinema.com/customFilmImages/100429_0.jpg",
+     "rating": "PG",
+     "runtime": 113,
+     "times": [
+      {
+       "time": "13:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49025"
+      },
+      {
+       "time": "16:45",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49030"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "films": [
+    {
+     "id": "105952",
+     "title": "Avengers: Doomsday",
+     "url": "https://www.stationcinema.com/event/105952",
+     "poster": "https://www.stationcinema.com/customFilmImages/105952_0.jpg",
+     "rating": "12A",
+     "runtime": 151,
+     "times": [
+      {
+       "time": "11:15",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49032"
+      },
+      {
+       "time": "14:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48781"
+      }
+     ]
+    },
+    {
+     "id": "7323",
+     "title": "It's a Wonderful Life",
+     "url": "https://www.stationcinema.com/event/7323",
+     "poster": "https://www.stationcinema.com/customFilmImages/7323_0.jpg",
+     "rating": "U",
+     "runtime": 132,
+     "times": [
+      {
+       "time": "10:30",
+       "url": null
+      },
+      {
+       "time": "11:00",
+       "url": null
+      }
+     ]
+    },
+    {
+     "id": "112582",
+     "title": "THE ANGRY BIRDS MOVIE 3",
+     "url": "https://www.stationcinema.com/event/112582",
+     "poster": "https://www.stationcinema.com/customFilmImages/112582_0.jpg",
+     "rating": "U",
+     "runtime": 98,
+     "times": [
+      {
+       "time": "14:45",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49033"
+      }
+     ]
+    },
+    {
+     "id": "63475",
+     "title": "The Polar Express: Pyjama Party",
+     "url": "https://www.stationcinema.com/event/63475",
+     "poster": "https://www.stationcinema.com/customFilmImages/63475_0.jpg",
+     "rating": "U",
+     "runtime": 100,
+     "times": [
+      {
+       "time": "14:00",
+       "url": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "films": [
+    {
+     "id": "105952",
+     "title": "Avengers: Doomsday",
+     "url": "https://www.stationcinema.com/event/105952",
+     "poster": "https://www.stationcinema.com/customFilmImages/105952_0.jpg",
+     "rating": "12A",
+     "runtime": 151,
+     "times": [
+      {
+       "time": "11:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49077"
+      },
+      {
+       "time": "15:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49038"
+      },
+      {
+       "time": "18:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49037"
+      }
+     ]
+    },
+    {
+     "id": "105951",
+     "title": "Dune: Part Three",
+     "url": "https://www.stationcinema.com/event/105951",
+     "poster": "https://www.stationcinema.com/customFilmImages/105951_0.jpg",
+     "rating": "12A",
+     "runtime": 140,
+     "times": [
+      {
+       "time": "14:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49041"
+      },
+      {
+       "time": "18:15",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49035"
+      }
+     ]
+    },
+    {
+     "id": "112571",
+     "title": "Jumanji: Open World",
+     "url": "https://www.stationcinema.com/event/112571",
+     "poster": "https://www.stationcinema.com/filmimages/small/112571.jpg",
+     "rating": "12A",
+     "runtime": 120,
+     "times": [
+      {
+       "time": "11:15",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49043"
+      },
+      {
+       "time": "14:45",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49040"
+      },
+      {
+       "time": "18:45",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49036"
+      }
+     ]
+    },
+    {
+     "id": "112582",
+     "title": "THE ANGRY BIRDS MOVIE 3",
+     "url": "https://www.stationcinema.com/event/112582",
+     "poster": "https://www.stationcinema.com/customFilmImages/112582_0.jpg",
+     "rating": "U",
+     "runtime": 98,
+     "times": [
+      {
+       "time": "12:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49039"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "films": [
+    {
+     "id": "105952",
+     "title": "Avengers: Doomsday",
+     "url": "https://www.stationcinema.com/event/105952",
+     "poster": "https://www.stationcinema.com/customFilmImages/105952_0.jpg",
+     "rating": "12A",
+     "runtime": 151,
+     "times": [
+      {
+       "time": "12:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49052"
+      },
+      {
+       "time": "15:45",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49051"
+      },
+      {
+       "time": "19:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49044"
+      }
+     ]
+    },
+    {
+     "id": "105951",
+     "title": "Dune: Part Three",
+     "url": "https://www.stationcinema.com/event/105951",
+     "poster": "https://www.stationcinema.com/customFilmImages/105951_0.jpg",
+     "rating": "12A",
+     "runtime": 140,
+     "times": [
+      {
+       "time": "15:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49048"
+      },
+      {
+       "time": "19:15",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49047"
+      }
+     ]
+    },
+    {
+     "id": "112571",
+     "title": "Jumanji: Open World",
+     "url": "https://www.stationcinema.com/event/112571",
+     "poster": "https://www.stationcinema.com/filmimages/small/112571.jpg",
+     "rating": "12A",
+     "runtime": 120,
+     "times": [
+      {
+       "time": "12:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49049"
+      },
+      {
+       "time": "15:45",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49046"
+      },
+      {
+       "time": "19:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49050"
+      }
+     ]
+    },
+    {
+     "id": "112582",
+     "title": "THE ANGRY BIRDS MOVIE 3",
+     "url": "https://www.stationcinema.com/event/112582",
+     "poster": "https://www.stationcinema.com/customFilmImages/112582_0.jpg",
+     "rating": "U",
+     "runtime": 98,
+     "times": [
+      {
+       "time": "12:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49045"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "films": [
+    {
+     "id": "105952",
+     "title": "Avengers: Doomsday",
+     "url": "https://www.stationcinema.com/event/105952",
+     "poster": "https://www.stationcinema.com/customFilmImages/105952_0.jpg",
+     "rating": "12A",
+     "runtime": 151,
+     "times": [
+      {
+       "time": "12:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49070"
+      },
+      {
+       "time": "15:45",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49069"
+      },
+      {
+       "time": "19:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49062"
+      }
+     ]
+    },
+    {
+     "id": "105951",
+     "title": "Dune: Part Three",
+     "url": "https://www.stationcinema.com/event/105951",
+     "poster": "https://www.stationcinema.com/customFilmImages/105951_0.jpg",
+     "rating": "12A",
+     "runtime": 140,
+     "times": [
+      {
+       "time": "15:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49067"
+      },
+      {
+       "time": "19:15",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49066"
+      }
+     ]
+    },
+    {
+     "id": "112571",
+     "title": "Jumanji: Open World",
+     "url": "https://www.stationcinema.com/event/112571",
+     "poster": "https://www.stationcinema.com/filmimages/small/112571.jpg",
+     "rating": "12A",
+     "runtime": 120,
+     "times": [
+      {
+       "time": "12:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49064"
+      },
+      {
+       "time": "15:45",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49063"
+      },
+      {
+       "time": "19:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49068"
+      }
+     ]
+    },
+    {
+     "id": "112582",
+     "title": "THE ANGRY BIRDS MOVIE 3",
+     "url": "https://www.stationcinema.com/event/112582",
+     "poster": "https://www.stationcinema.com/customFilmImages/112582_0.jpg",
+     "rating": "U",
+     "runtime": 98,
+     "times": [
+      {
+       "time": "12:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49065"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "films": [
+    {
+     "id": "105952",
+     "title": "Avengers: Doomsday",
+     "url": "https://www.stationcinema.com/event/105952",
+     "poster": "https://www.stationcinema.com/customFilmImages/105952_0.jpg",
+     "rating": "12A",
+     "runtime": 151,
+     "times": [
+      {
+       "time": "12:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49061"
+      },
+      {
+       "time": "15:45",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49060"
+      },
+      {
+       "time": "19:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49053"
+      }
+     ]
+    },
+    {
+     "id": "105951",
+     "title": "Dune: Part Three",
+     "url": "https://www.stationcinema.com/event/105951",
+     "poster": "https://www.stationcinema.com/customFilmImages/105951_0.jpg",
+     "rating": "12A",
+     "runtime": 140,
+     "times": [
+      {
+       "time": "15:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49058"
+      },
+      {
+       "time": "19:15",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49057"
+      }
+     ]
+    },
+    {
+     "id": "112571",
+     "title": "Jumanji: Open World",
+     "url": "https://www.stationcinema.com/event/112571",
+     "poster": "https://www.stationcinema.com/filmimages/small/112571.jpg",
+     "rating": "12A",
+     "runtime": 120,
+     "times": [
+      {
+       "time": "12:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49055"
+      },
+      {
+       "time": "15:45",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49054"
+      },
+      {
+       "time": "19:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49059"
+      }
+     ]
+    },
+    {
+     "id": "112582",
+     "title": "THE ANGRY BIRDS MOVIE 3",
+     "url": "https://www.stationcinema.com/event/112582",
+     "poster": "https://www.stationcinema.com/customFilmImages/112582_0.jpg",
+     "rating": "U",
+     "runtime": 98,
+     "times": [
+      {
+       "time": "12:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49056"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "films": [
+    {
+     "id": "105952",
+     "title": "Avengers: Doomsday",
+     "url": "https://www.stationcinema.com/event/105952",
+     "poster": "https://www.stationcinema.com/customFilmImages/105952_0.jpg",
+     "rating": "12A",
+     "runtime": 151,
+     "times": [
+      {
+       "time": "11:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49076"
+      },
+      {
+       "time": "14:45",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49075"
+      }
+     ]
+    },
+    {
+     "id": "105951",
+     "title": "Dune: Part Three",
+     "url": "https://www.stationcinema.com/event/105951",
+     "poster": "https://www.stationcinema.com/customFilmImages/105951_0.jpg",
+     "rating": "12A",
+     "runtime": 140,
+     "times": [
+      {
+       "time": "15:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49073"
+      }
+     ]
+    },
+    {
+     "id": "112571",
+     "title": "Jumanji: Open World",
+     "url": "https://www.stationcinema.com/event/112571",
+     "poster": "https://www.stationcinema.com/filmimages/small/112571.jpg",
+     "rating": "12A",
+     "runtime": 120,
+     "times": [
+      {
+       "time": "12:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49071"
+      },
+      {
+       "time": "15:15",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49074"
+      }
+     ]
+    },
+    {
+     "id": "112582",
+     "title": "THE ANGRY BIRDS MOVIE 3",
+     "url": "https://www.stationcinema.com/event/112582",
+     "poster": "https://www.stationcinema.com/customFilmImages/112582_0.jpg",
+     "rating": "U",
+     "runtime": 98,
+     "times": [
+      {
+       "time": "12:15",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49072"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-19",
+   "films": [
+    {
+     "id": "110901",
+     "title": "Exhibition On Screen: Renior & Love",
+     "url": "https://www.stationcinema.com/event/110901",
+     "poster": "https://www.stationcinema.com/filmimages/small/110901.jpg",
+     "rating": "PG",
+     "runtime": 95,
+     "times": [
+      {
+       "time": "19:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=46989"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-28",
+   "films": [
+    {
+     "id": "110901",
+     "title": "Exhibition On Screen: Renior & Love",
+     "url": "https://www.stationcinema.com/event/110901",
+     "poster": "https://www.stationcinema.com/filmimages/small/110901.jpg",
+     "rating": "PG",
+     "runtime": 95,
+     "times": [
+      {
+       "time": "19:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=46990"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-02-03",
+   "films": [
+    {
+     "id": "110906",
+     "title": "RBO 26/27: Gotterdammerung",
+     "url": "https://www.stationcinema.com/event/110906",
+     "poster": "https://www.stationcinema.com/filmimages/small/110906.jpg",
+     "rating": "LIVE",
+     "runtime": 350,
+     "times": [
+      {
+       "time": "16:45",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47005"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-02-04",
+   "films": [
+    {
+     "id": "110901",
+     "title": "Exhibition On Screen: Renior & Love",
+     "url": "https://www.stationcinema.com/event/110901",
+     "poster": "https://www.stationcinema.com/filmimages/small/110901.jpg",
+     "rating": "PG",
+     "runtime": 95,
+     "times": [
+      {
+       "time": "19:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=46991"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-02-05",
+   "films": [
+    {
+     "id": "113311",
+     "title": "Third Class: A Titanic Story",
+     "url": "https://www.stationcinema.com/event/113311",
+     "poster": "https://www.stationcinema.com/customFilmImages/113311_0.jpg",
+     "rating": "12A",
+     "runtime": 100,
+     "times": [
+      {
+       "time": "19:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47903"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-02-23",
+   "films": [
+    {
+     "id": "110907",
+     "title": "RBO 26/27: Cosi Fan Tutte",
+     "url": "https://www.stationcinema.com/event/110907",
+     "poster": "https://www.stationcinema.com/filmimages/small/110907.jpg",
+     "rating": "LIVE",
+     "runtime": 210,
+     "times": [
+      {
+       "time": "18:45",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47006"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-03-13",
+   "films": [
+    {
+     "id": "114474",
+     "title": "The Cavern Beat Club",
+     "url": "https://www.stationcinema.com/event/114474",
+     "poster": "https://www.stationcinema.com/customFilmImages/114474_1.jpg",
+     "rating": "tbc",
+     "runtime": 100,
+     "times": [
+      {
+       "time": "19:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48895"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-03-23",
+   "films": [
+    {
+     "id": "110908",
+     "title": "RBO 26/27: Alice’s Adventures In Wonderland",
+     "url": "https://www.stationcinema.com/event/110908",
+     "poster": "https://www.stationcinema.com/filmimages/small/110908.jpg",
+     "rating": "LIVE",
+     "runtime": 170,
+     "times": [
+      {
+       "time": "19:15",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47007"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-03-24",
+   "films": [
+    {
+     "id": "110916",
+     "title": "Met Opera 26/27: Silent Night",
+     "url": "https://www.stationcinema.com/event/110916",
+     "poster": "https://www.stationcinema.com/filmimages/small/110916.jpg",
+     "rating": "LIVE",
+     "runtime": 180,
+     "times": [
+      {
+       "time": "19:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47009"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-03-27",
+   "films": [
+    {
+     "id": "113296",
+     "title": "The Story Behind The Coast To Coast Walk",
+     "url": "https://www.stationcinema.com/event/113296",
+     "poster": "https://www.stationcinema.com/customFilmImages/113296_0.jpg",
+     "rating": "LIVE",
+     "runtime": 90,
+     "times": [
+      {
+       "time": "13:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47779"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-03-28",
+   "films": [
+    {
+     "id": "110908",
+     "title": "RBO 26/27: Alice’s Adventures In Wonderland",
+     "url": "https://www.stationcinema.com/event/110908",
+     "poster": "https://www.stationcinema.com/filmimages/small/110908.jpg",
+     "rating": "LIVE",
+     "runtime": 170,
+     "times": [
+      {
+       "time": "14:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47008"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-04-07",
+   "films": [
+    {
+     "id": "110917",
+     "title": "Met Opera 26/27: Manon",
+     "url": "https://www.stationcinema.com/event/110917",
+     "poster": "https://www.stationcinema.com/filmimages/small/110917.jpg",
+     "rating": "LIVE",
+     "runtime": 264,
+     "times": [
+      {
+       "time": "18:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47010"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-04-22",
+   "films": [
+    {
+     "id": "110909",
+     "title": "RBO 26/27: Swan Lake",
+     "url": "https://www.stationcinema.com/event/110909",
+     "poster": "https://www.stationcinema.com/filmimages/small/110909.jpg",
+     "rating": "LIVE",
+     "runtime": 205,
+     "times": [
+      {
+       "time": "19:15",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47013"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-04-25",
+   "films": [
+    {
+     "id": "110909",
+     "title": "RBO 26/27: Swan Lake",
+     "url": "https://www.stationcinema.com/event/110909",
+     "poster": "https://www.stationcinema.com/filmimages/small/110909.jpg",
+     "rating": "LIVE",
+     "runtime": 205,
+     "times": [
+      {
+       "time": "14:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47014"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-04-28",
+   "films": [
+    {
+     "id": "110918",
+     "title": "Met Opera 26/27: Otello",
+     "url": "https://www.stationcinema.com/event/110918",
+     "poster": "https://www.stationcinema.com/filmimages/small/110918.jpg",
+     "rating": "LIVE",
+     "runtime": 201,
+     "times": [
+      {
+       "time": "19:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47011"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-05-05",
+   "films": [
+    {
+     "id": "110910",
+     "title": "RBO 26/27: Tosca",
+     "url": "https://www.stationcinema.com/event/110910",
+     "poster": "https://www.stationcinema.com/filmimages/small/110910.jpg",
+     "rating": "LIVE",
+     "runtime": 195,
+     "times": [
+      {
+       "time": "19:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47015"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-05-09",
+   "films": [
+    {
+     "id": "110910",
+     "title": "RBO 26/27: Tosca",
+     "url": "https://www.stationcinema.com/event/110910",
+     "poster": "https://www.stationcinema.com/filmimages/small/110910.jpg",
+     "rating": "LIVE",
+     "runtime": 195,
+     "times": [
+      {
+       "time": "14:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47016"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-05-11",
+   "films": [
+    {
+     "id": "110902",
+     "title": "Exhibition On Screen: Monet",
+     "url": "https://www.stationcinema.com/event/110902",
+     "poster": "https://www.stationcinema.com/filmimages/small/110902.jpg",
+     "rating": "PG",
+     "runtime": 90,
+     "times": [
+      {
+       "time": "19:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=46992"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-05-13",
+   "films": [
+    {
+     "id": "110902",
+     "title": "Exhibition On Screen: Monet",
+     "url": "https://www.stationcinema.com/event/110902",
+     "poster": "https://www.stationcinema.com/filmimages/small/110902.jpg",
+     "rating": "PG",
+     "runtime": 90,
+     "times": [
+      {
+       "time": "14:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=46993"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-05-20",
+   "films": [
+    {
+     "id": "110902",
+     "title": "Exhibition On Screen: Monet",
+     "url": "https://www.stationcinema.com/event/110902",
+     "poster": "https://www.stationcinema.com/filmimages/small/110902.jpg",
+     "rating": "PG",
+     "runtime": 90,
+     "times": [
+      {
+       "time": "19:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=46994"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-05-27",
+   "films": [
+    {
+     "id": "110911",
+     "title": "RBO 26/27: Romeo & Juliet",
+     "url": "https://www.stationcinema.com/event/110911",
+     "poster": "https://www.stationcinema.com/filmimages/small/110911.jpg",
+     "rating": "LIVE",
+     "runtime": 170,
+     "times": [
+      {
+       "time": "19:15",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47147"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-06-09",
+   "films": [
+    {
+     "id": "110919",
+     "title": "Met Opera 26/27: Parsifal",
+     "url": "https://www.stationcinema.com/event/110919",
+     "poster": "https://www.stationcinema.com/filmimages/small/110919.jpg",
+     "rating": "LIVE",
+     "runtime": 365,
+     "times": [
+      {
+       "time": "17:00",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47012"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-09-28",
+   "films": [
+    {
+     "id": "113253",
+     "title": "An Evening of Spirit Communication with Calvin Price",
+     "url": "https://www.stationcinema.com/event/113253",
+     "poster": "https://www.stationcinema.com/customFilmImages/113253_0.jpg",
+     "rating": "LIVE",
+     "runtime": 120,
+     "times": [
+      {
+       "time": "19:30",
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47767"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
