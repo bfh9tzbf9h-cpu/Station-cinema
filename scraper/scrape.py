@@ -464,6 +464,25 @@ def diagnose(html):
         print("page text:", re.sub(r"\s+", " ", text)[:600], file=sys.stderr)
 
 
+def mark_new(data, prev, today):
+    """Give every film a first_seen date so the page can show a NEW badge for a week.
+    Films already in the previous films.json keep their date (or count as old if it had none);
+    films that were not there before get today's date. The very first run marks nothing as new."""
+    seen = {}
+    for d in (prev or {}).get("days", []):
+        for f in d.get("films", []):
+            seen.setdefault(f.get("id"), f.get("first_seen") or "2000-01-01")
+    first_run = not seen
+    for d in data["days"]:
+        for f in d["films"]:
+            if f["id"] in seen:
+                f["first_seen"] = seen[f["id"]]
+            else:
+                f["first_seen"] = "2000-01-01" if first_run else today
+    new = {f["title"] for d in data["days"] for f in d["films"] if f["first_seen"] == today}
+    print(f"New films this run: {len(new)}" + (": " + ", ".join(sorted(new)) if new else ""))
+
+
 def main():
     html = None
     try:
@@ -484,6 +503,10 @@ def main():
                 enrich(data, prev)
             except Exception as e:  # never lose the listings because of the extras
                 print(f"Extras skipped: {e}")
+            try:
+                mark_new(data, prev, datetime.now(LONDON).date().isoformat())
+            except Exception as e:
+                print(f"New-film marking skipped: {e}")
     except Exception as e:  # fail loudly; never overwrite good data with bad
         print(f"ERROR: {e}", file=sys.stderr)
         if html:
