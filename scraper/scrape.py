@@ -125,6 +125,7 @@ class Page(HTMLParser):
             if "/ratings/" in src:
                 if self.cur is not None and not self.cur["rating"]:
                     self.cur["rating"] = (a.get("alt") or "").strip()
+                    self.cur["rating_img"] = urljoin(BASE, src)
             elif re.search(r"/(customFilmImages|filmimages)/", src):
                 self.poster = urljoin(BASE, src)
 
@@ -145,6 +146,7 @@ class Page(HTMLParser):
                     "url": urljoin(BASE, self.title_href),
                     "poster": self.poster,
                     "rating": "",
+                    "rating_img": "",
                     "runtime": None,
                     "times": [],
                     "path": tuple(i for _, i in self.stack),
@@ -433,47 +435,11 @@ def enrich(data, prev):
         for b in p.blocks[:30]:
             print("   |", b[:110])
 
-    # --- screens: one request per showing, only for the next couple of days
-    screens, tried, found, sample = {}, 0, 0, None
-    for d in data["days"][:SCREEN_DAYS]:
-        for f in d["films"]:
-            for t in f["times"]:
-                u = t.get("url")
-                if not u or u in screens:
-                    continue
-                if u in prev_screen:
-                    screens[u] = prev_screen[u]
-                    continue
-                if time.time() - start > BUDGET:
-                    continue
-                tried += 1
-                try:
-                    html = fetch(u, 20)
-                    sample = sample or html
-                    screens[u] = extract_screen(html)
-                    found += 1 if screens[u] else 0
-                except Exception as e:
-                    print(f"  could not read booking page: {e}")
-                time.sleep(PAUSE)
-    with_url = sum(1 for d in data["days"][:SCREEN_DAYS] for f in d["films"] for t in f["times"] if t.get("url"))
-    total = sum(len(f["times"]) for d in data["days"][:SCREEN_DAYS] for f in d["films"])
-    print(f"Showings with a booking link (first {SCREEN_DAYS} days): {with_url}/{total}")
-    if total and not with_url:
-        print("  No booking links recognised. Samples (time | href | link attributes):")
-        for s in TIME_SAMPLES:
-            print("   |", s)
-    print(f"Screens found: {found}/{tried} booking pages checked")
-    if tried and not found and sample:
-        text = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", sample)
-        text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", text)).strip()
-        print("  Screen number not found. Start of booking page text (for debugging):")
-        print("   |", text[:500])
-
     for d in data["days"]:
         for f in d["films"]:
             f["description"] = desc.get(f["id"]) or prev_desc.get(f["id"], "")
             for t in f["times"]:
-                t["screen"] = screens.get(t.get("url")) or prev_screen.get(t.get("url"))
+                t["screen"] = None  # screen numbers are not available on the cinema site
 
 
 def diagnose(html):
