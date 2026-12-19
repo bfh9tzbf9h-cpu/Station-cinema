@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T05:21:06+00:00",
+ "generated": "2026-12-19T08:21:46+00:00",
  "source": "https://www.stationcinema.com/whatson",
  "days": [
   {
@@ -15,17 +15,21 @@
      "times": [
       {
        "time": "13:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49002"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49002",
+       "screen": 3
       },
       {
        "time": "15:15",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48771"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48771",
+       "screen": 2
       },
       {
        "time": "19:15",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48772"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48772",
+       "screen": 2
       }
-     ]
+     ],
+     "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered."
     },
     {
      "id": "113257",
@@ -37,9 +41,11 @@
      "times": [
       {
        "time": "19:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49007"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49007",
+       "screen": 3
       }
-     ]
+     ],
+     "description": "This November, Johnny Depp is Ebenezer Scrooge. The classic Christmas tale. Told like never before. From Ti West, Ebenezer also stars Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, with Tramell Tillman and Ian McKellen."
     },
     {
      "id": "2578",
@@ -51,9 +57,11 @@
      "times": [
       {
        "time": "16:45",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49006"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49006",
+       "screen": 3
       }
-     ]
+     ],
+     "description": "ON SALE NOW - For his sophomore stab at directing, actor/writer/director Jon Favreau (Swingers, Made), took on this holiday comedy starring Saturday Night Live-alum Will Ferrell. Ferrell stars as Buddy, a regular-sized man who was raised as an elf by Santa Claus (Edward Asner). When the news is finally broken to Buddy that he's not a real elf, he decides to head back to his place of birth, New York City, in search of his biological family. Elf also stars James Caan, Mary Steenburgen, Zooey Deschanel, and Bob Newhart."
     },
     {
      "id": "7323",
@@ -65,9 +73,11 @@
      "times": [
       {
        "time": "19:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49005"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49005",
+       "screen": 1
       }
-     ]
+     ],
+     "description": "ON SALE NOW - Hollywood's best-loved star teams up with America's favourite director to create one of the world's most popular films. \"It's A Wonderful Life\" is the ultimate seasonal feel-good film. Starring the unforgettable James Stewart as George Bailey, the man who receives the greatest Christmas gift of all, and a superb ensemble cast including Donna Reed and Lionel Barrymore, this high-spirited Christmas tale is directed by the immortal Frank Capra and ranks as an all-time favourite of fans and critics alike. Christmas Eve Showings Only Applies: Don't forget our complimentary mince pies & sherry!"
     },
     {
      "id": "100429",
@@ -79,9 +89,11 @@
      "times": [
       {
        "time": "13:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49003"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49003",
+       "screen": 1
       }
-     ]
+     ],
+     "description": "Meet the Cat In The Hat you don’t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme. Doing what he does best, the Cat – voiced by Bill Hader – spreads joy to kids in his hilarious, signature, and singularly irreverent way, transporting them and audiences on a fantastical journey through a world they’ve never seen before. In the film, our hero takes on his toughest assignment yet for the I.I.I.I."
     },
     {
      "id": "9001",
@@ -93,9 +105,11 @@
      "times": [
       {
        "time": "16:45",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49004"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49004",
+       "screen": 1
       }
-     ]
+     ],
+     "description": "Michael Caine, surrounded by legions of fuzzy, felt puppets, plays it straight as the crotchety Ebenezer Scrooge, an old miser who could care less about Christmas and the joy the season brings. Working for the skinflint is his faithful employee Bob Cratchit (Kermit the Frog), who begs Scrooge for a day off for Christmas. Scrooge reluctantly agrees and goes home on Christmas Eve filled with bile at the holiday merrymakers."
     }
    ]
   },
@@ -112,13 +126,16 @@
      "times": [
       {
        "time": "13:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48774"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48774",
+       "screen": 1
       },
       {
        "time": "17:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48773"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48773",
+       "screen": 2
       }
-     ]
+     ],
+     "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered."
     },
     {
      "id": "113257",
@@ -130,9 +147,11 @@
      "times": [
       {
        "time": "17:45",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49010"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49010",
+       "screen": 3
       }
-     ]
+     ],
+     "description": "This November, Johnny Depp is Ebenezer Scrooge. The classic Christmas tale. Told like never before. From Ti West, Ebenezer also stars Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, with Tramell Tillman and Ian McKellen."
     },
     {
      "id": "110905",
@@ -144,9 +163,11 @@
      "times": [
       {
        "time": "14:00",
-       "url": null
+       "url": null,
+       "screen": null
       }
-     ]
+     ],
+     "description": "At a cosy Christmas party, young Clara meets the mysterious magician Drosselmeyer, who gives her a nutcracker doll. When the guests have departed and the house is asleep, Clara sneaks downstairs in search of the doll. Instead, she finds Drosselmeyer, who whisks her away on a journey into a whole world of enchantment: fantastical landscapes of flurried snow and glittering confection where toys come alive and the magic never stops. Peter Wright’s production of this festive family favourite sparkles to the wondrous swell of Tchaikovsky’s orchestral score, alongside the glow and grandeur of Julia Trevelyan Oman’s period designs."
     },
     {
      "id": "100429",
@@ -158,9 +179,11 @@
      "times": [
       {
        "time": "14:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49009"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49009",
+       "screen": 3
       }
-     ]
+     ],
+     "description": "Meet the Cat In The Hat you don’t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme. Doing what he does best, the Cat – voiced by Bill Hader – spreads joy to kids in his hilarious, signature, and singularly irreverent way, transporting them and audiences on a fantastical journey through a world they’ve never seen before. In the film, our hero takes on his toughest assignment yet for the I.I.I.I."
     },
     {
      "id": "4879",
@@ -172,9 +195,11 @@
      "times": [
       {
        "time": "17:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49008"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49008",
+       "screen": 1
       }
-     ]
+     ],
+     "description": "Bing Crosby and Danny Kaye play nightclub entertainers Bob Wallace and Phil Davis, while Rosemary Clooney and Vera-Ellen are cast as singing-sister act Betty and Judy. The foursome travel to Vermont to visit Bob and Phils WII commanding officer, General Waverly (Dean Jagger, who looks and sounds like Dwight D. Eisenhower!), who now runs a rustic old inn. Discovering that the general is in dire financial straits, the four entertainers secretly make plans to bail the old guy out with a big musical show, enlisting the aid of Bob and Phils army buddies"
     }
    ]
   },
@@ -191,17 +216,21 @@
      "times": [
       {
        "time": "13:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49016"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49016",
+       "screen": null
       },
       {
        "time": "15:15",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48776"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48776",
+       "screen": null
       },
       {
        "time": "19:15",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48775"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48775",
+       "screen": null
       }
-     ]
+     ],
+     "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered."
     },
     {
      "id": "114148",
@@ -213,9 +242,11 @@
      "times": [
       {
        "time": "09:00",
-       "url": null
+       "url": null,
+       "screen": null
       }
-     ]
+     ],
+     "description": "Start Christmas the right way, with breakfast, a film and the man himself. Join us in The Station Café | Bar for a festive morning made for the whole family. Tuck into breakfast together, meet Father Christmas, and then settle in for a screening of the much loved animation The Snowman and The Snowdog, a gentle half hour of snowy adventure that is perfect for younger children."
     },
     {
      "id": "113257",
@@ -227,9 +258,11 @@
      "times": [
       {
        "time": "19:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49013"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49013",
+       "screen": null
       }
-     ]
+     ],
+     "description": "This November, Johnny Depp is Ebenezer Scrooge. The classic Christmas tale. Told like never before. From Ti West, Ebenezer also stars Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, with Tramell Tillman and Ian McKellen."
     },
     {
      "id": "568",
@@ -241,9 +274,11 @@
      "times": [
       {
        "time": "16:45",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49017"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49017",
+       "screen": null
       }
-     ]
+     ],
+     "description": "ON SALE NOW - Home Alone is the highly successful and beloved family comedy about a young boy named Kevin (Macaulay Culkin) who is accidentally left behind when his family takes off for a vacation in France over the holiday season. Once he realizes they've left him \"home alone,\" he learns to fend for himself and, eventually has to protect his house against two bumbling burglars (Joe Pesci, Daniel Stern) who are planning to rob every house in Kevin's suburban Chicago neighborhood."
     },
     {
      "id": "2575",
@@ -255,9 +290,11 @@
      "times": [
       {
        "time": "19:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49018"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49018",
+       "screen": null
       }
-     ]
+     ],
+     "description": "ON SALE NOW - Richard Curtis merges comedy and drama in this wonderful, feel-good treat featuring a stellar cast including Alan Rickman, Emma Thompson, Hugh Grant, Liam Neeson, Bill Nighy, and Colin Firth. Hilarious, sweet and hopelessly romantic."
     },
     {
      "id": "112582",
@@ -269,9 +306,11 @@
      "times": [
       {
        "time": "12:45",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49015"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49015",
+       "screen": null
       }
-     ]
+     ],
+     "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem."
     },
     {
      "id": "100429",
@@ -283,9 +322,11 @@
      "times": [
       {
        "time": "13:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49011"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49011",
+       "screen": null
       }
-     ]
+     ],
+     "description": "Meet the Cat In The Hat you don’t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme. Doing what he does best, the Cat – voiced by Bill Hader – spreads joy to kids in his hilarious, signature, and singularly irreverent way, transporting them and audiences on a fantastical journey through a world they’ve never seen before. In the film, our hero takes on his toughest assignment yet for the I.I.I.I."
     },
     {
      "id": "9001",
@@ -297,9 +338,11 @@
      "times": [
       {
        "time": "16:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49012"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49012",
+       "screen": null
       }
-     ]
+     ],
+     "description": "Michael Caine, surrounded by legions of fuzzy, felt puppets, plays it straight as the crotchety Ebenezer Scrooge, an old miser who could care less about Christmas and the joy the season brings. Working for the skinflint is his faithful employee Bob Cratchit (Kermit the Frog), who begs Scrooge for a day off for Christmas. Scrooge reluctantly agrees and goes home on Christmas Eve filled with bile at the holiday merrymakers."
     }
    ]
   },
@@ -316,17 +359,21 @@
      "times": [
       {
        "time": "13:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49022"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49022",
+       "screen": null
       },
       {
        "time": "15:15",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48778"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48778",
+       "screen": null
       },
       {
        "time": "19:15",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48777"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48777",
+       "screen": null
       }
-     ]
+     ],
+     "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered."
     },
     {
      "id": "9017",
@@ -338,9 +385,11 @@
      "times": [
       {
        "time": "19:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49024"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49024",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     },
     {
      "id": "113257",
@@ -352,9 +401,11 @@
      "times": [
       {
        "time": "19:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49020"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49020",
+       "screen": null
       }
-     ]
+     ],
+     "description": "This November, Johnny Depp is Ebenezer Scrooge. The classic Christmas tale. Told like never before. From Ti West, Ebenezer also stars Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, with Tramell Tillman and Ian McKellen."
     },
     {
      "id": "112582",
@@ -366,13 +417,16 @@
      "times": [
       {
        "time": "12:45",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49021"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49021",
+       "screen": null
       },
       {
        "time": "16:45",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49023"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49023",
+       "screen": null
       }
-     ]
+     ],
+     "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem."
     },
     {
      "id": "100429",
@@ -384,9 +438,11 @@
      "times": [
       {
        "time": "13:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49019"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49019",
+       "screen": null
       }
-     ]
+     ],
+     "description": "Meet the Cat In The Hat you don’t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme. Doing what he does best, the Cat – voiced by Bill Hader – spreads joy to kids in his hilarious, signature, and singularly irreverent way, transporting them and audiences on a fantastical journey through a world they’ve never seen before. In the film, our hero takes on his toughest assignment yet for the I.I.I.I."
     },
     {
      "id": "59350",
@@ -398,9 +454,11 @@
      "times": [
       {
        "time": "16:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49034"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49034",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     }
    ]
   },
@@ -417,17 +475,21 @@
      "times": [
       {
        "time": "13:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49029"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49029",
+       "screen": null
       },
       {
        "time": "15:15",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48780"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48780",
+       "screen": null
       },
       {
        "time": "19:15",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48779"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48779",
+       "screen": null
       }
-     ]
+     ],
+     "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered."
     },
     {
      "id": "113257",
@@ -439,9 +501,11 @@
      "times": [
       {
        "time": "19:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49028"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49028",
+       "screen": null
       }
-     ]
+     ],
+     "description": "This November, Johnny Depp is Ebenezer Scrooge. The classic Christmas tale. Told like never before. From Ti West, Ebenezer also stars Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, with Tramell Tillman and Ian McKellen."
     },
     {
      "id": "568",
@@ -453,9 +517,11 @@
      "times": [
       {
        "time": "16:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49027"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49027",
+       "screen": null
       }
-     ]
+     ],
+     "description": "ON SALE NOW - Home Alone is the highly successful and beloved family comedy about a young boy named Kevin (Macaulay Culkin) who is accidentally left behind when his family takes off for a vacation in France over the holiday season. Once he realizes they've left him \"home alone,\" he learns to fend for himself and, eventually has to protect his house against two bumbling burglars (Joe Pesci, Daniel Stern) who are planning to rob every house in Kevin's suburban Chicago neighborhood."
     },
     {
      "id": "7323",
@@ -467,9 +533,11 @@
      "times": [
       {
        "time": "19:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49031"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49031",
+       "screen": null
       }
-     ]
+     ],
+     "description": "ON SALE NOW - Hollywood's best-loved star teams up with America's favourite director to create one of the world's most popular films. \"It's A Wonderful Life\" is the ultimate seasonal feel-good film. Starring the unforgettable James Stewart as George Bailey, the man who receives the greatest Christmas gift of all, and a superb ensemble cast including Donna Reed and Lionel Barrymore, this high-spirited Christmas tale is directed by the immortal Frank Capra and ranks as an all-time favourite of fans and critics alike. Christmas Eve Showings Only Applies: Don't forget our complimentary mince pies & sherry!"
     },
     {
      "id": "112582",
@@ -481,9 +549,11 @@
      "times": [
       {
        "time": "12:45",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49026"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49026",
+       "screen": null
       }
-     ]
+     ],
+     "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem."
     },
     {
      "id": "100429",
@@ -495,13 +565,16 @@
      "times": [
       {
        "time": "13:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49025"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49025",
+       "screen": null
       },
       {
        "time": "16:45",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49030"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49030",
+       "screen": null
       }
-     ]
+     ],
+     "description": "Meet the Cat In The Hat you don’t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme. Doing what he does best, the Cat – voiced by Bill Hader – spreads joy to kids in his hilarious, signature, and singularly irreverent way, transporting them and audiences on a fantastical journey through a world they’ve never seen before. In the film, our hero takes on his toughest assignment yet for the I.I.I.I."
     }
    ]
   },
@@ -518,13 +591,16 @@
      "times": [
       {
        "time": "11:15",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49032"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49032",
+       "screen": null
       },
       {
        "time": "14:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48781"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48781",
+       "screen": null
       }
-     ]
+     ],
+     "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered."
     },
     {
      "id": "7323",
@@ -536,13 +612,16 @@
      "times": [
       {
        "time": "10:30",
-       "url": null
+       "url": null,
+       "screen": null
       },
       {
        "time": "11:00",
-       "url": null
+       "url": null,
+       "screen": null
       }
-     ]
+     ],
+     "description": "ON SALE NOW - Hollywood's best-loved star teams up with America's favourite director to create one of the world's most popular films. \"It's A Wonderful Life\" is the ultimate seasonal feel-good film. Starring the unforgettable James Stewart as George Bailey, the man who receives the greatest Christmas gift of all, and a superb ensemble cast including Donna Reed and Lionel Barrymore, this high-spirited Christmas tale is directed by the immortal Frank Capra and ranks as an all-time favourite of fans and critics alike. Christmas Eve Showings Only Applies: Don't forget our complimentary mince pies & sherry!"
     },
     {
      "id": "112582",
@@ -554,9 +633,11 @@
      "times": [
       {
        "time": "14:45",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49033"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49033",
+       "screen": null
       }
-     ]
+     ],
+     "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem."
     },
     {
      "id": "63475",
@@ -568,9 +649,11 @@
      "times": [
       {
        "time": "14:00",
-       "url": null
+       "url": null,
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     }
    ]
   },
@@ -587,17 +670,21 @@
      "times": [
       {
        "time": "11:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49077"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49077",
+       "screen": null
       },
       {
        "time": "15:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49038"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49038",
+       "screen": null
       },
       {
        "time": "18:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49037"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49037",
+       "screen": null
       }
-     ]
+     ],
+     "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered."
     },
     {
      "id": "105951",
@@ -609,13 +696,16 @@
      "times": [
       {
        "time": "14:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49041"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49041",
+       "screen": null
       },
       {
        "time": "18:15",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49035"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49035",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     },
     {
      "id": "112571",
@@ -627,17 +717,21 @@
      "times": [
       {
        "time": "11:15",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49043"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49043",
+       "screen": null
       },
       {
        "time": "14:45",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49040"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49040",
+       "screen": null
       },
       {
        "time": "18:45",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49036"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49036",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     },
     {
      "id": "112582",
@@ -649,9 +743,11 @@
      "times": [
       {
        "time": "12:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49039"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49039",
+       "screen": null
       }
-     ]
+     ],
+     "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem."
     }
    ]
   },
@@ -668,17 +764,21 @@
      "times": [
       {
        "time": "12:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49052"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49052",
+       "screen": null
       },
       {
        "time": "15:45",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49051"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49051",
+       "screen": null
       },
       {
        "time": "19:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49044"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49044",
+       "screen": null
       }
-     ]
+     ],
+     "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered."
     },
     {
      "id": "105951",
@@ -690,13 +790,16 @@
      "times": [
       {
        "time": "15:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49048"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49048",
+       "screen": null
       },
       {
        "time": "19:15",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49047"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49047",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     },
     {
      "id": "112571",
@@ -708,17 +811,21 @@
      "times": [
       {
        "time": "12:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49049"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49049",
+       "screen": null
       },
       {
        "time": "15:45",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49046"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49046",
+       "screen": null
       },
       {
        "time": "19:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49050"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49050",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     },
     {
      "id": "112582",
@@ -730,9 +837,11 @@
      "times": [
       {
        "time": "12:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49045"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49045",
+       "screen": null
       }
-     ]
+     ],
+     "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem."
     }
    ]
   },
@@ -749,17 +858,21 @@
      "times": [
       {
        "time": "12:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49070"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49070",
+       "screen": null
       },
       {
        "time": "15:45",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49069"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49069",
+       "screen": null
       },
       {
        "time": "19:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49062"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49062",
+       "screen": null
       }
-     ]
+     ],
+     "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered."
     },
     {
      "id": "105951",
@@ -771,13 +884,16 @@
      "times": [
       {
        "time": "15:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49067"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49067",
+       "screen": null
       },
       {
        "time": "19:15",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49066"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49066",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     },
     {
      "id": "112571",
@@ -789,17 +905,21 @@
      "times": [
       {
        "time": "12:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49064"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49064",
+       "screen": null
       },
       {
        "time": "15:45",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49063"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49063",
+       "screen": null
       },
       {
        "time": "19:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49068"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49068",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     },
     {
      "id": "112582",
@@ -811,9 +931,11 @@
      "times": [
       {
        "time": "12:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49065"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49065",
+       "screen": null
       }
-     ]
+     ],
+     "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem."
     }
    ]
   },
@@ -830,17 +952,21 @@
      "times": [
       {
        "time": "12:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49061"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49061",
+       "screen": null
       },
       {
        "time": "15:45",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49060"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49060",
+       "screen": null
       },
       {
        "time": "19:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49053"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49053",
+       "screen": null
       }
-     ]
+     ],
+     "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered."
     },
     {
      "id": "105951",
@@ -852,13 +978,16 @@
      "times": [
       {
        "time": "15:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49058"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49058",
+       "screen": null
       },
       {
        "time": "19:15",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49057"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49057",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     },
     {
      "id": "112571",
@@ -870,17 +999,21 @@
      "times": [
       {
        "time": "12:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49055"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49055",
+       "screen": null
       },
       {
        "time": "15:45",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49054"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49054",
+       "screen": null
       },
       {
        "time": "19:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49059"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49059",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     },
     {
      "id": "112582",
@@ -892,9 +1025,11 @@
      "times": [
       {
        "time": "12:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49056"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49056",
+       "screen": null
       }
-     ]
+     ],
+     "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem."
     }
    ]
   },
@@ -911,13 +1046,16 @@
      "times": [
       {
        "time": "11:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49076"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49076",
+       "screen": null
       },
       {
        "time": "14:45",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49075"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49075",
+       "screen": null
       }
-     ]
+     ],
+     "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered."
     },
     {
      "id": "105951",
@@ -929,9 +1067,11 @@
      "times": [
       {
        "time": "15:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49073"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49073",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     },
     {
      "id": "112571",
@@ -943,13 +1083,16 @@
      "times": [
       {
        "time": "12:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49071"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49071",
+       "screen": null
       },
       {
        "time": "15:15",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49074"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49074",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     },
     {
      "id": "112582",
@@ -961,9 +1104,11 @@
      "times": [
       {
        "time": "12:15",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49072"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49072",
+       "screen": null
       }
-     ]
+     ],
+     "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem."
     }
    ]
   },
@@ -980,9 +1125,11 @@
      "times": [
       {
        "time": "19:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=46989"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=46989",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     }
    ]
   },
@@ -999,9 +1146,11 @@
      "times": [
       {
        "time": "19:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=46990"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=46990",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     }
    ]
   },
@@ -1018,9 +1167,11 @@
      "times": [
       {
        "time": "16:45",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47005"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47005",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     }
    ]
   },
@@ -1037,9 +1188,11 @@
      "times": [
       {
        "time": "19:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=46991"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=46991",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     }
    ]
   },
@@ -1056,9 +1209,11 @@
      "times": [
       {
        "time": "19:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47903"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47903",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     }
    ]
   },
@@ -1075,9 +1230,11 @@
      "times": [
       {
        "time": "18:45",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47006"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47006",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     }
    ]
   },
@@ -1094,9 +1251,11 @@
      "times": [
       {
        "time": "19:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48895"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48895",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     }
    ]
   },
@@ -1113,9 +1272,11 @@
      "times": [
       {
        "time": "19:15",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47007"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47007",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     }
    ]
   },
@@ -1132,9 +1293,11 @@
      "times": [
       {
        "time": "19:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47009"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47009",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     }
    ]
   },
@@ -1151,9 +1314,11 @@
      "times": [
       {
        "time": "13:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47779"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47779",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     }
    ]
   },
@@ -1170,9 +1335,11 @@
      "times": [
       {
        "time": "14:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47008"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47008",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     }
    ]
   },
@@ -1189,9 +1356,11 @@
      "times": [
       {
        "time": "18:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47010"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47010",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     }
    ]
   },
@@ -1208,9 +1377,11 @@
      "times": [
       {
        "time": "19:15",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47013"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47013",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     }
    ]
   },
@@ -1227,9 +1398,11 @@
      "times": [
       {
        "time": "14:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47014"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47014",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     }
    ]
   },
@@ -1246,9 +1419,11 @@
      "times": [
       {
        "time": "19:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47011"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47011",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     }
    ]
   },
@@ -1265,9 +1440,11 @@
      "times": [
       {
        "time": "19:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47015"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47015",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     }
    ]
   },
@@ -1284,9 +1461,11 @@
      "times": [
       {
        "time": "14:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47016"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47016",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     }
    ]
   },
@@ -1303,9 +1482,11 @@
      "times": [
       {
        "time": "19:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=46992"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=46992",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     }
    ]
   },
@@ -1322,9 +1503,11 @@
      "times": [
       {
        "time": "14:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=46993"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=46993",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     }
    ]
   },
@@ -1341,9 +1524,11 @@
      "times": [
       {
        "time": "19:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=46994"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=46994",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     }
    ]
   },
@@ -1360,9 +1545,11 @@
      "times": [
       {
        "time": "19:15",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47147"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47147",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     }
    ]
   },
@@ -1379,9 +1566,11 @@
      "times": [
       {
        "time": "17:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47012"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47012",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     }
    ]
   },
@@ -1398,9 +1587,11 @@
      "times": [
       {
        "time": "19:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47767"
+       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47767",
+       "screen": null
       }
-     ]
+     ],
+     "description": ""
     }
    ]
   }
