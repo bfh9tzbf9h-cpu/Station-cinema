@@ -58,7 +58,9 @@
   .t { font-size:.72em; font-variant-numeric:tabular-nums; border:.1em solid var(--gold); color:var(--gold);
     border-radius:.45em; padding:.05em .45em .08em; font-weight:600; display:inline-flex; flex-direction:column; align-items:center; line-height:1.05; }
   #grid.dense .te { display:none; }
-  .te { font-style:normal; font-size:.52em; font-weight:500; opacity:.8; letter-spacing:.02em; margin-top:.15em; white-space:nowrap; }
+  .te { font-style:normal; font-size:.7em; font-weight:700; color:#fff3cf; letter-spacing:.03em; margin-top:.12em; white-space:nowrap;
+    text-shadow:0 0 .5em rgba(255,214,120,.9); animation: endglow 3.2s ease-in-out infinite; }
+  @keyframes endglow { 0%,100% { opacity:.7; text-shadow:0 0 .15em rgba(255,214,120,.3) } 50% { opacity:1; text-shadow:0 0 .6em rgba(255,214,120,1), 0 0 1.1em rgba(255,200,90,.6) } }
   .newb { background:var(--gold); color:#3a0019; border-radius:.3em; padding:0 .5em; font-weight:800; letter-spacing:.07em; }
   .dep.board b { animation: pulse 1.6s ease-in-out infinite; }
   .t.past { opacity:.3; text-decoration:line-through; }
@@ -406,7 +408,7 @@
     var hasSide = setCarousel(films);
     var L = layout(films.length, hasSide);
     grid.style.setProperty("--cols", L[0]); grid.style.setProperty("--rows", L[1]); grid.style.setProperty("--fs", vh(L[2]));
-    grid.className = (L[1] >= 5 || (hasSide && L[0] >= 3)) ? "dense" : "";   // very busy day: drop the end times to keep titles readable
+    grid.className = (hasSide && L[0] >= 3) || L[1] >= 6 ? "dense" : "";   // very busy day: drop the end times to keep titles readable
 
     films.forEach(function (f) {
       var card = el("div", "card"), pw = el("div", "pw"), img = el("img");
@@ -425,7 +427,7 @@
       var times = el("div", "times"), chips = [];
       f.times.forEach(function (t) {
         var c = el("span", "t"); c.appendChild(el("span", null, t.time));
-        var en = endTime(t.time, f.runtime); if (en) c.appendChild(el("i", "te", "ends " + en));
+        var en = endTime(t.time, f.runtime); if (en) c.appendChild(el("i", "te", "Ends " + en));
         times.appendChild(c); chips.push({ node: c, time: t.time });
       });
       info.appendChild(times); card.appendChild(info); grid.appendChild(card);
