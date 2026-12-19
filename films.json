@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T08:36:39+00:00",
+ "generated": "2026-12-19T13:09:40+00:00",
  "source": "https://www.stationcinema.com/whatson",
  "days": [
   {
@@ -11,22 +11,18 @@
      "url": "https://www.stationcinema.com/event/105952",
      "poster": "https://www.stationcinema.com/customFilmImages/105952_0.jpg",
      "rating": "12A",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 151,
      "times": [
       {
-       "time": "13:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49002",
-       "screen": 3
-      },
-      {
        "time": "15:15",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48771",
-       "screen": 2
+       "screen": null
       },
       {
        "time": "19:15",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48772",
-       "screen": 2
+       "screen": null
       }
      ],
      "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered."
@@ -37,12 +33,13 @@
      "url": "https://www.stationcinema.com/event/113257",
      "poster": "https://www.stationcinema.com/customFilmImages/113257_0.jpg",
      "rating": "12A",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 115,
      "times": [
       {
        "time": "19:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49007",
-       "screen": 3
+       "screen": null
       }
      ],
      "description": "This November, Johnny Depp is Ebenezer Scrooge. The classic Christmas tale. Told like never before. From Ti West, Ebenezer also stars Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, with Tramell Tillman and Ian McKellen."
@@ -53,12 +50,13 @@
      "url": "https://www.stationcinema.com/event/2578",
      "poster": "https://www.stationcinema.com/customFilmImages/2578_0.jpg",
      "rating": "PG",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/PGsml.png",
      "runtime": 97,
      "times": [
       {
        "time": "16:45",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49006",
-       "screen": 3
+       "screen": null
       }
      ],
      "description": "ON SALE NOW - For his sophomore stab at directing, actor/writer/director Jon Favreau (Swingers, Made), took on this holiday comedy starring Saturday Night Live-alum Will Ferrell. Ferrell stars as Buddy, a regular-sized man who was raised as an elf by Santa Claus (Edward Asner). When the news is finally broken to Buddy that he's not a real elf, he decides to head back to his place of birth, New York City, in search of his biological family. Elf also stars James Caan, Mary Steenburgen, Zooey Deschanel, and Bob Newhart."
@@ -69,12 +67,13 @@
      "url": "https://www.stationcinema.com/event/7323",
      "poster": "https://www.stationcinema.com/customFilmImages/7323_0.jpg",
      "rating": "U",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
      "runtime": 132,
      "times": [
       {
        "time": "19:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49005",
-       "screen": 1
+       "screen": null
       }
      ],
      "description": "ON SALE NOW - Hollywood's best-loved star teams up with America's favourite director to create one of the world's most popular films. \"It's A Wonderful Life\" is the ultimate seasonal feel-good film. Starring the unforgettable James Stewart as George Bailey, the man who receives the greatest Christmas gift of all, and a superb ensemble cast including Donna Reed and Lionel Barrymore, this high-spirited Christmas tale is directed by the immortal Frank Capra and ranks as an all-time favourite of fans and critics alike. Christmas Eve Showings Only Applies: Don't forget our complimentary mince pies & sherry!"
@@ -85,12 +84,13 @@
      "url": "https://www.stationcinema.com/event/100429",
      "poster": "https://www.stationcinema.com/customFilmImages/100429_0.jpg",
      "rating": "PG",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/PGsml.png",
      "runtime": 113,
      "times": [
       {
        "time": "13:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49003",
-       "screen": 1
+       "screen": null
       }
      ],
      "description": "Meet the Cat In The Hat you don’t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme. Doing what he does best, the Cat – voiced by Bill Hader – spreads joy to kids in his hilarious, signature, and singularly irreverent way, transporting them and audiences on a fantastical journey through a world they’ve never seen before. In the film, our hero takes on his toughest assignment yet for the I.I.I.I."
@@ -101,12 +101,13 @@
      "url": "https://www.stationcinema.com/event/9001",
      "poster": "https://www.stationcinema.com/customFilmImages/9001_0.jpg",
      "rating": "U",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
      "runtime": 85,
      "times": [
       {
        "time": "16:45",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49004",
-       "screen": 1
+       "screen": null
       }
      ],
      "description": "Michael Caine, surrounded by legions of fuzzy, felt puppets, plays it straight as the crotchety Ebenezer Scrooge, an old miser who could care less about Christmas and the joy the season brings. Working for the skinflint is his faithful employee Bob Cratchit (Kermit the Frog), who begs Scrooge for a day off for Christmas. Scrooge reluctantly agrees and goes home on Christmas Eve filled with bile at the holiday merrymakers."
@@ -122,17 +123,18 @@
      "url": "https://www.stationcinema.com/event/105952",
      "poster": "https://www.stationcinema.com/customFilmImages/105952_0.jpg",
      "rating": "12A",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 151,
      "times": [
       {
        "time": "13:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48774",
-       "screen": 1
+       "screen": null
       },
       {
        "time": "17:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48773",
-       "screen": 2
+       "screen": null
       }
      ],
      "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered."
@@ -143,12 +145,13 @@
      "url": "https://www.stationcinema.com/event/113257",
      "poster": "https://www.stationcinema.com/customFilmImages/113257_0.jpg",
      "rating": "12A",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 115,
      "times": [
       {
        "time": "17:45",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49010",
-       "screen": 3
+       "screen": null
       }
      ],
      "description": "This November, Johnny Depp is Ebenezer Scrooge. The classic Christmas tale. Told like never before. From Ti West, Ebenezer also stars Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, with Tramell Tillman and Ian McKellen."
@@ -159,6 +162,7 @@
      "url": "https://www.stationcinema.com/event/110905",
      "poster": "https://www.stationcinema.com/filmimages/small/110905.jpg",
      "rating": "LIVE",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/LIVEsml.gif",
      "runtime": 140,
      "times": [
       {
@@ -175,12 +179,13 @@
      "url": "https://www.stationcinema.com/event/100429",
      "poster": "https://www.stationcinema.com/customFilmImages/100429_0.jpg",
      "rating": "PG",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/PGsml.png",
      "runtime": 113,
      "times": [
       {
        "time": "14:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49009",
-       "screen": 3
+       "screen": null
       }
      ],
      "description": "Meet the Cat In The Hat you don’t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme. Doing what he does best, the Cat – voiced by Bill Hader – spreads joy to kids in his hilarious, signature, and singularly irreverent way, transporting them and audiences on a fantastical journey through a world they’ve never seen before. In the film, our hero takes on his toughest assignment yet for the I.I.I.I."
@@ -191,12 +196,13 @@
      "url": "https://www.stationcinema.com/event/4879",
      "poster": "https://www.stationcinema.com/customFilmImages/4879_0.jpg",
      "rating": "U",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
      "runtime": 120,
      "times": [
       {
        "time": "17:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49008",
-       "screen": 1
+       "screen": null
       }
      ],
      "description": "Bing Crosby and Danny Kaye play nightclub entertainers Bob Wallace and Phil Davis, while Rosemary Clooney and Vera-Ellen are cast as singing-sister act Betty and Judy. The foursome travel to Vermont to visit Bob and Phils WII commanding officer, General Waverly (Dean Jagger, who looks and sounds like Dwight D. Eisenhower!), who now runs a rustic old inn. Discovering that the general is in dire financial straits, the four entertainers secretly make plans to bail the old guy out with a big musical show, enlisting the aid of Bob and Phils army buddies"
@@ -212,6 +218,7 @@
      "url": "https://www.stationcinema.com/event/105952",
      "poster": "https://www.stationcinema.com/customFilmImages/105952_0.jpg",
      "rating": "12A",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 151,
      "times": [
       {
@@ -238,6 +245,7 @@
      "url": "https://www.stationcinema.com/event/114148",
      "poster": "https://www.stationcinema.com/customFilmImages/114148_0.jpg",
      "rating": "U",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
      "runtime": 60,
      "times": [
       {
@@ -254,6 +262,7 @@
      "url": "https://www.stationcinema.com/event/113257",
      "poster": "https://www.stationcinema.com/customFilmImages/113257_0.jpg",
      "rating": "12A",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 115,
      "times": [
       {
@@ -270,6 +279,7 @@
      "url": "https://www.stationcinema.com/event/568",
      "poster": "https://www.stationcinema.com/customFilmImages/568_0.jpg",
      "rating": "PG",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/PGsml.png",
      "runtime": 103,
      "times": [
       {
@@ -286,6 +296,7 @@
      "url": "https://www.stationcinema.com/event/2575",
      "poster": "https://www.stationcinema.com/customFilmImages/2575_0.jpg",
      "rating": "15",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/15sml.png",
      "runtime": 135,
      "times": [
       {
@@ -302,6 +313,7 @@
      "url": "https://www.stationcinema.com/event/112582",
      "poster": "https://www.stationcinema.com/customFilmImages/112582_0.jpg",
      "rating": "U",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
      "runtime": 98,
      "times": [
       {
@@ -318,6 +330,7 @@
      "url": "https://www.stationcinema.com/event/100429",
      "poster": "https://www.stationcinema.com/customFilmImages/100429_0.jpg",
      "rating": "PG",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/PGsml.png",
      "runtime": 113,
      "times": [
       {
@@ -334,6 +347,7 @@
      "url": "https://www.stationcinema.com/event/9001",
      "poster": "https://www.stationcinema.com/customFilmImages/9001_0.jpg",
      "rating": "U",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
      "runtime": 85,
      "times": [
       {
@@ -355,6 +369,7 @@
      "url": "https://www.stationcinema.com/event/105952",
      "poster": "https://www.stationcinema.com/customFilmImages/105952_0.jpg",
      "rating": "12A",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 151,
      "times": [
       {
@@ -381,6 +396,7 @@
      "url": "https://www.stationcinema.com/event/9017",
      "poster": "https://www.stationcinema.com/customFilmImages/9017_0.jpg",
      "rating": "15",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/15sml.png",
      "runtime": 125,
      "times": [
       {
@@ -397,6 +413,7 @@
      "url": "https://www.stationcinema.com/event/113257",
      "poster": "https://www.stationcinema.com/customFilmImages/113257_0.jpg",
      "rating": "12A",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 115,
      "times": [
       {
@@ -413,6 +430,7 @@
      "url": "https://www.stationcinema.com/event/112582",
      "poster": "https://www.stationcinema.com/customFilmImages/112582_0.jpg",
      "rating": "U",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
      "runtime": 98,
      "times": [
       {
@@ -434,6 +452,7 @@
      "url": "https://www.stationcinema.com/event/100429",
      "poster": "https://www.stationcinema.com/customFilmImages/100429_0.jpg",
      "rating": "PG",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/PGsml.png",
      "runtime": 113,
      "times": [
       {
@@ -450,6 +469,7 @@
      "url": "https://www.stationcinema.com/event/59350",
      "poster": "https://www.stationcinema.com/customFilmImages/59350_0.jpg",
      "rating": "U",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
      "runtime": 100,
      "times": [
       {
@@ -471,6 +491,7 @@
      "url": "https://www.stationcinema.com/event/105952",
      "poster": "https://www.stationcinema.com/customFilmImages/105952_0.jpg",
      "rating": "12A",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 151,
      "times": [
       {
@@ -497,6 +518,7 @@
      "url": "https://www.stationcinema.com/event/113257",
      "poster": "https://www.stationcinema.com/customFilmImages/113257_0.jpg",
      "rating": "12A",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 115,
      "times": [
       {
@@ -513,6 +535,7 @@
      "url": "https://www.stationcinema.com/event/568",
      "poster": "https://www.stationcinema.com/customFilmImages/568_0.jpg",
      "rating": "PG",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/PGsml.png",
      "runtime": 103,
      "times": [
       {
@@ -529,6 +552,7 @@
      "url": "https://www.stationcinema.com/event/7323",
      "poster": "https://www.stationcinema.com/customFilmImages/7323_0.jpg",
      "rating": "U",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
      "runtime": 132,
      "times": [
       {
@@ -545,6 +569,7 @@
      "url": "https://www.stationcinema.com/event/112582",
      "poster": "https://www.stationcinema.com/customFilmImages/112582_0.jpg",
      "rating": "U",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
      "runtime": 98,
      "times": [
       {
@@ -561,6 +586,7 @@
      "url": "https://www.stationcinema.com/event/100429",
      "poster": "https://www.stationcinema.com/customFilmImages/100429_0.jpg",
      "rating": "PG",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/PGsml.png",
      "runtime": 113,
      "times": [
       {
@@ -587,6 +613,7 @@
      "url": "https://www.stationcinema.com/event/105952",
      "poster": "https://www.stationcinema.com/customFilmImages/105952_0.jpg",
      "rating": "12A",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 151,
      "times": [
       {
@@ -608,6 +635,7 @@
      "url": "https://www.stationcinema.com/event/7323",
      "poster": "https://www.stationcinema.com/customFilmImages/7323_0.jpg",
      "rating": "U",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
      "runtime": 132,
      "times": [
       {
@@ -629,6 +657,7 @@
      "url": "https://www.stationcinema.com/event/112582",
      "poster": "https://www.stationcinema.com/customFilmImages/112582_0.jpg",
      "rating": "U",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
      "runtime": 98,
      "times": [
       {
@@ -645,6 +674,7 @@
      "url": "https://www.stationcinema.com/event/63475",
      "poster": "https://www.stationcinema.com/customFilmImages/63475_0.jpg",
      "rating": "U",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
      "runtime": 100,
      "times": [
       {
@@ -666,6 +696,7 @@
      "url": "https://www.stationcinema.com/event/105952",
      "poster": "https://www.stationcinema.com/customFilmImages/105952_0.jpg",
      "rating": "12A",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 151,
      "times": [
       {
@@ -692,6 +723,7 @@
      "url": "https://www.stationcinema.com/event/105951",
      "poster": "https://www.stationcinema.com/customFilmImages/105951_0.jpg",
      "rating": "12A",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 140,
      "times": [
       {
@@ -713,6 +745,7 @@
      "url": "https://www.stationcinema.com/event/112571",
      "poster": "https://www.stationcinema.com/filmimages/small/112571.jpg",
      "rating": "12A",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 120,
      "times": [
       {
@@ -739,6 +772,7 @@
      "url": "https://www.stationcinema.com/event/112582",
      "poster": "https://www.stationcinema.com/customFilmImages/112582_0.jpg",
      "rating": "U",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
      "runtime": 98,
      "times": [
       {
@@ -760,6 +794,7 @@
      "url": "https://www.stationcinema.com/event/105952",
      "poster": "https://www.stationcinema.com/customFilmImages/105952_0.jpg",
      "rating": "12A",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 151,
      "times": [
       {
@@ -786,6 +821,7 @@
      "url": "https://www.stationcinema.com/event/105951",
      "poster": "https://www.stationcinema.com/customFilmImages/105951_0.jpg",
      "rating": "12A",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 140,
      "times": [
       {
@@ -807,6 +843,7 @@
      "url": "https://www.stationcinema.com/event/112571",
      "poster": "https://www.stationcinema.com/filmimages/small/112571.jpg",
      "rating": "12A",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 120,
      "times": [
       {
@@ -833,6 +870,7 @@
      "url": "https://www.stationcinema.com/event/112582",
      "poster": "https://www.stationcinema.com/customFilmImages/112582_0.jpg",
      "rating": "U",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
      "runtime": 98,
      "times": [
       {
@@ -854,6 +892,7 @@
      "url": "https://www.stationcinema.com/event/105952",
      "poster": "https://www.stationcinema.com/customFilmImages/105952_0.jpg",
      "rating": "12A",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 151,
      "times": [
       {
@@ -880,6 +919,7 @@
      "url": "https://www.stationcinema.com/event/105951",
      "poster": "https://www.stationcinema.com/customFilmImages/105951_0.jpg",
      "rating": "12A",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 140,
      "times": [
       {
@@ -901,6 +941,7 @@
      "url": "https://www.stationcinema.com/event/112571",
      "poster": "https://www.stationcinema.com/filmimages/small/112571.jpg",
      "rating": "12A",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 120,
      "times": [
       {
@@ -927,6 +968,7 @@
      "url": "https://www.stationcinema.com/event/112582",
      "poster": "https://www.stationcinema.com/customFilmImages/112582_0.jpg",
      "rating": "U",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
      "runtime": 98,
      "times": [
       {
@@ -948,6 +990,7 @@
      "url": "https://www.stationcinema.com/event/105952",
      "poster": "https://www.stationcinema.com/customFilmImages/105952_0.jpg",
      "rating": "12A",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 151,
      "times": [
       {
@@ -974,6 +1017,7 @@
      "url": "https://www.stationcinema.com/event/105951",
      "poster": "https://www.stationcinema.com/customFilmImages/105951_0.jpg",
      "rating": "12A",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 140,
      "times": [
       {
@@ -995,6 +1039,7 @@
      "url": "https://www.stationcinema.com/event/112571",
      "poster": "https://www.stationcinema.com/filmimages/small/112571.jpg",
      "rating": "12A",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 120,
      "times": [
       {
@@ -1021,6 +1066,7 @@
      "url": "https://www.stationcinema.com/event/112582",
      "poster": "https://www.stationcinema.com/customFilmImages/112582_0.jpg",
      "rating": "U",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
      "runtime": 98,
      "times": [
       {
@@ -1042,6 +1088,7 @@
      "url": "https://www.stationcinema.com/event/105952",
      "poster": "https://www.stationcinema.com/customFilmImages/105952_0.jpg",
      "rating": "12A",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 151,
      "times": [
       {
@@ -1063,6 +1110,7 @@
      "url": "https://www.stationcinema.com/event/105951",
      "poster": "https://www.stationcinema.com/customFilmImages/105951_0.jpg",
      "rating": "12A",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 140,
      "times": [
       {
@@ -1079,6 +1127,7 @@
      "url": "https://www.stationcinema.com/event/112571",
      "poster": "https://www.stationcinema.com/filmimages/small/112571.jpg",
      "rating": "12A",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 120,
      "times": [
       {
@@ -1100,6 +1149,7 @@
      "url": "https://www.stationcinema.com/event/112582",
      "poster": "https://www.stationcinema.com/customFilmImages/112582_0.jpg",
      "rating": "U",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
      "runtime": 98,
      "times": [
       {
@@ -1121,6 +1171,7 @@
      "url": "https://www.stationcinema.com/event/110901",
      "poster": "https://www.stationcinema.com/filmimages/small/110901.jpg",
      "rating": "PG",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/PGsml.png",
      "runtime": 95,
      "times": [
       {
@@ -1142,6 +1193,7 @@
      "url": "https://www.stationcinema.com/event/110901",
      "poster": "https://www.stationcinema.com/filmimages/small/110901.jpg",
      "rating": "PG",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/PGsml.png",
      "runtime": 95,
      "times": [
       {
@@ -1163,6 +1215,7 @@
      "url": "https://www.stationcinema.com/event/110906",
      "poster": "https://www.stationcinema.com/filmimages/small/110906.jpg",
      "rating": "LIVE",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/LIVEsml.gif",
      "runtime": 350,
      "times": [
       {
@@ -1184,6 +1237,7 @@
      "url": "https://www.stationcinema.com/event/110901",
      "poster": "https://www.stationcinema.com/filmimages/small/110901.jpg",
      "rating": "PG",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/PGsml.png",
      "runtime": 95,
      "times": [
       {
@@ -1205,6 +1259,7 @@
      "url": "https://www.stationcinema.com/event/113311",
      "poster": "https://www.stationcinema.com/customFilmImages/113311_0.jpg",
      "rating": "12A",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 100,
      "times": [
       {
@@ -1226,6 +1281,7 @@
      "url": "https://www.stationcinema.com/event/110907",
      "poster": "https://www.stationcinema.com/filmimages/small/110907.jpg",
      "rating": "LIVE",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/LIVEsml.gif",
      "runtime": 210,
      "times": [
       {
@@ -1247,6 +1303,7 @@
      "url": "https://www.stationcinema.com/event/114474",
      "poster": "https://www.stationcinema.com/customFilmImages/114474_1.jpg",
      "rating": "tbc",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/tbcsml.gif",
      "runtime": 100,
      "times": [
       {
@@ -1268,6 +1325,7 @@
      "url": "https://www.stationcinema.com/event/110908",
      "poster": "https://www.stationcinema.com/filmimages/small/110908.jpg",
      "rating": "LIVE",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/LIVEsml.gif",
      "runtime": 170,
      "times": [
       {
@@ -1289,6 +1347,7 @@
      "url": "https://www.stationcinema.com/event/110916",
      "poster": "https://www.stationcinema.com/filmimages/small/110916.jpg",
      "rating": "LIVE",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/LIVEsml.gif",
      "runtime": 180,
      "times": [
       {
@@ -1310,6 +1369,7 @@
      "url": "https://www.stationcinema.com/event/113296",
      "poster": "https://www.stationcinema.com/customFilmImages/113296_0.jpg",
      "rating": "LIVE",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/LIVEsml.gif",
      "runtime": 90,
      "times": [
       {
@@ -1331,6 +1391,7 @@
      "url": "https://www.stationcinema.com/event/110908",
      "poster": "https://www.stationcinema.com/filmimages/small/110908.jpg",
      "rating": "LIVE",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/LIVEsml.gif",
      "runtime": 170,
      "times": [
       {
@@ -1352,6 +1413,7 @@
      "url": "https://www.stationcinema.com/event/110917",
      "poster": "https://www.stationcinema.com/filmimages/small/110917.jpg",
      "rating": "LIVE",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/LIVEsml.gif",
      "runtime": 264,
      "times": [
       {
@@ -1373,6 +1435,7 @@
      "url": "https://www.stationcinema.com/event/110909",
      "poster": "https://www.stationcinema.com/filmimages/small/110909.jpg",
      "rating": "LIVE",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/LIVEsml.gif",
      "runtime": 205,
      "times": [
       {
@@ -1394,6 +1457,7 @@
      "url": "https://www.stationcinema.com/event/110909",
      "poster": "https://www.stationcinema.com/filmimages/small/110909.jpg",
      "rating": "LIVE",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/LIVEsml.gif",
      "runtime": 205,
      "times": [
       {
@@ -1415,6 +1479,7 @@
      "url": "https://www.stationcinema.com/event/110918",
      "poster": "https://www.stationcinema.com/filmimages/small/110918.jpg",
      "rating": "LIVE",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/LIVEsml.gif",
      "runtime": 201,
      "times": [
       {
@@ -1436,6 +1501,7 @@
      "url": "https://www.stationcinema.com/event/110910",
      "poster": "https://www.stationcinema.com/filmimages/small/110910.jpg",
      "rating": "LIVE",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/LIVEsml.gif",
      "runtime": 195,
      "times": [
       {
@@ -1457,6 +1523,7 @@
      "url": "https://www.stationcinema.com/event/110910",
      "poster": "https://www.stationcinema.com/filmimages/small/110910.jpg",
      "rating": "LIVE",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/LIVEsml.gif",
      "runtime": 195,
      "times": [
       {
@@ -1478,6 +1545,7 @@
      "url": "https://www.stationcinema.com/event/110902",
      "poster": "https://www.stationcinema.com/filmimages/small/110902.jpg",
      "rating": "PG",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/PGsml.png",
      "runtime": 90,
      "times": [
       {
@@ -1499,6 +1567,7 @@
      "url": "https://www.stationcinema.com/event/110902",
      "poster": "https://www.stationcinema.com/filmimages/small/110902.jpg",
      "rating": "PG",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/PGsml.png",
      "runtime": 90,
      "times": [
       {
@@ -1520,6 +1589,7 @@
      "url": "https://www.stationcinema.com/event/110902",
      "poster": "https://www.stationcinema.com/filmimages/small/110902.jpg",
      "rating": "PG",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/PGsml.png",
      "runtime": 90,
      "times": [
       {
@@ -1541,6 +1611,7 @@
      "url": "https://www.stationcinema.com/event/110911",
      "poster": "https://www.stationcinema.com/filmimages/small/110911.jpg",
      "rating": "LIVE",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/LIVEsml.gif",
      "runtime": 170,
      "times": [
       {
@@ -1562,6 +1633,7 @@
      "url": "https://www.stationcinema.com/event/110919",
      "poster": "https://www.stationcinema.com/filmimages/small/110919.jpg",
      "rating": "LIVE",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/LIVEsml.gif",
      "runtime": 365,
      "times": [
       {
@@ -1583,6 +1655,7 @@
      "url": "https://www.stationcinema.com/event/113253",
      "poster": "https://www.stationcinema.com/customFilmImages/113253_0.jpg",
      "rating": "LIVE",
+     "rating_img": "https://www.stationcinema.com/ratings/UK/LIVEsml.gif",
      "runtime": 120,
      "times": [
       {
