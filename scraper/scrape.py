@@ -83,6 +83,9 @@ def fetch(url, timeout=30):
     return decode(raw, charset)
 
 
+TIME_SAMPLES = []  # debugging: showtimes without a booking link
+
+
 class Page(HTMLParser):
     """Walks the page in order and collects one record per film block."""
 
@@ -110,6 +113,7 @@ class Page(HTMLParser):
             self.skip += 1
         elif tag == "a":
             self.a_href = a.get("href")
+            self.a_attrs = " ".join(str(v) for v in a.values() if v)
             if self.in_title:
                 self.title_href = self.a_href
         elif tag in HEADINGS:
@@ -129,6 +133,7 @@ class Page(HTMLParser):
             self.skip = max(0, self.skip - 1)
         elif tag == "a":
             self.a_href = None
+            self.a_attrs = ""
         elif tag in HEADINGS and self.in_title:
             self.in_title = False
             title = "".join(self.title_buf).strip()
@@ -181,10 +186,20 @@ class Page(HTMLParser):
         m = TIME_RE.match(t)
         if m:
             href = self.a_href or ""
+            link = None
+            if re.search(r"perfcode|admit-one", href, re.I):
+                link = urljoin(BASE, href)
+            else:
+                # look in the other attributes of the link (data-href, onclick ...)
+                m2 = re.search(r"https?://[^\s'\"<>]*(?:perfcode|admit-one)[^\s'\"<>]*", self.a_attrs, re.I)
+                if m2:
+                    link = m2.group(0)
+            if link is None and len(TIME_SAMPLES) < 4:
+                TIME_SAMPLES.append((t, href, self.a_attrs[:150]))
             self.cur["times"].append(
                 {
                     "time": f"{int(m.group(1)):02d}:{m.group(2)}",
-                    "url": urljoin(BASE, href) if "perfCode" in href else None,
+                    "url": link,
                 }
             )
 
@@ -440,6 +455,13 @@ def enrich(data, prev):
                 except Exception as e:
                     print(f"  could not read booking page: {e}")
                 time.sleep(PAUSE)
+    with_url = sum(1 for d in data["days"][:SCREEN_DAYS] for f in d["films"] for t in f["times"] if t.get("url"))
+    total = sum(len(f["times"]) for d in data["days"][:SCREEN_DAYS] for f in d["films"])
+    print(f"Showings with a booking link (first {SCREEN_DAYS} days): {with_url}/{total}")
+    if total and not with_url:
+        print("  No booking links recognised. Samples (time | href | link attributes):")
+        for s in TIME_SAMPLES:
+            print("   |", s)
     print(f"Screens found: {found}/{tried} booking pages checked")
     if tried and not found and sample:
         text = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", sample)
