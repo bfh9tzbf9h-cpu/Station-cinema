@@ -1,5 +1,8 @@
 {
   "ticker": "Welcome to the Station Cinema. Ask a member of staff or check out the website to see our upcoming films, dog friendly screenings and events!",
+  "coming_up_days": 2,
   "description_seconds": 20,
+  "ad_minutes": 0,
+  "season": "auto",
   "hidden_films": []
 }
