@@ -8,8 +8,10 @@ Usage:
     python scraper/scrape.py --file x.html  # parse a saved copy (for testing)
 """
 import json
+import os
 import re
 import sys
+import time
 import urllib.request
 from collections import Counter
 from datetime import date, datetime, timedelta, timezone
@@ -22,6 +24,12 @@ BASE = "https://www.stationcinema.com"
 OUT = "films.json"
 DEBUG_OUT = "debug_page.html"
 LONDON = ZoneInfo("Europe/London")
+
+# Extras (best effort - if any of this fails the listings are still saved)
+DETAIL_DAYS = 3   # fetch descriptions for films showing in the next N listed days
+SCREEN_DAYS = 2   # look up screen numbers for showings in the next N listed days
+PAUSE = 0.4       # seconds between requests, to be polite to the sites
+BUDGET = 240      # give up on extras after this many seconds
 
 MONTHS = {m: i for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split(), 1)}
 TAB_RE = re.compile(
@@ -42,7 +50,22 @@ VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "met
         "param", "source", "track", "wbr"}
 
 
-def fetch(url):
+def decode(raw, charset):
+    """UTF-8 if it is valid UTF-8, otherwise Windows-1252 (fixes curly quotes etc.)."""
+    try:
+        return raw.decode("utf-8")
+    except UnicodeDecodeError:
+        pass
+    cs = (charset or "cp1252").lower()
+    if cs in ("iso-8859-1", "latin-1", "latin1", "utf-8", "utf8"):
+        cs = "cp1252"
+    try:
+        return raw.decode(cs, errors="replace")
+    except LookupError:
+        return raw.decode("cp1252", errors="replace")
+
+
+def fetch(url, timeout=30):
     req = urllib.request.Request(
         url,
         headers={
@@ -54,15 +77,10 @@ def fetch(url):
             "Accept-Language": "en-GB,en;q=0.9",
         },
     )
-    with urllib.request.urlopen(req, timeout=30) as r:
+    with urllib.request.urlopen(req, timeout=timeout) as r:
         raw = r.read()
-        charset = (r.headers.get_content_charset() or "cp1252").lower()
-    if charset in ("iso-8859-1", "latin-1", "latin1"):
-        charset = "cp1252"  # superset; fixes curly quotes etc.
-    try:
-        return raw.decode(charset, errors="replace")
-    except LookupError:
-        return raw.decode("cp1252", errors="replace")
+        charset = r.headers.get_content_charset()
+    return decode(raw, charset)
 
 
 class Page(HTMLParser):
@@ -262,6 +280,180 @@ def build(html, today):
     }
 
 
+BLOCK_TAGS = {"p", "div", "h1", "h2", "h3", "h4", "h5", "h6", "li", "ul", "ol", "br",
+              "section", "article", "tr", "td", "table", "main", "aside", "blockquote"}
+JUNK_RE = re.compile(
+    r"watch trailer|book (now|tickets)|cookies?\b|privacy policy|terms (and|&) conditions|"
+    r"newsletter|all rights reserved|copyright",
+    re.I,
+)
+SCREEN_RE = re.compile(r"\bscreen\s*(?:no\.?\s*)?(\d|one|two|three)\b", re.I)
+SCREEN_WORDS = {"one": 1, "two": 2, "three": 3}
+
+
+class EventPage(HTMLParser):
+    """Splits a film page into blocks of visible text (one per paragraph/div/heading)."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.blocks, self.buf, self.skip, self.meta = [], [], 0, {}
+
+    def _flush(self):
+        t = re.sub(r"\s+", " ", "".join(self.buf)).strip()
+        if t:
+            self.blocks.append(t)
+        self.buf = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "meta":
+            a = dict(attrs)
+            k = (a.get("property") or a.get("name") or "").lower()
+            if k in ("og:description", "description") and a.get("content"):
+                self.meta.setdefault(k, a["content"])
+        if tag in ("script", "style", "noscript"):
+            self.skip += 1
+        if tag in BLOCK_TAGS:
+            self._flush()
+
+    def handle_endtag(self, tag):
+        if tag in ("script", "style", "noscript"):
+            self.skip = max(0, self.skip - 1)
+        if tag in BLOCK_TAGS:
+            self._flush()
+
+    def handle_data(self, data):
+        if not self.skip:
+            self.buf.append(data)
+
+    def close(self):
+        super().close()
+        self._flush()
+
+
+def clip(text, n):
+    text = text.strip()
+    if len(text) <= n:
+        return text
+    cut = text[:n]
+    k = max(cut.rfind(". "), cut.rfind("! "), cut.rfind("? "))
+    if k > n * 0.5:
+        return cut[: k + 1]
+    return cut.rsplit(" ", 1)[0].rstrip(",;:") + "..."
+
+
+def extract_description(html):
+    """The synopsis sits after the 'Running time' and genre lines on a film page."""
+    p = EventPage()
+    p.feed(html)
+    p.close()
+    blocks = p.blocks
+    start = next((i for i, b in enumerate(blocks) if "running time" in b.lower()), None)
+    cands = blocks[start + 1:] if start is not None else blocks
+    desc = ""
+    for i, b in enumerate(cands):
+        if len(b) >= 80 and not JUNK_RE.search(b):
+            desc = b
+            nxt = cands[i + 1] if i + 1 < len(cands) else ""
+            if len(desc) < 220 and len(nxt) >= 80 and not JUNK_RE.search(nxt):
+                desc += " " + nxt
+            break
+    if not desc:
+        for k in ("og:description", "description"):
+            m = re.sub(r"\s+", " ", p.meta.get(k, "")).strip()
+            if len(m) >= 60:
+                desc = m
+                break
+    return clip(desc, 650)
+
+
+def extract_screen(html):
+    """Look for 'Screen 2' (or 'Screen Two') on a booking page."""
+    body = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", html)
+    text = re.sub(r"<[^>]+>", " ", body)
+    m = SCREEN_RE.search(text) or re.search(r"Screen\s?(\d)\b", html)
+    if not m:
+        return None
+    v = m.group(1).lower()
+    n = SCREEN_WORDS.get(v) or int(v)
+    return n if 1 <= n <= 9 else None
+
+
+def enrich(data, prev):
+    """Add 'description' to each film and 'screen' to each showing (best effort)."""
+    start = time.time()
+    prev_desc, prev_screen = {}, {}
+    for d in (prev or {}).get("days", []):
+        for f in d.get("films", []):
+            if f.get("description"):
+                prev_desc[f["id"]] = f["description"]
+            for t in f.get("times", []):
+                if t.get("url") and t.get("screen"):
+                    prev_screen[t["url"]] = t["screen"]
+
+    # --- descriptions: one request per film (not per showing)
+    films = {}
+    for d in data["days"][:DETAIL_DAYS]:
+        for f in d["films"]:
+            films.setdefault(f["id"], f["url"])
+    desc, first_html = {}, None
+    for fid, url in films.items():
+        if time.time() - start > BUDGET:
+            print("Time budget reached; skipping remaining descriptions")
+            break
+        try:
+            html = fetch(url, 20)
+            first_html = first_html or html
+            text = extract_description(html)
+            if text:
+                desc[fid] = text
+        except Exception as e:
+            print(f"  could not read {url}: {e}")
+        time.sleep(PAUSE)
+    print(f"Descriptions found: {len(desc)}/{len(films)}")
+    if films and not desc and first_html:
+        p = EventPage()
+        p.feed(first_html)
+        p.close()
+        print("  Sample of text blocks on a film page (for debugging):")
+        for b in p.blocks[:30]:
+            print("   |", b[:110])
+
+    # --- screens: one request per showing, only for the next couple of days
+    screens, tried, found, sample = {}, 0, 0, None
+    for d in data["days"][:SCREEN_DAYS]:
+        for f in d["films"]:
+            for t in f["times"]:
+                u = t.get("url")
+                if not u or u in screens:
+                    continue
+                if u in prev_screen:
+                    screens[u] = prev_screen[u]
+                    continue
+                if time.time() - start > BUDGET:
+                    continue
+                tried += 1
+                try:
+                    html = fetch(u, 20)
+                    sample = sample or html
+                    screens[u] = extract_screen(html)
+                    found += 1 if screens[u] else 0
+                except Exception as e:
+                    print(f"  could not read booking page: {e}")
+                time.sleep(PAUSE)
+    print(f"Screens found: {found}/{tried} booking pages checked")
+    if tried and not found and sample:
+        text = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", sample)
+        text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", text)).strip()
+        print("  Screen number not found. Start of booking page text (for debugging):")
+        print("   |", text[:500])
+
+    for d in data["days"]:
+        for f in d["films"]:
+            f["description"] = desc.get(f["id"]) or prev_desc.get(f["id"], "")
+            for t in f["times"]:
+                t["screen"] = screens.get(t.get("url")) or prev_screen.get(t.get("url"))
+
+
 def diagnose(html):
     """Print a short description of what the server actually sent (for debugging)."""
     flat = re.sub(r"\s+", " ", html)
@@ -293,6 +485,17 @@ def main():
         else:
             html = fetch(URL)
         data = build(html, datetime.now(LONDON).date())
+        if "--file" not in sys.argv:  # extras need the internet
+            prev = None
+            try:
+                with open(OUT, encoding="utf-8") as fh:
+                    prev = json.load(fh)
+            except Exception:
+                pass
+            try:
+                enrich(data, prev)
+            except Exception as e:  # never lose the listings because of the extras
+                print(f"Extras skipped: {e}")
     except Exception as e:  # fail loudly; never overwrite good data with bad
         print(f"ERROR: {e}", file=sys.stderr)
         if html:
