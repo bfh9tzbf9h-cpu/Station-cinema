@@ -175,7 +175,8 @@
   scaleBox();
   var TZ = "Europe/London", HOLD = 20000;
   var DEFAULT_TICKER = "Welcome to the Station Cinema. Ask a member of staff or check out the website to see our upcoming films, dog friendly screenings and events!";
-  var settings = { ticker: DEFAULT_TICKER, hidden: [], seconds: 20, adMin: 0, linger: 10, comingDays: 2, season: "auto" };
+  var DEFAULT_NOAD = ["live", "opera", "ballet", "RBO", "National Theatre", "Bolshoi"];   // live / broadcast events have no adverts
+  var settings = { ticker: DEFAULT_TICKER, hidden: [], seconds: 20, adMin: 15, noAd: DEFAULT_NOAD.slice(), linger: 10, comingDays: 2, season: "auto" };
   var shownDay = null, fxSeason = "";
   var data = null, lastKey = "", cards = [], car = { key: "", ids: [], i: 0, timer: null, st: null, slides: [] };
 
@@ -258,9 +259,16 @@
     return true;
   }
   function isNew(f) { return !!(f.first_seen && f.first_seen > "2001" && f.first_seen >= addDays(londonNow().date, -7)); }
-  function endTime(start, runtime) {
+  function hasAds(title) {
+    for (var i = 0; i < settings.noAd.length; i++) {
+      var k = String(settings.noAd[i]).trim(); if (!k) continue;
+      if (new RegExp("\\b" + k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b", "i").test(title || "")) return false;
+    }
+    return true;
+  }
+  function endTime(start, runtime, title) {
     if (!runtime) return "";
-    var m = Math.round(secOf(start) / 60) + runtime + settings.adMin;
+    var m = Math.round(secOf(start) / 60) + runtime + (hasAds(title) ? settings.adMin : 0);
     m = m % 1440;
     return ("0" + Math.floor(m / 60)).slice(-2) + ":" + ("0" + (m % 60)).slice(-2);
   }
@@ -431,7 +439,7 @@
       var times = el("div", "times"), chips = [];
       f.times.forEach(function (t) {
         var c = el("span", "t"); c.appendChild(el("span", null, t.time));
-        var en = endTime(t.time, f.runtime); if (en) c.appendChild(el("i", "te", "Ends " + en));
+        var en = endTime(t.time, f.runtime, f.title); if (en) c.appendChild(el("i", "te", "Ends " + en));
         times.appendChild(c); chips.push({ node: c, time: t.time });
       });
       info.appendChild(times); card.appendChild(info); grid.appendChild(card);
@@ -486,12 +494,13 @@
     if (Object.prototype.toString.call(tk) === "[object Array]") tk = tk.filter(Boolean).join("   \u2022   ");
     var hid = (j.hidden_films || []).map(function (x) { return String(x).toLowerCase().trim(); }).filter(Boolean);
     var sec = +j.description_seconds; if (!(sec >= 8 && sec <= 90)) sec = 20;
-    var ad = +j.ad_minutes; if (!(ad >= 0 && ad <= 60)) ad = 0;
+    var ad = j.ad_minutes === undefined ? 15 : +j.ad_minutes; if (!(ad >= 0 && ad <= 60)) ad = 15;
+    var na = Object.prototype.toString.call(j.no_advert_keywords) === "[object Array]" ? j.no_advert_keywords.map(String) : DEFAULT_NOAD.slice();
     var lg = j.linger_minutes === undefined ? 10 : +j.linger_minutes; if (!(lg >= 0 && lg <= 30)) lg = 10;
     var cu = j.coming_up_days === undefined ? 2 : +j.coming_up_days; if (!(cu >= 0 && cu <= 5)) cu = 2;
     var se = String(j.season || "auto").toLowerCase();
-    var changed = hid.join("|") !== settings.hidden.join("|") || sec !== settings.seconds || ad !== settings.adMin || lg !== settings.linger;
-    settings = { ticker: String(tk), hidden: hid, seconds: sec, adMin: ad, linger: lg, comingDays: cu, season: se };
+    var changed = hid.join("|") !== settings.hidden.join("|") || sec !== settings.seconds || ad !== settings.adMin || lg !== settings.linger || na.join("|") !== settings.noAd.join("|");
+    settings = { ticker: String(tk), hidden: hid, seconds: sec, adMin: ad, noAd: na, linger: lg, comingDays: cu, season: se };
     HOLD = sec * 1000;
     refreshTicker(londonNow());
     if (changed) { car.key = ""; lastKey = ""; tick(); }
