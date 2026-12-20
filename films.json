@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T05:22:52+00:00",
+ "generated": "2026-12-20T14:48:06+00:00",
  "source": "https://www.stationcinema.com/whatson",
  "days": [
   {
@@ -14,11 +14,6 @@
      "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 151,
      "times": [
-      {
-       "time": "13:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48774",
-       "screen": null
-      },
       {
        "time": "17:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48773",
@@ -44,42 +39,6 @@
       }
      ],
      "description": "This November, Johnny Depp is Ebenezer Scrooge. The classic Christmas tale. Told like never before. From Ti West, Ebenezer also stars Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, with Tramell Tillman and Ian McKellen.",
-     "first_seen": "2000-01-01"
-    },
-    {
-     "id": "110905",
-     "title": "RBO 26/27: The Nutcracker",
-     "url": "https://www.stationcinema.com/event/110905",
-     "poster": "https://www.stationcinema.com/filmimages/small/110905.jpg",
-     "rating": "LIVE",
-     "rating_img": "https://www.stationcinema.com/ratings/UK/LIVEsml.gif",
-     "runtime": 140,
-     "times": [
-      {
-       "time": "14:00",
-       "url": null,
-       "screen": null
-      }
-     ],
-     "description": "At a cosy Christmas party, young Clara meets the mysterious magician Drosselmeyer, who gives her a nutcracker doll. When the guests have departed and the house is asleep, Clara sneaks downstairs in search of the doll. Instead, she finds Drosselmeyer, who whisks her away on a journey into a whole world of enchantment: fantastical landscapes of flurried snow and glittering confection where toys come alive and the magic never stops. Peter Wright’s production of this festive family favourite sparkles to the wondrous swell of Tchaikovsky’s orchestral score, alongside the glow and grandeur of Julia Trevelyan Oman’s period designs.",
-     "first_seen": "2000-01-01"
-    },
-    {
-     "id": "100429",
-     "title": "The Cat In The Hat",
-     "url": "https://www.stationcinema.com/event/100429",
-     "poster": "https://www.stationcinema.com/customFilmImages/100429_0.jpg",
-     "rating": "PG",
-     "rating_img": "https://www.stationcinema.com/ratings/UK/PGsml.png",
-     "runtime": 113,
-     "times": [
-      {
-       "time": "14:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49009",
-       "screen": null
-      }
-     ],
-     "description": "Meet the Cat In The Hat you don’t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme. Doing what he does best, the Cat – voiced by Bill Hader – spreads joy to kids in his hilarious, signature, and singularly irreverent way, transporting them and audiences on a fantastical journey through a world they’ve never seen before. In the film, our hero takes on his toughest assignment yet for the I.I.I.I.",
      "first_seen": "2000-01-01"
     },
     {
