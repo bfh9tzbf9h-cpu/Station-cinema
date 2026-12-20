@@ -63,6 +63,9 @@
   @keyframes endglow { 0%,100% { opacity:.7; text-shadow:0 0 .15em rgba(255,214,120,.3) } 50% { opacity:1; text-shadow:0 0 .6em rgba(255,214,120,1), 0 0 1.1em rgba(255,200,90,.6) } }
   .newb { background:var(--gold); color:#3a0019; border-radius:.3em; padding:0 .5em; font-weight:800; letter-spacing:.07em; }
   .dep.board b { animation: pulse 1.6s ease-in-out infinite; }
+  .dep.late b { color:#ff5a4d; animation: latepulse 1.1s ease-in-out infinite; }
+  .t.live { color:#ff6a5c; border-color:#ff5a4d; animation: latepulse 1.1s ease-in-out infinite; }
+  @keyframes latepulse { 0%,100% { opacity:.75; text-shadow:0 0 .1em rgba(255,70,50,.3) } 50% { opacity:1; text-shadow:0 0 .5em rgba(255,70,50,1), 0 0 1.1em rgba(255,60,40,.65) } }
   .t.past { opacity:.3; text-decoration:line-through; }
   .empty { grid-column:1 / -1; grid-row:1 / -1; display:flex; align-items:center; justify-content:center;
     font-family: Georgia, serif; font-size:calc(4 * var(--vh)); color:var(--muted); text-align:center; padding:calc(4 * var(--vw)); }
@@ -172,7 +175,7 @@
   scaleBox();
   var TZ = "Europe/London", HOLD = 20000;
   var DEFAULT_TICKER = "Welcome to the Station Cinema. Ask a member of staff or check out the website to see our upcoming films, dog friendly screenings and events!";
-  var settings = { ticker: DEFAULT_TICKER, hidden: [], seconds: 20, adMin: 0, comingDays: 2, season: "auto" };
+  var settings = { ticker: DEFAULT_TICKER, hidden: [], seconds: 20, adMin: 0, linger: 10, comingDays: 2, season: "auto" };
   var shownDay = null, fxSeason = "";
   var data = null, lastKey = "", cards = [], car = { key: "", ids: [], i: 0, timer: null, st: null, slides: [] };
 
@@ -277,7 +280,7 @@
       var d = days[i], films = d.films.filter(isShown);
       if (d.date === now.date) {
         films = films.filter(function (f) {
-          return !f.times.length || f.times.some(function (t) { return t.time >= now.time; });
+          return !f.times.length || f.times.some(function (t) { return secOf(t.time) + settings.linger * 60 > now.sec; });
         });
       }
       if (films.length) return { date: d.date, films: films };
@@ -356,36 +359,37 @@
   function nextShow(f, isToday, now) {
     for (var i = 0; i < f.times.length; i++) {
       var s = secOf(f.times[i].time);
-      if (!isToday || s - now.sec > -60) return { t: f.times[i], s: s };
+      if (!isToday || s - now.sec > -settings.linger * 60) return { t: f.times[i], s: s };
     }
     return null;
   }
   function updateLive(now) {
     cards.forEach(function (c) {
       c.chips.forEach(function (x) {
-        var cls = "t" + (c.isToday && x.time < now.time ? " past" : "");
+        var st = secOf(x.time), gone = c.isToday && st + settings.linger * 60 <= now.sec, live = c.isToday && !gone && st <= now.sec;
+        var cls = "t" + (gone ? " past" : live ? " live" : "");
         if (x.node.className !== cls) x.node.className = cls;
       });
-      var ns = nextShow(c.f, c.isToday, now), txt = "", soon = false, val = "", pre = "", post = "";
+      var ns = nextShow(c.f, c.isToday, now), txt = "", soon = false, late = false, val = "", pre = "", post = "";
       if (ns) {
         var scr = "";
         if (c.isToday) {
           var rem = ns.s - now.sec;
           var last = c.f.times.length > 1 && ns.t === c.f.times[c.f.times.length - 1];
           var word = last ? "Last departure in " : "Next departing in ";
-          if (rem <= 0) { pre = ""; val = "Departing now"; post = scr; soon = true; }
+          if (rem <= 0) { pre = ""; val = "Departing now"; post = scr; soon = true; late = true; }   // showing started: stays up (red) for the linger time
           else if (rem < 60) { pre = word; val = "under a minute"; post = scr; soon = true; }
           else if (rem <= 300) { pre = ""; val = "Now boarding"; post = " \u00b7 " + (last ? "last departure " : "") + "in " + fmtIn(rem); soon = true; }
           else { pre = word; val = fmtIn(rem); post = scr; soon = rem <= 900; }
         } else { pre = "First departing at "; val = ns.t.time; post = scr; }
       }
-      txt = pre + "|" + val + "|" + post + "|" + soon;
+      txt = pre + "|" + val + "|" + post + "|" + soon + "|" + late;
       if (txt !== c.last) {
         c.last = txt; c.dep.textContent = "";
         if (pre) c.dep.appendChild(document.createTextNode(pre));
         if (val) c.dep.appendChild(el("b", null, val));
         if (post) c.dep.appendChild(document.createTextNode(post));
-        c.dep.className = "dep" + (soon ? " soon" : "");
+        c.dep.className = "dep" + (late ? " late" : soon ? " soon" : "");
       }
     });
   }
@@ -483,10 +487,11 @@
     var hid = (j.hidden_films || []).map(function (x) { return String(x).toLowerCase().trim(); }).filter(Boolean);
     var sec = +j.description_seconds; if (!(sec >= 8 && sec <= 90)) sec = 20;
     var ad = +j.ad_minutes; if (!(ad >= 0 && ad <= 60)) ad = 0;
+    var lg = j.linger_minutes === undefined ? 10 : +j.linger_minutes; if (!(lg >= 0 && lg <= 30)) lg = 10;
     var cu = j.coming_up_days === undefined ? 2 : +j.coming_up_days; if (!(cu >= 0 && cu <= 5)) cu = 2;
     var se = String(j.season || "auto").toLowerCase();
-    var changed = hid.join("|") !== settings.hidden.join("|") || sec !== settings.seconds || ad !== settings.adMin;
-    settings = { ticker: String(tk), hidden: hid, seconds: sec, adMin: ad, comingDays: cu, season: se };
+    var changed = hid.join("|") !== settings.hidden.join("|") || sec !== settings.seconds || ad !== settings.adMin || lg !== settings.linger;
+    settings = { ticker: String(tk), hidden: hid, seconds: sec, adMin: ad, linger: lg, comingDays: cu, season: se };
     HOLD = sec * 1000;
     refreshTicker(londonNow());
     if (changed) { car.key = ""; lastKey = ""; tick(); }
