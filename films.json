@@ -1,66 +1,7 @@
 {
- "generated": "2026-12-20T14:48:06+00:00",
+ "generated": "2026-12-21T05:48:19+00:00",
  "source": "https://www.stationcinema.com/whatson",
  "days": [
-  {
-   "date": "2026-12-20",
-   "films": [
-    {
-     "id": "105952",
-     "title": "Avengers: Doomsday",
-     "url": "https://www.stationcinema.com/event/105952",
-     "poster": "https://www.stationcinema.com/customFilmImages/105952_0.jpg",
-     "rating": "12A",
-     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
-     "runtime": 151,
-     "times": [
-      {
-       "time": "17:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48773",
-       "screen": null
-      }
-     ],
-     "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
-     "first_seen": "2000-01-01"
-    },
-    {
-     "id": "113257",
-     "title": "EBENEZER",
-     "url": "https://www.stationcinema.com/event/113257",
-     "poster": "https://www.stationcinema.com/customFilmImages/113257_0.jpg",
-     "rating": "12A",
-     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
-     "runtime": 115,
-     "times": [
-      {
-       "time": "17:45",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49010",
-       "screen": null
-      }
-     ],
-     "description": "This November, Johnny Depp is Ebenezer Scrooge. The classic Christmas tale. Told like never before. From Ti West, Ebenezer also stars Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, with Tramell Tillman and Ian McKellen.",
-     "first_seen": "2000-01-01"
-    },
-    {
-     "id": "4879",
-     "title": "White Christmas",
-     "url": "https://www.stationcinema.com/event/4879",
-     "poster": "https://www.stationcinema.com/customFilmImages/4879_0.jpg",
-     "rating": "U",
-     "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
-     "runtime": 120,
-     "times": [
-      {
-       "time": "17:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49008",
-       "screen": null
-      }
-     ],
-     "description": "Bing Crosby and Danny Kaye play nightclub entertainers Bob Wallace and Phil Davis, while Rosemary Clooney and Vera-Ellen are cast as singing-sister act Betty and Judy. The foursome travel to Vermont to visit Bob and Phils WII commanding officer, General Waverly (Dean Jagger, who looks and sounds like Dwight D. Eisenhower!), who now runs a rustic old inn. Discovering that the general is in dire financial straits, the four entertainers secretly make plans to bail the old guy out with a big musical show, enlisting the aid of Bob and Phils army buddies",
-     "first_seen": "2000-01-01"
-    }
-   ]
-  },
   {
    "date": "2026-12-21",
    "films": [
