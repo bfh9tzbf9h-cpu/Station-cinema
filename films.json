@@ -1,135 +1,7 @@
 {
- "generated": "2026-12-22T05:36:24+00:00",
+ "generated": "2026-12-23T05:37:00+00:00",
  "source": "https://www.stationcinema.com/whatson",
  "days": [
-  {
-   "date": "2026-12-22",
-   "films": [
-    {
-     "id": "105952",
-     "title": "Avengers: Doomsday",
-     "url": "https://www.stationcinema.com/event/105952",
-     "poster": "https://www.stationcinema.com/customFilmImages/105952_0.jpg",
-     "rating": "12A",
-     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
-     "runtime": 151,
-     "times": [
-      {
-       "time": "13:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49022",
-       "screen": null
-      },
-      {
-       "time": "15:15",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48778",
-       "screen": null
-      },
-      {
-       "time": "19:15",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48777",
-       "screen": null
-      }
-     ],
-     "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
-     "first_seen": "2000-01-01"
-    },
-    {
-     "id": "9017",
-     "title": "Die Hard",
-     "url": "https://www.stationcinema.com/event/9017",
-     "poster": "https://www.stationcinema.com/customFilmImages/9017_0.jpg",
-     "rating": "15",
-     "rating_img": "https://www.stationcinema.com/ratings/UK/15sml.png",
-     "runtime": 125,
-     "times": [
-      {
-       "time": "19:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49024",
-       "screen": null
-      }
-     ],
-     "description": "ON SALE NOW - It's Christmas time in L.A., and there's an employee party in progress on the 30th floor of the Nakatomi Corporation building. The revelry comes to a violent end when the partygoers are taken hostage by a group of terrorists headed by Hans Gruber (Alan Rickman), who plan to steal the 600 million dollars locked in Nakatomi's high-tech safe. In truth, Gruber and his henchmen are only pretending to be politically motivated to throw the authorities off track; also in truth, Gruber has no intention of allowing anyone to get out of the building alive. Meanwhile, New York cop John McClane (Bruce Willis) has come to L.A.",
-     "first_seen": "2000-01-01"
-    },
-    {
-     "id": "113257",
-     "title": "EBENEZER",
-     "url": "https://www.stationcinema.com/event/113257",
-     "poster": "https://www.stationcinema.com/customFilmImages/113257_0.jpg",
-     "rating": "12A",
-     "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
-     "runtime": 115,
-     "times": [
-      {
-       "time": "19:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49020",
-       "screen": null
-      }
-     ],
-     "description": "This November, Johnny Depp is Ebenezer Scrooge. The classic Christmas tale. Told like never before. From Ti West, Ebenezer also stars Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, with Tramell Tillman and Ian McKellen.",
-     "first_seen": "2000-01-01"
-    },
-    {
-     "id": "112582",
-     "title": "THE ANGRY BIRDS MOVIE 3",
-     "url": "https://www.stationcinema.com/event/112582",
-     "poster": "https://www.stationcinema.com/customFilmImages/112582_0.jpg",
-     "rating": "U",
-     "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
-     "runtime": 98,
-     "times": [
-      {
-       "time": "12:45",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49021",
-       "screen": null
-      },
-      {
-       "time": "16:45",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49023",
-       "screen": null
-      }
-     ],
-     "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
-     "first_seen": "2000-01-01"
-    },
-    {
-     "id": "100429",
-     "title": "The Cat In The Hat",
-     "url": "https://www.stationcinema.com/event/100429",
-     "poster": "https://www.stationcinema.com/customFilmImages/100429_0.jpg",
-     "rating": "PG",
-     "rating_img": "https://www.stationcinema.com/ratings/UK/PGsml.png",
-     "runtime": 113,
-     "times": [
-      {
-       "time": "13:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49019",
-       "screen": null
-      }
-     ],
-     "description": "Meet the Cat In The Hat you don’t know! In the wonderfully whimsical tradition of Dr Seuss, The Cat In The Hat comes to the big screen in his animated theatrical feature film debut, an all-new, epic adventure with an edge, where mischief, magic, and mayhem reign supreme. Doing what he does best, the Cat – voiced by Bill Hader – spreads joy to kids in his hilarious, signature, and singularly irreverent way, transporting them and audiences on a fantastical journey through a world they’ve never seen before. In the film, our hero takes on his toughest assignment yet for the I.I.I.I.",
-     "first_seen": "2000-01-01"
-    },
-    {
-     "id": "59350",
-     "title": "The Polar Express.",
-     "url": "https://www.stationcinema.com/event/59350",
-     "poster": "https://www.stationcinema.com/customFilmImages/59350_0.jpg",
-     "rating": "U",
-     "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
-     "runtime": 100,
-     "times": [
-      {
-       "time": "16:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49034",
-       "screen": null
-      }
-     ],
-     "description": "Directed by Robert Zemeckis and based on children's author Chris Van Allsburg's modern holiday classic of the same name, The Polar Express revolves around Billy (Hayden McFarland), who longs to believe in Santa Claus but finds it quite difficult to do so, what with his family's dogged insistence that all of it, from the North Pole, to the elves, to the man himself, is all just a myth. This all changes, however, on Christmas Eve, when a mysterious train visits Billy in the middle of the night, promising to take him and a group of other lucky children to the North Pole for a visit with Santa.",
-     "first_seen": "2000-01-01"
-    }
-   ]
-  },
   {
    "date": "2026-12-23",
    "films": [
@@ -208,7 +80,7 @@
      "times": [
       {
        "time": "19:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49031",
+       "url": null,
        "screen": null
       }
      ],
@@ -396,7 +268,7 @@
        "screen": null
       }
      ],
-     "description": "",
+     "description": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
      "first_seen": "2000-01-01"
     },
     {
@@ -424,7 +296,7 @@
        "screen": null
       }
      ],
-     "description": "",
+     "description": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
      "first_seen": "2000-01-01"
     },
     {
@@ -498,7 +370,7 @@
        "screen": null
       }
      ],
-     "description": "",
+     "description": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
      "first_seen": "2000-01-01"
     },
     {
@@ -526,7 +398,7 @@
        "screen": null
       }
      ],
-     "description": "",
+     "description": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
      "first_seen": "2000-01-01"
     },
     {
@@ -600,7 +472,7 @@
        "screen": null
       }
      ],
-     "description": "",
+     "description": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
      "first_seen": "2000-01-01"
     },
     {
@@ -628,7 +500,7 @@
        "screen": null
       }
      ],
-     "description": "",
+     "description": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
      "first_seen": "2000-01-01"
     },
     {
@@ -702,7 +574,7 @@
        "screen": null
       }
      ],
-     "description": "",
+     "description": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
      "first_seen": "2000-01-01"
     },
     {
@@ -730,7 +602,7 @@
        "screen": null
       }
      ],
-     "description": "",
+     "description": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
      "first_seen": "2000-01-01"
     },
     {
@@ -794,7 +666,7 @@
        "screen": null
       }
      ],
-     "description": "",
+     "description": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
      "first_seen": "2000-01-01"
     },
     {
@@ -817,7 +689,7 @@
        "screen": null
       }
      ],
-     "description": "",
+     "description": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
      "first_seen": "2000-01-01"
     },
     {
