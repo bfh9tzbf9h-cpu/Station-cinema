@@ -128,6 +128,7 @@
   @keyframes marquee { from { transform:translateX(0) } to { transform:translateX(-100%) } }
   footer { flex:none; height:calc(2.6 * var(--vh)); padding:0 calc(2.2 * var(--vw)); font-size:calc(1.5 * var(--vh)); color:var(--muted); text-align:right; opacity:.8; line-height:calc(2.6 * var(--vh)); }
   footer.stale { color:#ff9c9c; opacity:1; }
+  footer.offline { color:#e0b25a; opacity:.95; }
 </style>
 </head>
 <body>
@@ -177,7 +178,27 @@
   var DEFAULT_TICKER = "Welcome to the Station Cinema. Ask a member of staff or check out the website to see our upcoming films, dog friendly screenings and events!";
   var DEFAULT_NOAD = ["live", "opera", "ballet", "RBO", "National Theatre", "Bolshoi"];   // live / broadcast events have no adverts
   var settings = { ticker: DEFAULT_TICKER, hidden: [], seconds: 20, adMin: 15, noAd: DEFAULT_NOAD.slice(), linger: 10, comingDays: 2, season: "auto" };
-  var shownDay = null, fxSeason = "";
+  var shownDay = null, fxSeason = "", offline = false;
+  // ---------- offline helpers: remember the last good data on this device
+  function saveLocal(k, v) { try { localStorage.setItem("sc_" + k, JSON.stringify(v)); } catch (e) {} }
+  function readLocal(k) { try { var t = localStorage.getItem("sc_" + k); return t ? JSON.parse(t) : null; } catch (e) { return null; } }
+  function getJSON(url, ms) {
+    return new Promise(function (resolve, reject) {
+      var done = false, ctl = (typeof AbortController !== "undefined") ? new AbortController() : null;
+      var t = setTimeout(function () { if (!done) { done = true; if (ctl) ctl.abort(); reject(new Error("timeout")); } }, ms || 15000);
+      fetch(url, ctl ? { signal: ctl.signal } : {}).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function (j) { if (!done) { done = true; clearTimeout(t); resolve(j); } })
+        .catch(function (e) { if (!done) { done = true; clearTimeout(t); reject(e); } });
+    });
+  }
+  function posterOf(f, img) {   // local copy first, the cinema's own image as a fallback
+    var remote = f.poster, local = f.poster_local;
+    img.onerror = function () {
+      if (local && img.src.indexOf(local) !== -1 && remote) { img.src = remote; img.onerror = function () { img.style.display = "none"; }; }
+      else img.style.display = "none";
+    };
+    if (local || remote) img.src = local || remote;
+  }
   var data = null, lastKey = "", cards = [], car = { key: "", ids: [], i: 0, timer: null, st: null, slides: [] };
 
   // ---------- faint film / ticket / popcorn pattern (inline SVG, no image files)
@@ -338,8 +359,7 @@
       var n = el("div", "slide");
       var sh = el("div", "sh"), sp = el("div", "sp"), img = el("img");
       img.alt = f.title; img.referrerPolicy = "no-referrer";
-      if (f.poster) img.src = f.poster;
-      img.onerror = function () { img.style.display = "none"; };
+      posterOf(f, img);
       sp.appendChild(img); sh.appendChild(sp);
       var st = el("div", "st");
       st.appendChild(el("div", "sti", f.title));
@@ -410,7 +430,7 @@
       label.textContent = "";
       setCarousel([]);
       grid.style.setProperty("--cols", 1); grid.style.setProperty("--rows", 1);
-      grid.appendChild(el("div", "empty", data.generated ? "No upcoming screenings listed." : "Waiting for the first listings update."));
+      grid.appendChild(el("div", "empty", data.generated ? "Please ask a member of staff for today\u2019s films." : "Waiting for the first listings update."));
       return;
     }
     var films = day.films.slice().sort(function (a, b) {
@@ -425,8 +445,7 @@
     films.forEach(function (f) {
       var card = el("div", "card"), pw = el("div", "pw"), img = el("img");
       img.alt = f.title; img.referrerPolicy = "no-referrer";
-      if (f.poster) img.src = f.poster;
-      img.onerror = function () { img.style.display = "none"; };
+      posterOf(f, img);
       pw.appendChild(img); card.appendChild(pw);
       var info = el("div", "info");
       info.appendChild(el("div", "title", f.title));
@@ -452,7 +471,8 @@
     document.getElementById("clock").textContent = now.time;
     if (!data) return;
     var day = pick(now);
-    var key = (day ? day.date + "|" + day.films.map(function (f) { return f.id; }).join(",") : "none") + "|" + data.generated;
+    if (day && day.date !== now.date && (offline || Date.now() - new Date(data.generated || 0).getTime() > 2 * 86400000)) day = null;   // saved data must have today in it
+    var key = (offline ? "off|" : "on|") + (day ? day.date + "|" + day.films.map(function (f) { return f.id; }).join(",") : "none") + "|" + data.generated;
     var label = document.getElementById("dateFull");
     if (key !== lastKey) {
       lastKey = key;
@@ -468,9 +488,15 @@
     }
     updateLive(now);
     updateSeason(now);
+    if (wxAt && Date.now() - wxAt > 4 * 3600000) { document.getElementById("wx").style.display = "none"; }
 
     var foot = document.getElementById("foot");
-    if (data.generated) {
+    if (offline && data.generated) {
+      var g2 = new Date(data.generated);
+      foot.textContent = "No internet connection \u00b7 listings may be out of date \u00b7 last updated " +
+        g2.toLocaleString("en-GB", { timeZone: TZ, day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+      foot.className = "offline";
+    } else if (data.generated) {
       var gen = new Date(data.generated);
       var old = Date.now() - gen.getTime() > 3 * 86400000;
       foot.textContent = "Listings updated " + gen.toLocaleString("en-GB", { timeZone: TZ, day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) +
@@ -479,11 +505,25 @@
     }
   }
 
+  var loadDelay = 15000, loadTimer = null;
+  function sched(ms) { clearTimeout(loadTimer); loadTimer = setTimeout(load, ms); }
   function load() {
-    fetch("films.json?v=" + Date.now())
-      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (j) { data = j; lastKey = ""; tick(); })
-      .catch(function () { /* keep showing the last good data */ });
+    clearTimeout(loadTimer);
+    getJSON("films.json?v=" + Date.now(), 20000)
+      .then(function (j) {
+        if (!j || !j.days) throw new Error("bad data");
+        data = j; offline = false; lastKey = ""; saveLocal("films", j); loadDelay = 15000; tick();
+        try {   // tell the offline helper which posters are still needed
+          var keep = [], seen = {};
+          j.days.forEach(function (d) { d.films.forEach(function (f) { if (f.poster_local && !seen[f.poster_local]) { seen[f.poster_local] = 1; keep.push(f.poster_local); } }); });
+          if (navigator.serviceWorker && navigator.serviceWorker.controller) navigator.serviceWorker.controller.postMessage({ type: "keep-posters", urls: keep });
+        } catch (e) {}
+        sched(30 * 60 * 1000);
+      })
+      .catch(function () {
+        offline = true; lastKey = ""; if (data) tick();   // keep showing the last good data
+        sched(loadDelay); loadDelay = 15000;
+      });
   }
 
   // ---------- settings.json (optional): ticker text, hidden films, seconds per description
@@ -592,12 +632,14 @@
     var w = tk.scrollWidth + BOXW;   // distance travelled per loop (px)
     tk.style.animationDuration = Math.max(20, Math.round(w / (BOXW * 0.06))) + "s";
   }
+  var setDelay = 20000;
   function loadSettings() {
-    fetch("settings.json?v=" + Date.now())
-      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(applySettings)
-      .catch(function () { if (!loadSettings.done) applySettings({}); })
-      .then(function () { loadSettings.done = true; });
+    getJSON("settings.json?v=" + Date.now(), 15000)
+      .then(function (j) { saveLocal("settings", j); applySettings(j); loadSettings.done = true; setDelay = 20000; setTimeout(loadSettings, 10 * 60 * 1000); })
+      .catch(function () {
+        if (!loadSettings.done) { applySettings(readLocal("settings") || {}); loadSettings.done = true; }
+        setTimeout(loadSettings, setDelay); setDelay = 20000;
+      });
   }
 
   // ---------- local weather (Richmond, North Yorkshire) from open-meteo.com (no key needed)
@@ -625,17 +667,18 @@
     if (code >= 95) return ["storm", "Thunderstorms"];
     return ["cloud", "Cloudy"];
   }
+  var wxAt = 0;
+  function showWeather(c) {
+    var info = wxInfo(c.weather_code, c.is_day === 1);
+    document.getElementById("wxIcon").innerHTML = '<svg viewBox="0 0 48 48" fill="none" stroke="#d9b45a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">' + WX[info[0]] + '</svg>';
+    document.getElementById("wxT").textContent = Math.round(c.temperature_2m) + "\u00b0C";
+    document.getElementById("wxD").textContent = info[1];
+    document.getElementById("wx").style.display = "flex";
+  }
   function loadWeather() {
-    fetch("https://api.open-meteo.com/v1/forecast?latitude=54.404&longitude=-1.737&current=temperature_2m,weather_code,is_day&timezone=Europe%2FLondon")
-      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (j) {
-        var c = j.current, info = wxInfo(c.weather_code, c.is_day === 1);
-        document.getElementById("wxIcon").innerHTML = '<svg viewBox="0 0 48 48" fill="none" stroke="#d9b45a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">' + WX[info[0]] + '</svg>';
-        document.getElementById("wxT").textContent = Math.round(c.temperature_2m) + "\u00b0C";
-        document.getElementById("wxD").textContent = info[1];
-        document.getElementById("wx").style.display = "flex";
-      })
-      .catch(function () { setTimeout(loadWeather, 60 * 1000); /* keep the last reading and try again in a minute */ });
+    getJSON("https://api.open-meteo.com/v1/forecast?latitude=54.404&longitude=-1.737&current=temperature_2m,weather_code,is_day&timezone=Europe%2FLondon", 15000)
+      .then(function (j) { wxAt = Date.now(); saveLocal("weather", { at: wxAt, c: j.current }); showWeather(j.current); setTimeout(loadWeather, 15 * 60 * 1000); })
+      .catch(function () { setTimeout(loadWeather, 60 * 1000); /* keep the last reading, try again in a minute */ });
   }
 
   document.getElementById("logo").onerror = function () {
@@ -643,11 +686,16 @@
     this.parentNode.replaceChild(t, this);
   };
   document.getElementById("clock").textContent = londonNow().time;
+  (function restore() {   // show the last good screen straight away, before the network answers
+    var f = readLocal("films"); if (f && f.days) { data = f; }
+    var st = readLocal("settings"); if (st) applySettings(st);
+    var w = readLocal("weather"); if (w && w.c && Date.now() - w.at < 4 * 3600000) { wxAt = w.at; try { showWeather(w.c); } catch (e) {} }
+    if (data) tick();
+  })();
   load(); loadSettings(); loadWeather();
   setInterval(tick, 1000);              // clock, countdowns, rolling to the next day
-  setInterval(load, 30 * 60 * 1000);    // re-read films.json every 30 minutes
-  setInterval(loadSettings, 10 * 60 * 1000);
-  setInterval(loadWeather, 15 * 60 * 1000);
+  window.addEventListener("online", function () { loadDelay = 15000; load(); });
+  try { if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(function () {}); } catch (e) {}
   window.addEventListener("resize", function () { scaleBox(); car.slides.forEach(fit); if (car.slides[car.i]) startScroll(car.slides[car.i]); });
 })();
 </script>
