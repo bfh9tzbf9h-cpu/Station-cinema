@@ -2,8 +2,8 @@ name: Update listings
 
 on:
   schedule:
-    - cron: "0 5 * * *"
-  workflow_dispatch:
+    - cron: "0 5 * * *"   # every day at 05:00 UTC
+  workflow_dispatch:       # lets you run it by hand from the Actions tab
 
 permissions:
   contents: write
@@ -33,5 +33,6 @@ jobs:
         run: |
           git config user.name "listings-bot"
           git config user.email "listings-bot@users.noreply.github.com"
-          git add films.json
+          mkdir -p posters
+          git add -A -- films.json posters
           git diff --cached --quiet || (git commit -m "Update listings" && git push)
