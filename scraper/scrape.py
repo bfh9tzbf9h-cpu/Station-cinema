@@ -83,6 +83,56 @@ def fetch(url, timeout=30):
     return decode(raw, charset)
 
 
+def fetch_bytes(url, timeout=30):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read()
+
+
+POSTER_DIR = "posters"
+
+
+def download_posters(data, fetcher=None):
+    """Save each listed film's poster (original quality) into posters/ and delete the rest."""
+    fetcher = fetcher or fetch_bytes
+    os.makedirs(POSTER_DIR, exist_ok=True)
+    keep = set()
+    got = {}
+    for day in data["days"]:
+        for f in day["films"]:
+            url = f.get("poster")
+            if not url:
+                continue
+            if url not in got:
+                ext = os.path.splitext(url.split("?")[0])[1].lower()
+                if ext not in (".jpg", ".jpeg", ".png", ".webp", ".gif"):
+                    ext = ".jpg"
+                name = re.sub(r"[^A-Za-z0-9_-]", "", str(f["id"])) or "film"
+                rel = f"{POSTER_DIR}/{name}{ext}"
+                path = rel
+                if not os.path.exists(path):
+                    try:
+                        blob = fetcher(url)
+                        if 500 < len(blob) < 5_000_000:
+                            with open(path, "wb") as fh:
+                                fh.write(blob)
+                        else:
+                            print(f"Poster skipped (odd size): {url}")
+                    except Exception as e:
+                        print(f"Poster not saved ({url}): {e}")
+                got[url] = rel if os.path.exists(path) else None
+            if got[url]:
+                f["poster_local"] = got[url]
+                keep.add(os.path.basename(got[url]))
+    for fn in os.listdir(POSTER_DIR):
+        if fn not in keep:
+            try:
+                os.remove(os.path.join(POSTER_DIR, fn))
+            except OSError:
+                pass
+    print(f"Posters: {len(keep)} saved locally")
+
+
 TIME_SAMPLES = []  # debugging: showtimes without a booking link
 
 
@@ -503,6 +553,10 @@ def main():
                 enrich(data, prev)
             except Exception as e:  # never lose the listings because of the extras
                 print(f"Extras skipped: {e}")
+            try:
+                download_posters(data)
+            except Exception as e:
+                print(f"Poster download skipped: {e}")
             try:
                 mark_new(data, prev, datetime.now(LONDON).date().isoformat())
             except Exception as e:
