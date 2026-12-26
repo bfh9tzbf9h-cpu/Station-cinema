@@ -119,6 +119,13 @@
     animation-name: rise; }
   #fx.summer::before { content:""; position:absolute; top:calc(-30 * var(--vh)); right:calc(-18 * var(--vh)); width:calc(70 * var(--vh)); height:calc(70 * var(--vh)); border-radius:50%;
     background:radial-gradient(circle, rgba(255,214,120,.16), rgba(255,214,120,0) 65%); }
+  .p.ice { border-radius:12%; background:rgba(205,230,255,.7); box-shadow:0 0 calc(.6 * var(--vh)) rgba(190,225,255,.6); transform:rotate(45deg); }
+  #fx.newyear::before { content:""; position:absolute; top:0; left:0; right:0; bottom:0;
+    box-shadow:inset 0 0 calc(14 * var(--vh)) rgba(170,210,255,.08), inset 0 calc(-8 * var(--vh)) calc(12 * var(--vh)) rgba(200,225,255,.04); }
+  .fwb { position:absolute; width:0; height:0; }
+  .fwb i { position:absolute; left:0; top:0; width:calc(.75 * var(--vh)); height:calc(.75 * var(--vh)); margin:calc(-.37 * var(--vh)); border-radius:50%; background:var(--c);
+    box-shadow:0 0 calc(.9 * var(--vh)) var(--c); opacity:0; animation: fwburst 2.6s cubic-bezier(.12,.7,.3,1) forwards; }
+  @keyframes fwburst { 0% { transform:translate(0,0); opacity:0 } 8% { opacity:var(--o) } 100% { transform:translate(var(--x), calc(var(--y) + 5 * var(--vh))); opacity:0 } }
   @keyframes fall { from { transform:translate3d(0,0,0) rotate(0deg) } to { transform:translate3d(var(--dx),calc(112 * var(--vh)),0) rotate(var(--r)) } }
   @keyframes rise { 0% { transform:translate3d(0,0,0); opacity:0 } 12% { opacity:var(--o,1) } 88% { opacity:var(--o,1) } 100% { transform:translate3d(var(--dx),calc(-112 * var(--vh)),0); opacity:0 } }
   #ticker { flex:none; height:calc(5.2 * var(--vh)); overflow:hidden; display:flex; align-items:center; border-top:1px solid var(--gold-soft);
@@ -570,7 +577,8 @@
   // ---------- seasonal effects (switched on by date; settings.json "season" can force one or "off")
   function seasonFor(iso) {
     var m = +iso.slice(5, 7), md = iso.slice(5);
-    if (md >= "12-01" || md === "01-01") return "christmas";      // 1 December to 1 January
+    if (md >= "12-25" || md === "01-01") return "newyear";         // 25 December to 1 January: ice and (gentle) fireworks
+    if (md >= "12-01") return "christmas";                          // 1 to 24 December
     return m <= 2 ? "winter" : m <= 5 ? "spring" : m <= 8 ? "summer" : "autumn";
   }
   function rnd(a, b) { return a + Math.random() * (b - a); }
@@ -595,11 +603,29 @@
       }
     }
   }
+  var fwTimer = null;
+  function fireworks(host) {   // a faint burst of sparks every so often
+    var b = el("div", "fwb"), cols = ["#e8c66a", "#d6ebff", "#ffffff", "#f0d9a0"], n = 18, r = rnd(9, 16), k;
+    b.style.left = rnd(8, 92).toFixed(1) + "%"; b.style.top = rnd(12, 55).toFixed(1) + "%";
+    for (k = 0; k < n; k++) {
+      var a = k / n * Math.PI * 2, rr = r * rnd(.75, 1), pt = el("i");
+      pt.style.setProperty("--x", vh((Math.cos(a) * rr).toFixed(2))); pt.style.setProperty("--y", vh((Math.sin(a) * rr).toFixed(2)));
+      pt.style.setProperty("--c", cols[(k + (r | 0)) % cols.length]); pt.style.setProperty("--o", rnd(.4, .6).toFixed(2));
+      b.appendChild(pt);
+    }
+    host.appendChild(b);
+    setTimeout(function () { if (b.parentNode) b.parentNode.removeChild(b); }, 3000);
+  }
   function buildFx(season) {
     var host = document.getElementById("fx");
+    clearInterval(fwTimer);
     host.textContent = ""; host.className = season;
+    if (season === "newyear") {
+      setTimeout(function () { if (host.className === "newyear") fireworks(host); }, 1500);
+      fwTimer = setInterval(function () { if (host.className === "newyear") fireworks(host); }, 9000);
+    }
     buildLights(season === "christmas");
-    var spec = { christmas: ["w", 42, 0.6, 1.6, 15, 27, 4], winter: ["w", 34, 0.6, 1.5, 16, 28, 4], spring: ["sp", 22, 1.2, 2.1, 18, 30, 9], autumn: ["a", 20, 1.8, 3.1, 15, 26, 8], summer: ["su", 24, 0.5, 1.2, 18, 32, 5] }[season];
+    var spec = { newyear: ["ice", 26, 0.45, 0.9, 20, 34, 2], christmas: ["w", 42, 0.6, 1.6, 15, 27, 4], winter: ["w", 34, 0.6, 1.5, 16, 28, 4], spring: ["sp", 22, 1.2, 2.1, 18, 30, 9], autumn: ["a", 20, 1.8, 3.1, 15, 26, 8], summer: ["su", 24, 0.5, 1.2, 18, 32, 5] }[season];
     if (!spec) return;
     var cols = ["#c8642a", "#d9a441", "#a8422a", "#b8862e"];
     for (var i = 0; i < spec[1]; i++) {
@@ -610,7 +636,7 @@
       p.style.setProperty("--dl", "-" + rnd(0, d).toFixed(1) + "s");     // negative delay: already mid-fall at start
       p.style.setProperty("--dx", "calc(" + rnd(-spec[6], spec[6]).toFixed(1) + " * var(--vw))");
       p.style.setProperty("--r", Math.round(rnd(180, 720) * (Math.random() < .5 ? -1 : 1)) + "deg");
-      p.style.setProperty("--o", spec[0] === "w" ? rnd(.35, .8).toFixed(2) : rnd(.45, .9).toFixed(2));
+      p.style.setProperty("--o", spec[0] === "ice" ? rnd(.2, .5).toFixed(2) : spec[0] === "w" ? rnd(.35, .8).toFixed(2) : rnd(.45, .9).toFixed(2));
       if (spec[0] === "a") p.style.setProperty("--c", cols[i % cols.length]);
       if (spec[0] === "su") p.style.left = rnd(0, 100).toFixed(1) + "%";
       host.appendChild(p);
