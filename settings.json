@@ -5,6 +5,6 @@
   "linger_minutes": 10,
   "ad_minutes": 15,
   "no_advert_keywords": ["live", "opera", "ballet", "RBO", "National Theatre", "Bolshoi"],
-  "season": "auto",
+  "season": "winter",
   "hidden_films": []
 }
