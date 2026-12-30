@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T05:40:33+00:00",
+ "generated": "2026-12-30T17:29:28+00:00",
  "source": "https://www.stationcinema.com/whatson",
  "days": [
   {
@@ -15,22 +15,16 @@
      "runtime": 151,
      "times": [
       {
-       "time": "12:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49061",
-       "screen": null
-      },
-      {
-       "time": "15:45",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49060",
-       "screen": null
-      },
-      {
        "time": "19:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49053",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
+     "trailer": "irVNGjRFZGk",
+     "qr": "M0 0h7v1h-7zM8 0h2v1h-2zM11 0h5v1h-5zM17 0h4v1h-4zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h3v1h-3zM12 1h2v1h-2zM16 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h1v1h-1zM16 2h1v1h-1zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h3v1h-3zM12 3h1v1h-1zM14 3h2v1h-2zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM10 4h1v1h-1zM14 4h1v1h-1zM16 4h3v1h-3zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM10 5h4v1h-4zM15 5h3v1h-3zM19 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM8 7h1v1h-1zM11 7h1v1h-1zM15 7h3v1h-3zM19 7h1v1h-1zM0 8h1v1h-1zM2 8h2v1h-2zM5 8h3v1h-3zM9 8h2v1h-2zM12 8h2v1h-2zM15 8h1v1h-1zM18 8h1v1h-1zM22 8h1v1h-1zM25 8h1v1h-1zM27 8h2v1h-2zM2 9h1v1h-1zM4 9h1v1h-1zM7 9h2v1h-2zM10 9h1v1h-1zM13 9h3v1h-3zM18 9h1v1h-1zM20 9h1v1h-1zM22 9h3v1h-3zM28 9h1v1h-1zM0 10h3v1h-3zM6 10h1v1h-1zM8 10h1v1h-1zM10 10h1v1h-1zM13 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h2v1h-2zM23 10h1v1h-1zM26 10h2v1h-2zM1 11h1v1h-1zM4 11h1v1h-1zM7 11h2v1h-2zM12 11h1v1h-1zM16 11h1v1h-1zM20 11h4v1h-4zM28 11h1v1h-1zM3 12h2v1h-2zM6 12h1v1h-1zM8 12h2v1h-2zM11 12h2v1h-2zM14 12h2v1h-2zM20 12h2v1h-2zM23 12h1v1h-1zM25 12h2v1h-2zM3 13h3v1h-3zM8 13h1v1h-1zM11 13h2v1h-2zM14 13h1v1h-1zM16 13h1v1h-1zM18 13h1v1h-1zM22 13h1v1h-1zM26 13h3v1h-3zM2 14h2v1h-2zM5 14h5v1h-5zM12 14h2v1h-2zM15 14h3v1h-3zM19 14h1v1h-1zM21 14h1v1h-1zM23 14h1v1h-1zM26 14h3v1h-3zM0 15h2v1h-2zM3 15h3v1h-3zM10 15h1v1h-1zM14 15h1v1h-1zM16 15h1v1h-1zM18 15h2v1h-2zM21 15h4v1h-4zM27 15h1v1h-1zM0 16h1v1h-1zM2 16h3v1h-3zM6 16h2v1h-2zM9 16h1v1h-1zM14 16h5v1h-5zM21 16h1v1h-1zM24 16h2v1h-2zM27 16h1v1h-1zM2 17h4v1h-4zM10 17h2v1h-2zM14 17h1v1h-1zM16 17h1v1h-1zM20 17h1v1h-1zM23 17h1v1h-1zM25 17h3v1h-3zM0 18h1v1h-1zM2 18h1v1h-1zM4 18h1v1h-1zM6 18h2v1h-2zM9 18h1v1h-1zM11 18h7v1h-7zM20 18h2v1h-2zM23 18h1v1h-1zM26 18h1v1h-1zM4 19h1v1h-1zM7 19h1v1h-1zM9 19h2v1h-2zM12 19h3v1h-3zM17 19h2v1h-2zM20 19h1v1h-1zM22 19h1v1h-1zM24 19h1v1h-1zM26 19h1v1h-1zM1 20h1v1h-1zM3 20h1v1h-1zM6 20h2v1h-2zM13 20h2v1h-2zM16 20h3v1h-3zM20 20h7v1h-7zM8 21h1v1h-1zM11 21h2v1h-2zM15 21h4v1h-4zM20 21h1v1h-1zM24 21h5v1h-5zM0 22h7v1h-7zM8 22h1v1h-1zM10 22h2v1h-2zM14 22h2v1h-2zM19 22h2v1h-2zM22 22h1v1h-1zM24 22h2v1h-2zM27 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h1v1h-1zM10 23h1v1h-1zM13 23h3v1h-3zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h2v1h-2zM28 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM9 24h1v1h-1zM12 24h1v1h-1zM16 24h1v1h-1zM18 24h1v1h-1zM20 24h5v1h-5zM26 24h1v1h-1zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM8 25h1v1h-1zM10 25h2v1h-2zM19 25h1v1h-1zM21 25h1v1h-1zM23 25h3v1h-3zM27 25h1v1h-1zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h1v1h-1zM10 26h2v1h-2zM14 26h1v1h-1zM17 26h2v1h-2zM20 26h1v1h-1zM23 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h2v1h-2zM15 27h1v1h-1zM17 27h2v1h-2zM20 27h1v1h-1zM23 27h3v1h-3zM27 27h1v1h-1zM0 28h7v1h-7zM8 28h3v1h-3zM12 28h1v1h-1zM14 28h1v1h-1zM17 28h2v1h-2zM20 28h2v1h-2zM23 28h3v1h-3zM27 28h1v1h-1z",
+     "live": false,
      "poster_local": "posters/105952.jpg",
      "first_seen": "2000-01-01"
     },
@@ -44,17 +38,16 @@
      "runtime": 140,
      "times": [
       {
-       "time": "15:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49058",
-       "screen": null
-      },
-      {
        "time": "19:15",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49057",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+     "trailer": "3_9vCamtuPY",
+     "qr": "M0 0h7v1h-7zM8 0h2v1h-2zM12 0h1v1h-1zM15 0h4v1h-4zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM11 1h4v1h-4zM16 1h1v1h-1zM20 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h3v1h-3zM12 2h1v1h-1zM14 2h4v1h-4zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM10 3h3v1h-3zM14 3h1v1h-1zM17 3h2v1h-2zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h1v1h-1zM13 4h3v1h-3zM18 4h2v1h-2zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h2v1h-2zM15 5h1v1h-1zM18 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM9 7h4v1h-4zM14 7h3v1h-3zM18 7h3v1h-3zM0 8h1v1h-1zM2 8h1v1h-1zM6 8h2v1h-2zM13 8h2v1h-2zM19 8h1v1h-1zM23 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM2 9h4v1h-4zM8 9h4v1h-4zM13 9h2v1h-2zM18 9h6v1h-6zM27 9h2v1h-2zM2 10h1v1h-1zM4 10h1v1h-1zM6 10h2v1h-2zM12 10h1v1h-1zM15 10h1v1h-1zM17 10h1v1h-1zM19 10h1v1h-1zM22 10h5v1h-5zM28 10h1v1h-1zM1 11h2v1h-2zM4 11h1v1h-1zM7 11h2v1h-2zM10 11h1v1h-1zM12 11h2v1h-2zM21 11h1v1h-1zM23 11h1v1h-1zM25 11h1v1h-1zM0 12h1v1h-1zM2 12h3v1h-3zM6 12h2v1h-2zM9 12h1v1h-1zM13 12h1v1h-1zM15 12h2v1h-2zM21 12h2v1h-2zM28 12h1v1h-1zM2 13h4v1h-4zM8 13h2v1h-2zM11 13h1v1h-1zM16 13h1v1h-1zM18 13h2v1h-2zM22 13h2v1h-2zM27 13h2v1h-2zM0 14h1v1h-1zM3 14h4v1h-4zM8 14h2v1h-2zM11 14h4v1h-4zM16 14h2v1h-2zM19 14h1v1h-1zM24 14h1v1h-1zM28 14h1v1h-1zM1 15h1v1h-1zM4 15h2v1h-2zM8 15h3v1h-3zM14 15h3v1h-3zM18 15h3v1h-3zM22 15h2v1h-2zM0 16h2v1h-2zM3 16h1v1h-1zM5 16h2v1h-2zM9 16h1v1h-1zM11 16h1v1h-1zM13 16h2v1h-2zM17 16h1v1h-1zM22 16h1v1h-1zM28 16h1v1h-1zM1 17h2v1h-2zM4 17h1v1h-1zM7 17h2v1h-2zM10 17h1v1h-1zM13 17h2v1h-2zM18 17h1v1h-1zM20 17h1v1h-1zM22 17h2v1h-2zM26 17h3v1h-3zM0 18h4v1h-4zM6 18h1v1h-1zM10 18h1v1h-1zM15 18h1v1h-1zM17 18h3v1h-3zM21 18h2v1h-2zM25 18h1v1h-1zM28 18h1v1h-1zM2 19h1v1h-1zM4 19h2v1h-2zM7 19h1v1h-1zM9 19h1v1h-1zM13 19h1v1h-1zM19 19h1v1h-1zM22 19h3v1h-3zM0 20h4v1h-4zM5 20h2v1h-2zM9 20h5v1h-5zM15 20h3v1h-3zM19 20h7v1h-7zM27 20h1v1h-1zM8 21h1v1h-1zM10 21h1v1h-1zM12 21h1v1h-1zM16 21h5v1h-5zM24 21h3v1h-3zM28 21h1v1h-1zM0 22h7v1h-7zM8 22h1v1h-1zM10 22h1v1h-1zM13 22h2v1h-2zM16 22h3v1h-3zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM28 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM10 23h3v1h-3zM14 23h3v1h-3zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM9 24h2v1h-2zM13 24h2v1h-2zM17 24h9v1h-9zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM9 25h1v1h-1zM11 25h1v1h-1zM13 25h2v1h-2zM17 25h1v1h-1zM19 25h3v1h-3zM24 25h4v1h-4zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h4v1h-4zM13 26h1v1h-1zM15 26h1v1h-1zM21 26h1v1h-1zM24 26h1v1h-1zM27 26h2v1h-2zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h2v1h-2zM12 27h2v1h-2zM17 27h1v1h-1zM20 27h2v1h-2zM23 27h1v1h-1zM25 27h1v1h-1zM0 28h7v1h-7zM8 28h2v1h-2zM11 28h1v1h-1zM13 28h5v1h-5zM19 28h2v1h-2zM22 28h2v1h-2zM28 28h1v1h-1z",
+     "live": false,
      "poster_local": "posters/105951.jpg",
      "first_seen": "2000-01-01"
     },
@@ -68,42 +61,17 @@
      "runtime": 120,
      "times": [
       {
-       "time": "12:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49055",
-       "screen": null
-      },
-      {
-       "time": "15:45",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49054",
-       "screen": null
-      },
-      {
        "time": "19:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49059",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
+     "trailer": "nIw1O3zvOfE",
+     "qr": "M0 0h7v1h-7zM8 0h1v1h-1zM11 0h5v1h-5zM19 0h1v1h-1zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM10 1h2v1h-2zM13 1h1v1h-1zM16 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h4v1h-4zM16 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h1v1h-1zM10 3h1v1h-1zM12 3h1v1h-1zM14 3h2v1h-2zM17 3h1v1h-1zM19 3h1v1h-1zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h1v1h-1zM14 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM12 5h2v1h-2zM15 5h3v1h-3zM19 5h2v1h-2zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM8 7h1v1h-1zM12 7h1v1h-1zM15 7h3v1h-3zM20 7h1v1h-1zM0 8h1v1h-1zM2 8h2v1h-2zM5 8h3v1h-3zM9 8h1v1h-1zM12 8h2v1h-2zM15 8h1v1h-1zM17 8h4v1h-4zM22 8h1v1h-1zM25 8h1v1h-1zM27 8h2v1h-2zM0 9h1v1h-1zM3 9h3v1h-3zM7 9h1v1h-1zM9 9h7v1h-7zM19 9h1v1h-1zM22 9h3v1h-3zM28 9h1v1h-1zM1 10h7v1h-7zM10 10h4v1h-4zM16 10h1v1h-1zM18 10h1v1h-1zM21 10h1v1h-1zM23 10h1v1h-1zM26 10h2v1h-2zM0 11h2v1h-2zM3 11h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM11 11h1v1h-1zM16 11h1v1h-1zM20 11h4v1h-4zM28 11h1v1h-1zM1 12h8v1h-8zM10 12h2v1h-2zM14 12h2v1h-2zM20 12h2v1h-2zM23 12h1v1h-1zM25 12h2v1h-2zM0 13h2v1h-2zM4 13h2v1h-2zM10 13h1v1h-1zM12 13h1v1h-1zM14 13h1v1h-1zM16 13h1v1h-1zM19 13h1v1h-1zM22 13h1v1h-1zM26 13h3v1h-3zM0 14h1v1h-1zM2 14h1v1h-1zM4 14h3v1h-3zM8 14h3v1h-3zM12 14h2v1h-2zM15 14h7v1h-7zM23 14h1v1h-1zM26 14h3v1h-3zM0 15h1v1h-1zM2 15h1v1h-1zM4 15h2v1h-2zM8 15h1v1h-1zM10 15h2v1h-2zM14 15h1v1h-1zM16 15h1v1h-1zM21 15h4v1h-4zM27 15h1v1h-1zM0 16h1v1h-1zM4 16h1v1h-1zM6 16h2v1h-2zM10 16h2v1h-2zM14 16h3v1h-3zM18 16h4v1h-4zM24 16h2v1h-2zM27 16h1v1h-1zM1 17h1v1h-1zM4 17h1v1h-1zM7 17h2v1h-2zM12 17h1v1h-1zM14 17h1v1h-1zM16 17h1v1h-1zM19 17h2v1h-2zM23 17h1v1h-1zM25 17h3v1h-3zM0 18h1v1h-1zM3 18h5v1h-5zM11 18h1v1h-1zM13 18h5v1h-5zM21 18h1v1h-1zM23 18h1v1h-1zM26 18h1v1h-1zM4 19h1v1h-1zM8 19h3v1h-3zM13 19h2v1h-2zM17 19h1v1h-1zM19 19h1v1h-1zM22 19h1v1h-1zM24 19h1v1h-1zM26 19h1v1h-1zM1 20h1v1h-1zM3 20h4v1h-4zM9 20h1v1h-1zM11 20h4v1h-4zM16 20h1v1h-1zM18 20h1v1h-1zM20 20h7v1h-7zM8 21h1v1h-1zM10 21h3v1h-3zM15 21h2v1h-2zM18 21h1v1h-1zM20 21h1v1h-1zM24 21h5v1h-5zM0 22h7v1h-7zM8 22h1v1h-1zM12 22h1v1h-1zM14 22h2v1h-2zM17 22h4v1h-4zM22 22h1v1h-1zM24 22h2v1h-2zM27 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h2v1h-2zM11 23h1v1h-1zM13 23h3v1h-3zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h2v1h-2zM28 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM12 24h1v1h-1zM16 24h1v1h-1zM18 24h1v1h-1zM20 24h5v1h-5zM26 24h1v1h-1zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM8 25h3v1h-3zM13 25h1v1h-1zM19 25h1v1h-1zM21 25h1v1h-1zM23 25h3v1h-3zM27 25h1v1h-1zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h1v1h-1zM12 26h2v1h-2zM17 26h2v1h-2zM20 26h1v1h-1zM23 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM13 27h1v1h-1zM15 27h1v1h-1zM17 27h2v1h-2zM20 27h1v1h-1zM23 27h3v1h-3zM27 27h1v1h-1zM0 28h7v1h-7zM8 28h2v1h-2zM11 28h2v1h-2zM17 28h2v1h-2zM20 28h2v1h-2zM23 28h3v1h-3zM27 28h1v1h-1z",
+     "live": false,
      "poster_local": "posters/112571.jpg",
-     "first_seen": "2000-01-01"
-    },
-    {
-     "id": "112582",
-     "title": "THE ANGRY BIRDS MOVIE 3",
-     "url": "https://www.stationcinema.com/event/112582",
-     "poster": "https://www.stationcinema.com/customFilmImages/112582_0.jpg",
-     "rating": "U",
-     "rating_img": "https://www.stationcinema.com/ratings/UK/Usml.png",
-     "runtime": 98,
-     "times": [
-      {
-       "time": "12:30",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49056",
-       "screen": null
-      }
-     ],
-     "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
-     "poster_local": "posters/112582.jpg",
      "first_seen": "2000-01-01"
     }
    ]
@@ -123,15 +91,20 @@
       {
        "time": "11:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49076",
-       "screen": null
+       "screen": null,
+       "senior": false
       },
       {
        "time": "14:45",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49075",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
+     "trailer": "irVNGjRFZGk",
+     "qr": "M0 0h7v1h-7zM8 0h2v1h-2zM11 0h5v1h-5zM17 0h4v1h-4zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h3v1h-3zM12 1h2v1h-2zM16 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h1v1h-1zM16 2h1v1h-1zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h3v1h-3zM12 3h1v1h-1zM14 3h2v1h-2zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM10 4h1v1h-1zM14 4h1v1h-1zM16 4h3v1h-3zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM10 5h4v1h-4zM15 5h3v1h-3zM19 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM8 7h1v1h-1zM11 7h1v1h-1zM15 7h3v1h-3zM19 7h1v1h-1zM0 8h1v1h-1zM2 8h2v1h-2zM5 8h3v1h-3zM9 8h2v1h-2zM12 8h2v1h-2zM15 8h1v1h-1zM18 8h1v1h-1zM22 8h1v1h-1zM25 8h1v1h-1zM27 8h2v1h-2zM2 9h1v1h-1zM4 9h1v1h-1zM7 9h2v1h-2zM10 9h1v1h-1zM13 9h3v1h-3zM18 9h1v1h-1zM20 9h1v1h-1zM22 9h3v1h-3zM28 9h1v1h-1zM0 10h3v1h-3zM6 10h1v1h-1zM8 10h1v1h-1zM10 10h1v1h-1zM13 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h2v1h-2zM23 10h1v1h-1zM26 10h2v1h-2zM1 11h1v1h-1zM4 11h1v1h-1zM7 11h2v1h-2zM12 11h1v1h-1zM16 11h1v1h-1zM20 11h4v1h-4zM28 11h1v1h-1zM3 12h2v1h-2zM6 12h1v1h-1zM8 12h2v1h-2zM11 12h2v1h-2zM14 12h2v1h-2zM20 12h2v1h-2zM23 12h1v1h-1zM25 12h2v1h-2zM3 13h3v1h-3zM8 13h1v1h-1zM11 13h2v1h-2zM14 13h1v1h-1zM16 13h1v1h-1zM18 13h1v1h-1zM22 13h1v1h-1zM26 13h3v1h-3zM2 14h2v1h-2zM5 14h5v1h-5zM12 14h2v1h-2zM15 14h3v1h-3zM19 14h1v1h-1zM21 14h1v1h-1zM23 14h1v1h-1zM26 14h3v1h-3zM0 15h2v1h-2zM3 15h3v1h-3zM10 15h1v1h-1zM14 15h1v1h-1zM16 15h1v1h-1zM18 15h2v1h-2zM21 15h4v1h-4zM27 15h1v1h-1zM0 16h1v1h-1zM2 16h3v1h-3zM6 16h2v1h-2zM9 16h1v1h-1zM14 16h5v1h-5zM21 16h1v1h-1zM24 16h2v1h-2zM27 16h1v1h-1zM2 17h4v1h-4zM10 17h2v1h-2zM14 17h1v1h-1zM16 17h1v1h-1zM20 17h1v1h-1zM23 17h1v1h-1zM25 17h3v1h-3zM0 18h1v1h-1zM2 18h1v1h-1zM4 18h1v1h-1zM6 18h2v1h-2zM9 18h1v1h-1zM11 18h7v1h-7zM20 18h2v1h-2zM23 18h1v1h-1zM26 18h1v1h-1zM4 19h1v1h-1zM7 19h1v1h-1zM9 19h2v1h-2zM12 19h3v1h-3zM17 19h2v1h-2zM20 19h1v1h-1zM22 19h1v1h-1zM24 19h1v1h-1zM26 19h1v1h-1zM1 20h1v1h-1zM3 20h1v1h-1zM6 20h2v1h-2zM13 20h2v1h-2zM16 20h3v1h-3zM20 20h7v1h-7zM8 21h1v1h-1zM11 21h2v1h-2zM15 21h4v1h-4zM20 21h1v1h-1zM24 21h5v1h-5zM0 22h7v1h-7zM8 22h1v1h-1zM10 22h2v1h-2zM14 22h2v1h-2zM19 22h2v1h-2zM22 22h1v1h-1zM24 22h2v1h-2zM27 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h1v1h-1zM10 23h1v1h-1zM13 23h3v1h-3zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h2v1h-2zM28 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM9 24h1v1h-1zM12 24h1v1h-1zM16 24h1v1h-1zM18 24h1v1h-1zM20 24h5v1h-5zM26 24h1v1h-1zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM8 25h1v1h-1zM10 25h2v1h-2zM19 25h1v1h-1zM21 25h1v1h-1zM23 25h3v1h-3zM27 25h1v1h-1zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h1v1h-1zM10 26h2v1h-2zM14 26h1v1h-1zM17 26h2v1h-2zM20 26h1v1h-1zM23 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h2v1h-2zM15 27h1v1h-1zM17 27h2v1h-2zM20 27h1v1h-1zM23 27h3v1h-3zM27 27h1v1h-1zM0 28h7v1h-7zM8 28h3v1h-3zM12 28h1v1h-1zM14 28h1v1h-1zM17 28h2v1h-2zM20 28h2v1h-2zM23 28h3v1h-3zM27 28h1v1h-1z",
+     "live": false,
      "poster_local": "posters/105952.jpg",
      "first_seen": "2000-01-01"
     },
@@ -147,10 +120,14 @@
       {
        "time": "15:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49073",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+     "trailer": "3_9vCamtuPY",
+     "qr": "M0 0h7v1h-7zM8 0h2v1h-2zM12 0h1v1h-1zM15 0h4v1h-4zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM11 1h4v1h-4zM16 1h1v1h-1zM20 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h3v1h-3zM12 2h1v1h-1zM14 2h4v1h-4zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM10 3h3v1h-3zM14 3h1v1h-1zM17 3h2v1h-2zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h1v1h-1zM13 4h3v1h-3zM18 4h2v1h-2zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h2v1h-2zM15 5h1v1h-1zM18 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM9 7h4v1h-4zM14 7h3v1h-3zM18 7h3v1h-3zM0 8h1v1h-1zM2 8h1v1h-1zM6 8h2v1h-2zM13 8h2v1h-2zM19 8h1v1h-1zM23 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM2 9h4v1h-4zM8 9h4v1h-4zM13 9h2v1h-2zM18 9h6v1h-6zM27 9h2v1h-2zM2 10h1v1h-1zM4 10h1v1h-1zM6 10h2v1h-2zM12 10h1v1h-1zM15 10h1v1h-1zM17 10h1v1h-1zM19 10h1v1h-1zM22 10h5v1h-5zM28 10h1v1h-1zM1 11h2v1h-2zM4 11h1v1h-1zM7 11h2v1h-2zM10 11h1v1h-1zM12 11h2v1h-2zM21 11h1v1h-1zM23 11h1v1h-1zM25 11h1v1h-1zM0 12h1v1h-1zM2 12h3v1h-3zM6 12h2v1h-2zM9 12h1v1h-1zM13 12h1v1h-1zM15 12h2v1h-2zM21 12h2v1h-2zM28 12h1v1h-1zM2 13h4v1h-4zM8 13h2v1h-2zM11 13h1v1h-1zM16 13h1v1h-1zM18 13h2v1h-2zM22 13h2v1h-2zM27 13h2v1h-2zM0 14h1v1h-1zM3 14h4v1h-4zM8 14h2v1h-2zM11 14h4v1h-4zM16 14h2v1h-2zM19 14h1v1h-1zM24 14h1v1h-1zM28 14h1v1h-1zM1 15h1v1h-1zM4 15h2v1h-2zM8 15h3v1h-3zM14 15h3v1h-3zM18 15h3v1h-3zM22 15h2v1h-2zM0 16h2v1h-2zM3 16h1v1h-1zM5 16h2v1h-2zM9 16h1v1h-1zM11 16h1v1h-1zM13 16h2v1h-2zM17 16h1v1h-1zM22 16h1v1h-1zM28 16h1v1h-1zM1 17h2v1h-2zM4 17h1v1h-1zM7 17h2v1h-2zM10 17h1v1h-1zM13 17h2v1h-2zM18 17h1v1h-1zM20 17h1v1h-1zM22 17h2v1h-2zM26 17h3v1h-3zM0 18h4v1h-4zM6 18h1v1h-1zM10 18h1v1h-1zM15 18h1v1h-1zM17 18h3v1h-3zM21 18h2v1h-2zM25 18h1v1h-1zM28 18h1v1h-1zM2 19h1v1h-1zM4 19h2v1h-2zM7 19h1v1h-1zM9 19h1v1h-1zM13 19h1v1h-1zM19 19h1v1h-1zM22 19h3v1h-3zM0 20h4v1h-4zM5 20h2v1h-2zM9 20h5v1h-5zM15 20h3v1h-3zM19 20h7v1h-7zM27 20h1v1h-1zM8 21h1v1h-1zM10 21h1v1h-1zM12 21h1v1h-1zM16 21h5v1h-5zM24 21h3v1h-3zM28 21h1v1h-1zM0 22h7v1h-7zM8 22h1v1h-1zM10 22h1v1h-1zM13 22h2v1h-2zM16 22h3v1h-3zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM28 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM10 23h3v1h-3zM14 23h3v1h-3zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM9 24h2v1h-2zM13 24h2v1h-2zM17 24h9v1h-9zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM9 25h1v1h-1zM11 25h1v1h-1zM13 25h2v1h-2zM17 25h1v1h-1zM19 25h3v1h-3zM24 25h4v1h-4zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h4v1h-4zM13 26h1v1h-1zM15 26h1v1h-1zM21 26h1v1h-1zM24 26h1v1h-1zM27 26h2v1h-2zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h2v1h-2zM12 27h2v1h-2zM17 27h1v1h-1zM20 27h2v1h-2zM23 27h1v1h-1zM25 27h1v1h-1zM0 28h7v1h-7zM8 28h2v1h-2zM11 28h1v1h-1zM13 28h5v1h-5zM19 28h2v1h-2zM22 28h2v1h-2zM28 28h1v1h-1z",
+     "live": false,
      "poster_local": "posters/105951.jpg",
      "first_seen": "2000-01-01"
     },
@@ -166,15 +143,20 @@
       {
        "time": "12:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49071",
-       "screen": null
+       "screen": null,
+       "senior": false
       },
       {
        "time": "15:15",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49074",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
+     "trailer": "nIw1O3zvOfE",
+     "qr": "M0 0h7v1h-7zM8 0h1v1h-1zM11 0h5v1h-5zM19 0h1v1h-1zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM10 1h2v1h-2zM13 1h1v1h-1zM16 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h4v1h-4zM16 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h1v1h-1zM10 3h1v1h-1zM12 3h1v1h-1zM14 3h2v1h-2zM17 3h1v1h-1zM19 3h1v1h-1zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h1v1h-1zM14 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM12 5h2v1h-2zM15 5h3v1h-3zM19 5h2v1h-2zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM8 7h1v1h-1zM12 7h1v1h-1zM15 7h3v1h-3zM20 7h1v1h-1zM0 8h1v1h-1zM2 8h2v1h-2zM5 8h3v1h-3zM9 8h1v1h-1zM12 8h2v1h-2zM15 8h1v1h-1zM17 8h4v1h-4zM22 8h1v1h-1zM25 8h1v1h-1zM27 8h2v1h-2zM0 9h1v1h-1zM3 9h3v1h-3zM7 9h1v1h-1zM9 9h7v1h-7zM19 9h1v1h-1zM22 9h3v1h-3zM28 9h1v1h-1zM1 10h7v1h-7zM10 10h4v1h-4zM16 10h1v1h-1zM18 10h1v1h-1zM21 10h1v1h-1zM23 10h1v1h-1zM26 10h2v1h-2zM0 11h2v1h-2zM3 11h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM11 11h1v1h-1zM16 11h1v1h-1zM20 11h4v1h-4zM28 11h1v1h-1zM1 12h8v1h-8zM10 12h2v1h-2zM14 12h2v1h-2zM20 12h2v1h-2zM23 12h1v1h-1zM25 12h2v1h-2zM0 13h2v1h-2zM4 13h2v1h-2zM10 13h1v1h-1zM12 13h1v1h-1zM14 13h1v1h-1zM16 13h1v1h-1zM19 13h1v1h-1zM22 13h1v1h-1zM26 13h3v1h-3zM0 14h1v1h-1zM2 14h1v1h-1zM4 14h3v1h-3zM8 14h3v1h-3zM12 14h2v1h-2zM15 14h7v1h-7zM23 14h1v1h-1zM26 14h3v1h-3zM0 15h1v1h-1zM2 15h1v1h-1zM4 15h2v1h-2zM8 15h1v1h-1zM10 15h2v1h-2zM14 15h1v1h-1zM16 15h1v1h-1zM21 15h4v1h-4zM27 15h1v1h-1zM0 16h1v1h-1zM4 16h1v1h-1zM6 16h2v1h-2zM10 16h2v1h-2zM14 16h3v1h-3zM18 16h4v1h-4zM24 16h2v1h-2zM27 16h1v1h-1zM1 17h1v1h-1zM4 17h1v1h-1zM7 17h2v1h-2zM12 17h1v1h-1zM14 17h1v1h-1zM16 17h1v1h-1zM19 17h2v1h-2zM23 17h1v1h-1zM25 17h3v1h-3zM0 18h1v1h-1zM3 18h5v1h-5zM11 18h1v1h-1zM13 18h5v1h-5zM21 18h1v1h-1zM23 18h1v1h-1zM26 18h1v1h-1zM4 19h1v1h-1zM8 19h3v1h-3zM13 19h2v1h-2zM17 19h1v1h-1zM19 19h1v1h-1zM22 19h1v1h-1zM24 19h1v1h-1zM26 19h1v1h-1zM1 20h1v1h-1zM3 20h4v1h-4zM9 20h1v1h-1zM11 20h4v1h-4zM16 20h1v1h-1zM18 20h1v1h-1zM20 20h7v1h-7zM8 21h1v1h-1zM10 21h3v1h-3zM15 21h2v1h-2zM18 21h1v1h-1zM20 21h1v1h-1zM24 21h5v1h-5zM0 22h7v1h-7zM8 22h1v1h-1zM12 22h1v1h-1zM14 22h2v1h-2zM17 22h4v1h-4zM22 22h1v1h-1zM24 22h2v1h-2zM27 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h2v1h-2zM11 23h1v1h-1zM13 23h3v1h-3zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h2v1h-2zM28 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM12 24h1v1h-1zM16 24h1v1h-1zM18 24h1v1h-1zM20 24h5v1h-5zM26 24h1v1h-1zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM8 25h3v1h-3zM13 25h1v1h-1zM19 25h1v1h-1zM21 25h1v1h-1zM23 25h3v1h-3zM27 25h1v1h-1zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h1v1h-1zM12 26h2v1h-2zM17 26h2v1h-2zM20 26h1v1h-1zM23 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM13 27h1v1h-1zM15 27h1v1h-1zM17 27h2v1h-2zM20 27h1v1h-1zM23 27h3v1h-3zM27 27h1v1h-1zM0 28h7v1h-7zM8 28h2v1h-2zM11 28h2v1h-2zM17 28h2v1h-2zM20 28h2v1h-2zM23 28h3v1h-3zM27 28h1v1h-1z",
+     "live": false,
      "poster_local": "posters/112571.jpg",
      "first_seen": "2000-01-01"
     },
@@ -190,10 +172,14 @@
       {
        "time": "12:15",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49072",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
+     "trailer": "a9DB_aUMzME",
+     "qr": "M0 0h7v1h-7zM8 0h2v1h-2zM13 0h3v1h-3zM18 0h3v1h-3zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h2v1h-2zM12 1h2v1h-2zM16 1h2v1h-2zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM10 2h3v1h-3zM16 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h2v1h-2zM11 3h1v1h-1zM14 3h2v1h-2zM19 3h2v1h-2zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h1v1h-1zM11 4h1v1h-1zM14 4h1v1h-1zM16 4h3v1h-3zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM9 5h1v1h-1zM12 5h2v1h-2zM15 5h2v1h-2zM18 5h2v1h-2zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM8 7h2v1h-2zM15 7h6v1h-6zM0 8h1v1h-1zM2 8h2v1h-2zM5 8h3v1h-3zM9 8h3v1h-3zM13 8h1v1h-1zM15 8h1v1h-1zM18 8h2v1h-2zM22 8h1v1h-1zM25 8h1v1h-1zM27 8h2v1h-2zM0 9h3v1h-3zM5 9h1v1h-1zM13 9h3v1h-3zM17 9h2v1h-2zM20 9h1v1h-1zM22 9h3v1h-3zM28 9h1v1h-1zM0 10h1v1h-1zM2 10h1v1h-1zM4 10h6v1h-6zM12 10h2v1h-2zM16 10h3v1h-3zM20 10h2v1h-2zM23 10h1v1h-1zM26 10h2v1h-2zM0 11h2v1h-2zM3 11h3v1h-3zM7 11h1v1h-1zM12 11h1v1h-1zM16 11h1v1h-1zM18 11h6v1h-6zM28 11h1v1h-1zM0 12h1v1h-1zM4 12h1v1h-1zM6 12h1v1h-1zM9 12h1v1h-1zM12 12h1v1h-1zM14 12h2v1h-2zM17 12h1v1h-1zM21 12h1v1h-1zM23 12h1v1h-1zM25 12h2v1h-2zM3 13h1v1h-1zM7 13h1v1h-1zM9 13h4v1h-4zM14 13h1v1h-1zM16 13h1v1h-1zM18 13h1v1h-1zM22 13h1v1h-1zM26 13h3v1h-3zM0 14h2v1h-2zM5 14h3v1h-3zM9 14h1v1h-1zM11 14h3v1h-3zM15 14h3v1h-3zM19 14h3v1h-3zM23 14h1v1h-1zM26 14h3v1h-3zM1 15h1v1h-1zM3 15h2v1h-2zM7 15h1v1h-1zM9 15h2v1h-2zM12 15h1v1h-1zM14 15h1v1h-1zM16 15h1v1h-1zM18 15h1v1h-1zM21 15h4v1h-4zM27 15h1v1h-1zM0 16h1v1h-1zM6 16h1v1h-1zM9 16h2v1h-2zM14 16h6v1h-6zM21 16h1v1h-1zM24 16h2v1h-2zM27 16h1v1h-1zM1 17h2v1h-2zM4 17h1v1h-1zM7 17h1v1h-1zM11 17h2v1h-2zM14 17h1v1h-1zM16 17h2v1h-2zM23 17h1v1h-1zM25 17h3v1h-3zM0 18h1v1h-1zM3 18h4v1h-4zM8 18h3v1h-3zM13 18h4v1h-4zM20 18h2v1h-2zM23 18h1v1h-1zM26 18h1v1h-1zM5 19h1v1h-1zM7 19h2v1h-2zM13 19h2v1h-2zM17 19h2v1h-2zM20 19h1v1h-1zM22 19h1v1h-1zM24 19h1v1h-1zM26 19h1v1h-1zM1 20h4v1h-4zM6 20h1v1h-1zM11 20h4v1h-4zM16 20h1v1h-1zM18 20h9v1h-9zM8 21h3v1h-3zM12 21h1v1h-1zM15 21h2v1h-2zM18 21h1v1h-1zM20 21h1v1h-1zM24 21h5v1h-5zM0 22h7v1h-7zM8 22h1v1h-1zM10 22h2v1h-2zM14 22h2v1h-2zM17 22h4v1h-4zM22 22h1v1h-1zM24 22h2v1h-2zM27 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h1v1h-1zM10 23h1v1h-1zM12 23h4v1h-4zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h2v1h-2zM28 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM10 24h1v1h-1zM16 24h1v1h-1zM18 24h1v1h-1zM20 24h5v1h-5zM26 24h1v1h-1zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM8 25h1v1h-1zM10 25h2v1h-2zM13 25h1v1h-1zM19 25h1v1h-1zM21 25h1v1h-1zM23 25h3v1h-3zM27 25h1v1h-1zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h4v1h-4zM13 26h2v1h-2zM17 26h2v1h-2zM20 26h1v1h-1zM23 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h1v1h-1zM15 27h1v1h-1zM17 27h2v1h-2zM20 27h1v1h-1zM23 27h3v1h-3zM27 27h1v1h-1zM0 28h7v1h-7zM8 28h2v1h-2zM11 28h1v1h-1zM14 28h1v1h-1zM17 28h2v1h-2zM20 28h2v1h-2zM23 28h3v1h-3zM27 28h1v1h-1z",
+     "live": false,
      "poster_local": "posters/112582.jpg",
      "first_seen": "2000-01-01"
     }
@@ -214,15 +200,20 @@
       {
        "time": "14:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49085",
-       "screen": null
+       "screen": null,
+       "senior": false
       },
       {
        "time": "19:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49086",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
+     "trailer": "irVNGjRFZGk",
+     "qr": "M0 0h7v1h-7zM8 0h2v1h-2zM11 0h5v1h-5zM17 0h4v1h-4zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h3v1h-3zM12 1h2v1h-2zM16 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h1v1h-1zM16 2h1v1h-1zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h3v1h-3zM12 3h1v1h-1zM14 3h2v1h-2zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM10 4h1v1h-1zM14 4h1v1h-1zM16 4h3v1h-3zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM10 5h4v1h-4zM15 5h3v1h-3zM19 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM8 7h1v1h-1zM11 7h1v1h-1zM15 7h3v1h-3zM19 7h1v1h-1zM0 8h1v1h-1zM2 8h2v1h-2zM5 8h3v1h-3zM9 8h2v1h-2zM12 8h2v1h-2zM15 8h1v1h-1zM18 8h1v1h-1zM22 8h1v1h-1zM25 8h1v1h-1zM27 8h2v1h-2zM2 9h1v1h-1zM4 9h1v1h-1zM7 9h2v1h-2zM10 9h1v1h-1zM13 9h3v1h-3zM18 9h1v1h-1zM20 9h1v1h-1zM22 9h3v1h-3zM28 9h1v1h-1zM0 10h3v1h-3zM6 10h1v1h-1zM8 10h1v1h-1zM10 10h1v1h-1zM13 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h2v1h-2zM23 10h1v1h-1zM26 10h2v1h-2zM1 11h1v1h-1zM4 11h1v1h-1zM7 11h2v1h-2zM12 11h1v1h-1zM16 11h1v1h-1zM20 11h4v1h-4zM28 11h1v1h-1zM3 12h2v1h-2zM6 12h1v1h-1zM8 12h2v1h-2zM11 12h2v1h-2zM14 12h2v1h-2zM20 12h2v1h-2zM23 12h1v1h-1zM25 12h2v1h-2zM3 13h3v1h-3zM8 13h1v1h-1zM11 13h2v1h-2zM14 13h1v1h-1zM16 13h1v1h-1zM18 13h1v1h-1zM22 13h1v1h-1zM26 13h3v1h-3zM2 14h2v1h-2zM5 14h5v1h-5zM12 14h2v1h-2zM15 14h3v1h-3zM19 14h1v1h-1zM21 14h1v1h-1zM23 14h1v1h-1zM26 14h3v1h-3zM0 15h2v1h-2zM3 15h3v1h-3zM10 15h1v1h-1zM14 15h1v1h-1zM16 15h1v1h-1zM18 15h2v1h-2zM21 15h4v1h-4zM27 15h1v1h-1zM0 16h1v1h-1zM2 16h3v1h-3zM6 16h2v1h-2zM9 16h1v1h-1zM14 16h5v1h-5zM21 16h1v1h-1zM24 16h2v1h-2zM27 16h1v1h-1zM2 17h4v1h-4zM10 17h2v1h-2zM14 17h1v1h-1zM16 17h1v1h-1zM20 17h1v1h-1zM23 17h1v1h-1zM25 17h3v1h-3zM0 18h1v1h-1zM2 18h1v1h-1zM4 18h1v1h-1zM6 18h2v1h-2zM9 18h1v1h-1zM11 18h7v1h-7zM20 18h2v1h-2zM23 18h1v1h-1zM26 18h1v1h-1zM4 19h1v1h-1zM7 19h1v1h-1zM9 19h2v1h-2zM12 19h3v1h-3zM17 19h2v1h-2zM20 19h1v1h-1zM22 19h1v1h-1zM24 19h1v1h-1zM26 19h1v1h-1zM1 20h1v1h-1zM3 20h1v1h-1zM6 20h2v1h-2zM13 20h2v1h-2zM16 20h3v1h-3zM20 20h7v1h-7zM8 21h1v1h-1zM11 21h2v1h-2zM15 21h4v1h-4zM20 21h1v1h-1zM24 21h5v1h-5zM0 22h7v1h-7zM8 22h1v1h-1zM10 22h2v1h-2zM14 22h2v1h-2zM19 22h2v1h-2zM22 22h1v1h-1zM24 22h2v1h-2zM27 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h1v1h-1zM10 23h1v1h-1zM13 23h3v1h-3zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h2v1h-2zM28 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM9 24h1v1h-1zM12 24h1v1h-1zM16 24h1v1h-1zM18 24h1v1h-1zM20 24h5v1h-5zM26 24h1v1h-1zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM8 25h1v1h-1zM10 25h2v1h-2zM19 25h1v1h-1zM21 25h1v1h-1zM23 25h3v1h-3zM27 25h1v1h-1zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h1v1h-1zM10 26h2v1h-2zM14 26h1v1h-1zM17 26h2v1h-2zM20 26h1v1h-1zM23 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h2v1h-2zM15 27h1v1h-1zM17 27h2v1h-2zM20 27h1v1h-1zM23 27h3v1h-3zM27 27h1v1h-1zM0 28h7v1h-7zM8 28h3v1h-3zM12 28h1v1h-1zM14 28h1v1h-1zM17 28h2v1h-2zM20 28h2v1h-2zM23 28h3v1h-3zM27 28h1v1h-1z",
+     "live": false,
      "poster_local": "posters/105952.jpg",
      "first_seen": "2000-01-01"
     },
@@ -238,10 +229,14 @@
       {
        "time": "19:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49083",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+     "trailer": "3_9vCamtuPY",
+     "qr": "M0 0h7v1h-7zM8 0h2v1h-2zM12 0h1v1h-1zM15 0h4v1h-4zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM11 1h4v1h-4zM16 1h1v1h-1zM20 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h3v1h-3zM12 2h1v1h-1zM14 2h4v1h-4zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM10 3h3v1h-3zM14 3h1v1h-1zM17 3h2v1h-2zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h1v1h-1zM13 4h3v1h-3zM18 4h2v1h-2zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h2v1h-2zM15 5h1v1h-1zM18 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM9 7h4v1h-4zM14 7h3v1h-3zM18 7h3v1h-3zM0 8h1v1h-1zM2 8h1v1h-1zM6 8h2v1h-2zM13 8h2v1h-2zM19 8h1v1h-1zM23 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM2 9h4v1h-4zM8 9h4v1h-4zM13 9h2v1h-2zM18 9h6v1h-6zM27 9h2v1h-2zM2 10h1v1h-1zM4 10h1v1h-1zM6 10h2v1h-2zM12 10h1v1h-1zM15 10h1v1h-1zM17 10h1v1h-1zM19 10h1v1h-1zM22 10h5v1h-5zM28 10h1v1h-1zM1 11h2v1h-2zM4 11h1v1h-1zM7 11h2v1h-2zM10 11h1v1h-1zM12 11h2v1h-2zM21 11h1v1h-1zM23 11h1v1h-1zM25 11h1v1h-1zM0 12h1v1h-1zM2 12h3v1h-3zM6 12h2v1h-2zM9 12h1v1h-1zM13 12h1v1h-1zM15 12h2v1h-2zM21 12h2v1h-2zM28 12h1v1h-1zM2 13h4v1h-4zM8 13h2v1h-2zM11 13h1v1h-1zM16 13h1v1h-1zM18 13h2v1h-2zM22 13h2v1h-2zM27 13h2v1h-2zM0 14h1v1h-1zM3 14h4v1h-4zM8 14h2v1h-2zM11 14h4v1h-4zM16 14h2v1h-2zM19 14h1v1h-1zM24 14h1v1h-1zM28 14h1v1h-1zM1 15h1v1h-1zM4 15h2v1h-2zM8 15h3v1h-3zM14 15h3v1h-3zM18 15h3v1h-3zM22 15h2v1h-2zM0 16h2v1h-2zM3 16h1v1h-1zM5 16h2v1h-2zM9 16h1v1h-1zM11 16h1v1h-1zM13 16h2v1h-2zM17 16h1v1h-1zM22 16h1v1h-1zM28 16h1v1h-1zM1 17h2v1h-2zM4 17h1v1h-1zM7 17h2v1h-2zM10 17h1v1h-1zM13 17h2v1h-2zM18 17h1v1h-1zM20 17h1v1h-1zM22 17h2v1h-2zM26 17h3v1h-3zM0 18h4v1h-4zM6 18h1v1h-1zM10 18h1v1h-1zM15 18h1v1h-1zM17 18h3v1h-3zM21 18h2v1h-2zM25 18h1v1h-1zM28 18h1v1h-1zM2 19h1v1h-1zM4 19h2v1h-2zM7 19h1v1h-1zM9 19h1v1h-1zM13 19h1v1h-1zM19 19h1v1h-1zM22 19h3v1h-3zM0 20h4v1h-4zM5 20h2v1h-2zM9 20h5v1h-5zM15 20h3v1h-3zM19 20h7v1h-7zM27 20h1v1h-1zM8 21h1v1h-1zM10 21h1v1h-1zM12 21h1v1h-1zM16 21h5v1h-5zM24 21h3v1h-3zM28 21h1v1h-1zM0 22h7v1h-7zM8 22h1v1h-1zM10 22h1v1h-1zM13 22h2v1h-2zM16 22h3v1h-3zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM28 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM10 23h3v1h-3zM14 23h3v1h-3zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM9 24h2v1h-2zM13 24h2v1h-2zM17 24h9v1h-9zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM9 25h1v1h-1zM11 25h1v1h-1zM13 25h2v1h-2zM17 25h1v1h-1zM19 25h3v1h-3zM24 25h4v1h-4zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h4v1h-4zM13 26h1v1h-1zM15 26h1v1h-1zM21 26h1v1h-1zM24 26h1v1h-1zM27 26h2v1h-2zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h2v1h-2zM12 27h2v1h-2zM17 27h1v1h-1zM20 27h2v1h-2zM23 27h1v1h-1zM25 27h1v1h-1zM0 28h7v1h-7zM8 28h2v1h-2zM11 28h1v1h-1zM13 28h5v1h-5zM19 28h2v1h-2zM22 28h2v1h-2zM28 28h1v1h-1z",
+     "live": false,
      "poster_local": "posters/105951.jpg",
      "first_seen": "2000-01-01"
     },
@@ -257,15 +252,20 @@
       {
        "time": "13:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49078",
-       "screen": null
+       "screen": null,
+       "senior": false
       },
       {
        "time": "16:15",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49079",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
+     "trailer": "nIw1O3zvOfE",
+     "qr": "M0 0h7v1h-7zM8 0h1v1h-1zM11 0h5v1h-5zM19 0h1v1h-1zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM10 1h2v1h-2zM13 1h1v1h-1zM16 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h4v1h-4zM16 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h1v1h-1zM10 3h1v1h-1zM12 3h1v1h-1zM14 3h2v1h-2zM17 3h1v1h-1zM19 3h1v1h-1zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h1v1h-1zM14 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM12 5h2v1h-2zM15 5h3v1h-3zM19 5h2v1h-2zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM8 7h1v1h-1zM12 7h1v1h-1zM15 7h3v1h-3zM20 7h1v1h-1zM0 8h1v1h-1zM2 8h2v1h-2zM5 8h3v1h-3zM9 8h1v1h-1zM12 8h2v1h-2zM15 8h1v1h-1zM17 8h4v1h-4zM22 8h1v1h-1zM25 8h1v1h-1zM27 8h2v1h-2zM0 9h1v1h-1zM3 9h3v1h-3zM7 9h1v1h-1zM9 9h7v1h-7zM19 9h1v1h-1zM22 9h3v1h-3zM28 9h1v1h-1zM1 10h7v1h-7zM10 10h4v1h-4zM16 10h1v1h-1zM18 10h1v1h-1zM21 10h1v1h-1zM23 10h1v1h-1zM26 10h2v1h-2zM0 11h2v1h-2zM3 11h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM11 11h1v1h-1zM16 11h1v1h-1zM20 11h4v1h-4zM28 11h1v1h-1zM1 12h8v1h-8zM10 12h2v1h-2zM14 12h2v1h-2zM20 12h2v1h-2zM23 12h1v1h-1zM25 12h2v1h-2zM0 13h2v1h-2zM4 13h2v1h-2zM10 13h1v1h-1zM12 13h1v1h-1zM14 13h1v1h-1zM16 13h1v1h-1zM19 13h1v1h-1zM22 13h1v1h-1zM26 13h3v1h-3zM0 14h1v1h-1zM2 14h1v1h-1zM4 14h3v1h-3zM8 14h3v1h-3zM12 14h2v1h-2zM15 14h7v1h-7zM23 14h1v1h-1zM26 14h3v1h-3zM0 15h1v1h-1zM2 15h1v1h-1zM4 15h2v1h-2zM8 15h1v1h-1zM10 15h2v1h-2zM14 15h1v1h-1zM16 15h1v1h-1zM21 15h4v1h-4zM27 15h1v1h-1zM0 16h1v1h-1zM4 16h1v1h-1zM6 16h2v1h-2zM10 16h2v1h-2zM14 16h3v1h-3zM18 16h4v1h-4zM24 16h2v1h-2zM27 16h1v1h-1zM1 17h1v1h-1zM4 17h1v1h-1zM7 17h2v1h-2zM12 17h1v1h-1zM14 17h1v1h-1zM16 17h1v1h-1zM19 17h2v1h-2zM23 17h1v1h-1zM25 17h3v1h-3zM0 18h1v1h-1zM3 18h5v1h-5zM11 18h1v1h-1zM13 18h5v1h-5zM21 18h1v1h-1zM23 18h1v1h-1zM26 18h1v1h-1zM4 19h1v1h-1zM8 19h3v1h-3zM13 19h2v1h-2zM17 19h1v1h-1zM19 19h1v1h-1zM22 19h1v1h-1zM24 19h1v1h-1zM26 19h1v1h-1zM1 20h1v1h-1zM3 20h4v1h-4zM9 20h1v1h-1zM11 20h4v1h-4zM16 20h1v1h-1zM18 20h1v1h-1zM20 20h7v1h-7zM8 21h1v1h-1zM10 21h3v1h-3zM15 21h2v1h-2zM18 21h1v1h-1zM20 21h1v1h-1zM24 21h5v1h-5zM0 22h7v1h-7zM8 22h1v1h-1zM12 22h1v1h-1zM14 22h2v1h-2zM17 22h4v1h-4zM22 22h1v1h-1zM24 22h2v1h-2zM27 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h2v1h-2zM11 23h1v1h-1zM13 23h3v1h-3zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h2v1h-2zM28 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM12 24h1v1h-1zM16 24h1v1h-1zM18 24h1v1h-1zM20 24h5v1h-5zM26 24h1v1h-1zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM8 25h3v1h-3zM13 25h1v1h-1zM19 25h1v1h-1zM21 25h1v1h-1zM23 25h3v1h-3zM27 25h1v1h-1zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h1v1h-1zM12 26h2v1h-2zM17 26h2v1h-2zM20 26h1v1h-1zM23 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM13 27h1v1h-1zM15 27h1v1h-1zM17 27h2v1h-2zM20 27h1v1h-1zM23 27h3v1h-3zM27 27h1v1h-1zM0 28h7v1h-7zM8 28h2v1h-2zM11 28h2v1h-2zM17 28h2v1h-2zM20 28h2v1h-2zM23 28h3v1h-3zM27 28h1v1h-1z",
+     "live": false,
      "poster_local": "posters/112571.jpg",
      "first_seen": "2000-01-01"
     },
@@ -281,15 +281,18 @@
       {
        "time": "16:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49082",
-       "screen": null
+       "screen": null,
+       "senior": false
       },
       {
        "time": "19:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49080",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "In James Gray’s deeply felt and intense drama, two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafiya, family bonds begin to fray with life-altering consequences.",
+     "live": false,
      "poster_local": "posters/116497.jpg",
      "first_seen": "2026-12-29"
     },
@@ -305,10 +308,14 @@
       {
        "time": "13:15",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49081",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
+     "trailer": "a9DB_aUMzME",
+     "qr": "M0 0h7v1h-7zM8 0h2v1h-2zM13 0h3v1h-3zM18 0h3v1h-3zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h2v1h-2zM12 1h2v1h-2zM16 1h2v1h-2zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM10 2h3v1h-3zM16 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h2v1h-2zM11 3h1v1h-1zM14 3h2v1h-2zM19 3h2v1h-2zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h1v1h-1zM11 4h1v1h-1zM14 4h1v1h-1zM16 4h3v1h-3zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM9 5h1v1h-1zM12 5h2v1h-2zM15 5h2v1h-2zM18 5h2v1h-2zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM8 7h2v1h-2zM15 7h6v1h-6zM0 8h1v1h-1zM2 8h2v1h-2zM5 8h3v1h-3zM9 8h3v1h-3zM13 8h1v1h-1zM15 8h1v1h-1zM18 8h2v1h-2zM22 8h1v1h-1zM25 8h1v1h-1zM27 8h2v1h-2zM0 9h3v1h-3zM5 9h1v1h-1zM13 9h3v1h-3zM17 9h2v1h-2zM20 9h1v1h-1zM22 9h3v1h-3zM28 9h1v1h-1zM0 10h1v1h-1zM2 10h1v1h-1zM4 10h6v1h-6zM12 10h2v1h-2zM16 10h3v1h-3zM20 10h2v1h-2zM23 10h1v1h-1zM26 10h2v1h-2zM0 11h2v1h-2zM3 11h3v1h-3zM7 11h1v1h-1zM12 11h1v1h-1zM16 11h1v1h-1zM18 11h6v1h-6zM28 11h1v1h-1zM0 12h1v1h-1zM4 12h1v1h-1zM6 12h1v1h-1zM9 12h1v1h-1zM12 12h1v1h-1zM14 12h2v1h-2zM17 12h1v1h-1zM21 12h1v1h-1zM23 12h1v1h-1zM25 12h2v1h-2zM3 13h1v1h-1zM7 13h1v1h-1zM9 13h4v1h-4zM14 13h1v1h-1zM16 13h1v1h-1zM18 13h1v1h-1zM22 13h1v1h-1zM26 13h3v1h-3zM0 14h2v1h-2zM5 14h3v1h-3zM9 14h1v1h-1zM11 14h3v1h-3zM15 14h3v1h-3zM19 14h3v1h-3zM23 14h1v1h-1zM26 14h3v1h-3zM1 15h1v1h-1zM3 15h2v1h-2zM7 15h1v1h-1zM9 15h2v1h-2zM12 15h1v1h-1zM14 15h1v1h-1zM16 15h1v1h-1zM18 15h1v1h-1zM21 15h4v1h-4zM27 15h1v1h-1zM0 16h1v1h-1zM6 16h1v1h-1zM9 16h2v1h-2zM14 16h6v1h-6zM21 16h1v1h-1zM24 16h2v1h-2zM27 16h1v1h-1zM1 17h2v1h-2zM4 17h1v1h-1zM7 17h1v1h-1zM11 17h2v1h-2zM14 17h1v1h-1zM16 17h2v1h-2zM23 17h1v1h-1zM25 17h3v1h-3zM0 18h1v1h-1zM3 18h4v1h-4zM8 18h3v1h-3zM13 18h4v1h-4zM20 18h2v1h-2zM23 18h1v1h-1zM26 18h1v1h-1zM5 19h1v1h-1zM7 19h2v1h-2zM13 19h2v1h-2zM17 19h2v1h-2zM20 19h1v1h-1zM22 19h1v1h-1zM24 19h1v1h-1zM26 19h1v1h-1zM1 20h4v1h-4zM6 20h1v1h-1zM11 20h4v1h-4zM16 20h1v1h-1zM18 20h9v1h-9zM8 21h3v1h-3zM12 21h1v1h-1zM15 21h2v1h-2zM18 21h1v1h-1zM20 21h1v1h-1zM24 21h5v1h-5zM0 22h7v1h-7zM8 22h1v1h-1zM10 22h2v1h-2zM14 22h2v1h-2zM17 22h4v1h-4zM22 22h1v1h-1zM24 22h2v1h-2zM27 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h1v1h-1zM10 23h1v1h-1zM12 23h4v1h-4zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h2v1h-2zM28 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM10 24h1v1h-1zM16 24h1v1h-1zM18 24h1v1h-1zM20 24h5v1h-5zM26 24h1v1h-1zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM8 25h1v1h-1zM10 25h2v1h-2zM13 25h1v1h-1zM19 25h1v1h-1zM21 25h1v1h-1zM23 25h3v1h-3zM27 25h1v1h-1zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h4v1h-4zM13 26h2v1h-2zM17 26h2v1h-2zM20 26h1v1h-1zM23 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h1v1h-1zM15 27h1v1h-1zM17 27h2v1h-2zM20 27h1v1h-1zM23 27h3v1h-3zM27 27h1v1h-1zM0 28h7v1h-7zM8 28h2v1h-2zM11 28h1v1h-1zM14 28h1v1h-1zM17 28h2v1h-2zM20 28h2v1h-2zM23 28h3v1h-3zM27 28h1v1h-1z",
+     "live": false,
      "poster_local": "posters/112582.jpg",
      "first_seen": "2000-01-01"
     }
@@ -329,10 +336,14 @@
       {
        "time": "13:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49091",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "Marvel Studios’ Avengers: Doomsday assembles a star-studded cast of heroes that spans three different universes. The film’s ensemble features characters from throughout the Multiverse Saga and beyond, with actors from the 2000s X-Men films also reprising their roles. Their foe? The notorious Doctor Doom, played by returning Marvel veteran Robert Downey Jr. Avengers: Doomsday follows beloved heroes from three distinct universes as they’re set on a deadly collision course and face an existential threat unlike anything they’ve ever encountered.",
+     "trailer": "irVNGjRFZGk",
+     "qr": "M0 0h7v1h-7zM8 0h2v1h-2zM11 0h5v1h-5zM17 0h4v1h-4zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h3v1h-3zM12 1h2v1h-2zM16 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h1v1h-1zM16 2h1v1h-1zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h3v1h-3zM12 3h1v1h-1zM14 3h2v1h-2zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM10 4h1v1h-1zM14 4h1v1h-1zM16 4h3v1h-3zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM10 5h4v1h-4zM15 5h3v1h-3zM19 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM8 7h1v1h-1zM11 7h1v1h-1zM15 7h3v1h-3zM19 7h1v1h-1zM0 8h1v1h-1zM2 8h2v1h-2zM5 8h3v1h-3zM9 8h2v1h-2zM12 8h2v1h-2zM15 8h1v1h-1zM18 8h1v1h-1zM22 8h1v1h-1zM25 8h1v1h-1zM27 8h2v1h-2zM2 9h1v1h-1zM4 9h1v1h-1zM7 9h2v1h-2zM10 9h1v1h-1zM13 9h3v1h-3zM18 9h1v1h-1zM20 9h1v1h-1zM22 9h3v1h-3zM28 9h1v1h-1zM0 10h3v1h-3zM6 10h1v1h-1zM8 10h1v1h-1zM10 10h1v1h-1zM13 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h2v1h-2zM23 10h1v1h-1zM26 10h2v1h-2zM1 11h1v1h-1zM4 11h1v1h-1zM7 11h2v1h-2zM12 11h1v1h-1zM16 11h1v1h-1zM20 11h4v1h-4zM28 11h1v1h-1zM3 12h2v1h-2zM6 12h1v1h-1zM8 12h2v1h-2zM11 12h2v1h-2zM14 12h2v1h-2zM20 12h2v1h-2zM23 12h1v1h-1zM25 12h2v1h-2zM3 13h3v1h-3zM8 13h1v1h-1zM11 13h2v1h-2zM14 13h1v1h-1zM16 13h1v1h-1zM18 13h1v1h-1zM22 13h1v1h-1zM26 13h3v1h-3zM2 14h2v1h-2zM5 14h5v1h-5zM12 14h2v1h-2zM15 14h3v1h-3zM19 14h1v1h-1zM21 14h1v1h-1zM23 14h1v1h-1zM26 14h3v1h-3zM0 15h2v1h-2zM3 15h3v1h-3zM10 15h1v1h-1zM14 15h1v1h-1zM16 15h1v1h-1zM18 15h2v1h-2zM21 15h4v1h-4zM27 15h1v1h-1zM0 16h1v1h-1zM2 16h3v1h-3zM6 16h2v1h-2zM9 16h1v1h-1zM14 16h5v1h-5zM21 16h1v1h-1zM24 16h2v1h-2zM27 16h1v1h-1zM2 17h4v1h-4zM10 17h2v1h-2zM14 17h1v1h-1zM16 17h1v1h-1zM20 17h1v1h-1zM23 17h1v1h-1zM25 17h3v1h-3zM0 18h1v1h-1zM2 18h1v1h-1zM4 18h1v1h-1zM6 18h2v1h-2zM9 18h1v1h-1zM11 18h7v1h-7zM20 18h2v1h-2zM23 18h1v1h-1zM26 18h1v1h-1zM4 19h1v1h-1zM7 19h1v1h-1zM9 19h2v1h-2zM12 19h3v1h-3zM17 19h2v1h-2zM20 19h1v1h-1zM22 19h1v1h-1zM24 19h1v1h-1zM26 19h1v1h-1zM1 20h1v1h-1zM3 20h1v1h-1zM6 20h2v1h-2zM13 20h2v1h-2zM16 20h3v1h-3zM20 20h7v1h-7zM8 21h1v1h-1zM11 21h2v1h-2zM15 21h4v1h-4zM20 21h1v1h-1zM24 21h5v1h-5zM0 22h7v1h-7zM8 22h1v1h-1zM10 22h2v1h-2zM14 22h2v1h-2zM19 22h2v1h-2zM22 22h1v1h-1zM24 22h2v1h-2zM27 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h1v1h-1zM10 23h1v1h-1zM13 23h3v1h-3zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h2v1h-2zM28 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM9 24h1v1h-1zM12 24h1v1h-1zM16 24h1v1h-1zM18 24h1v1h-1zM20 24h5v1h-5zM26 24h1v1h-1zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM8 25h1v1h-1zM10 25h2v1h-2zM19 25h1v1h-1zM21 25h1v1h-1zM23 25h3v1h-3zM27 25h1v1h-1zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h1v1h-1zM10 26h2v1h-2zM14 26h1v1h-1zM17 26h2v1h-2zM20 26h1v1h-1zM23 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h2v1h-2zM15 27h1v1h-1zM17 27h2v1h-2zM20 27h1v1h-1zM23 27h3v1h-3zM27 27h1v1h-1zM0 28h7v1h-7zM8 28h3v1h-3zM12 28h1v1h-1zM14 28h1v1h-1zM17 28h2v1h-2zM20 28h2v1h-2zM23 28h3v1h-3zM27 28h1v1h-1z",
+     "live": false,
      "poster_local": "posters/105952.jpg",
      "first_seen": "2000-01-01"
     },
@@ -348,10 +359,14 @@
       {
        "time": "17:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49090",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+     "trailer": "3_9vCamtuPY",
+     "qr": "M0 0h7v1h-7zM8 0h2v1h-2zM12 0h1v1h-1zM15 0h4v1h-4zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM11 1h4v1h-4zM16 1h1v1h-1zM20 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h3v1h-3zM12 2h1v1h-1zM14 2h4v1h-4zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM10 3h3v1h-3zM14 3h1v1h-1zM17 3h2v1h-2zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h1v1h-1zM13 4h3v1h-3zM18 4h2v1h-2zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h2v1h-2zM15 5h1v1h-1zM18 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM9 7h4v1h-4zM14 7h3v1h-3zM18 7h3v1h-3zM0 8h1v1h-1zM2 8h1v1h-1zM6 8h2v1h-2zM13 8h2v1h-2zM19 8h1v1h-1zM23 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM2 9h4v1h-4zM8 9h4v1h-4zM13 9h2v1h-2zM18 9h6v1h-6zM27 9h2v1h-2zM2 10h1v1h-1zM4 10h1v1h-1zM6 10h2v1h-2zM12 10h1v1h-1zM15 10h1v1h-1zM17 10h1v1h-1zM19 10h1v1h-1zM22 10h5v1h-5zM28 10h1v1h-1zM1 11h2v1h-2zM4 11h1v1h-1zM7 11h2v1h-2zM10 11h1v1h-1zM12 11h2v1h-2zM21 11h1v1h-1zM23 11h1v1h-1zM25 11h1v1h-1zM0 12h1v1h-1zM2 12h3v1h-3zM6 12h2v1h-2zM9 12h1v1h-1zM13 12h1v1h-1zM15 12h2v1h-2zM21 12h2v1h-2zM28 12h1v1h-1zM2 13h4v1h-4zM8 13h2v1h-2zM11 13h1v1h-1zM16 13h1v1h-1zM18 13h2v1h-2zM22 13h2v1h-2zM27 13h2v1h-2zM0 14h1v1h-1zM3 14h4v1h-4zM8 14h2v1h-2zM11 14h4v1h-4zM16 14h2v1h-2zM19 14h1v1h-1zM24 14h1v1h-1zM28 14h1v1h-1zM1 15h1v1h-1zM4 15h2v1h-2zM8 15h3v1h-3zM14 15h3v1h-3zM18 15h3v1h-3zM22 15h2v1h-2zM0 16h2v1h-2zM3 16h1v1h-1zM5 16h2v1h-2zM9 16h1v1h-1zM11 16h1v1h-1zM13 16h2v1h-2zM17 16h1v1h-1zM22 16h1v1h-1zM28 16h1v1h-1zM1 17h2v1h-2zM4 17h1v1h-1zM7 17h2v1h-2zM10 17h1v1h-1zM13 17h2v1h-2zM18 17h1v1h-1zM20 17h1v1h-1zM22 17h2v1h-2zM26 17h3v1h-3zM0 18h4v1h-4zM6 18h1v1h-1zM10 18h1v1h-1zM15 18h1v1h-1zM17 18h3v1h-3zM21 18h2v1h-2zM25 18h1v1h-1zM28 18h1v1h-1zM2 19h1v1h-1zM4 19h2v1h-2zM7 19h1v1h-1zM9 19h1v1h-1zM13 19h1v1h-1zM19 19h1v1h-1zM22 19h3v1h-3zM0 20h4v1h-4zM5 20h2v1h-2zM9 20h5v1h-5zM15 20h3v1h-3zM19 20h7v1h-7zM27 20h1v1h-1zM8 21h1v1h-1zM10 21h1v1h-1zM12 21h1v1h-1zM16 21h5v1h-5zM24 21h3v1h-3zM28 21h1v1h-1zM0 22h7v1h-7zM8 22h1v1h-1zM10 22h1v1h-1zM13 22h2v1h-2zM16 22h3v1h-3zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM28 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM10 23h3v1h-3zM14 23h3v1h-3zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM9 24h2v1h-2zM13 24h2v1h-2zM17 24h9v1h-9zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM9 25h1v1h-1zM11 25h1v1h-1zM13 25h2v1h-2zM17 25h1v1h-1zM19 25h3v1h-3zM24 25h4v1h-4zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h4v1h-4zM13 26h1v1h-1zM15 26h1v1h-1zM21 26h1v1h-1zM24 26h1v1h-1zM27 26h2v1h-2zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h2v1h-2zM12 27h2v1h-2zM17 27h1v1h-1zM20 27h2v1h-2zM23 27h1v1h-1zM25 27h1v1h-1zM0 28h7v1h-7zM8 28h2v1h-2zM11 28h1v1h-1zM13 28h5v1h-5zM19 28h2v1h-2zM22 28h2v1h-2zM28 28h1v1h-1z",
+     "live": false,
      "poster_local": "posters/105951.jpg",
      "first_seen": "2000-01-01"
     },
@@ -367,10 +382,14 @@
       {
        "time": "14:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49087",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
+     "trailer": "nIw1O3zvOfE",
+     "qr": "M0 0h7v1h-7zM8 0h1v1h-1zM11 0h5v1h-5zM19 0h1v1h-1zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM10 1h2v1h-2zM13 1h1v1h-1zM16 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h4v1h-4zM16 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h1v1h-1zM10 3h1v1h-1zM12 3h1v1h-1zM14 3h2v1h-2zM17 3h1v1h-1zM19 3h1v1h-1zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h1v1h-1zM14 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM12 5h2v1h-2zM15 5h3v1h-3zM19 5h2v1h-2zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM8 7h1v1h-1zM12 7h1v1h-1zM15 7h3v1h-3zM20 7h1v1h-1zM0 8h1v1h-1zM2 8h2v1h-2zM5 8h3v1h-3zM9 8h1v1h-1zM12 8h2v1h-2zM15 8h1v1h-1zM17 8h4v1h-4zM22 8h1v1h-1zM25 8h1v1h-1zM27 8h2v1h-2zM0 9h1v1h-1zM3 9h3v1h-3zM7 9h1v1h-1zM9 9h7v1h-7zM19 9h1v1h-1zM22 9h3v1h-3zM28 9h1v1h-1zM1 10h7v1h-7zM10 10h4v1h-4zM16 10h1v1h-1zM18 10h1v1h-1zM21 10h1v1h-1zM23 10h1v1h-1zM26 10h2v1h-2zM0 11h2v1h-2zM3 11h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM11 11h1v1h-1zM16 11h1v1h-1zM20 11h4v1h-4zM28 11h1v1h-1zM1 12h8v1h-8zM10 12h2v1h-2zM14 12h2v1h-2zM20 12h2v1h-2zM23 12h1v1h-1zM25 12h2v1h-2zM0 13h2v1h-2zM4 13h2v1h-2zM10 13h1v1h-1zM12 13h1v1h-1zM14 13h1v1h-1zM16 13h1v1h-1zM19 13h1v1h-1zM22 13h1v1h-1zM26 13h3v1h-3zM0 14h1v1h-1zM2 14h1v1h-1zM4 14h3v1h-3zM8 14h3v1h-3zM12 14h2v1h-2zM15 14h7v1h-7zM23 14h1v1h-1zM26 14h3v1h-3zM0 15h1v1h-1zM2 15h1v1h-1zM4 15h2v1h-2zM8 15h1v1h-1zM10 15h2v1h-2zM14 15h1v1h-1zM16 15h1v1h-1zM21 15h4v1h-4zM27 15h1v1h-1zM0 16h1v1h-1zM4 16h1v1h-1zM6 16h2v1h-2zM10 16h2v1h-2zM14 16h3v1h-3zM18 16h4v1h-4zM24 16h2v1h-2zM27 16h1v1h-1zM1 17h1v1h-1zM4 17h1v1h-1zM7 17h2v1h-2zM12 17h1v1h-1zM14 17h1v1h-1zM16 17h1v1h-1zM19 17h2v1h-2zM23 17h1v1h-1zM25 17h3v1h-3zM0 18h1v1h-1zM3 18h5v1h-5zM11 18h1v1h-1zM13 18h5v1h-5zM21 18h1v1h-1zM23 18h1v1h-1zM26 18h1v1h-1zM4 19h1v1h-1zM8 19h3v1h-3zM13 19h2v1h-2zM17 19h1v1h-1zM19 19h1v1h-1zM22 19h1v1h-1zM24 19h1v1h-1zM26 19h1v1h-1zM1 20h1v1h-1zM3 20h4v1h-4zM9 20h1v1h-1zM11 20h4v1h-4zM16 20h1v1h-1zM18 20h1v1h-1zM20 20h7v1h-7zM8 21h1v1h-1zM10 21h3v1h-3zM15 21h2v1h-2zM18 21h1v1h-1zM20 21h1v1h-1zM24 21h5v1h-5zM0 22h7v1h-7zM8 22h1v1h-1zM12 22h1v1h-1zM14 22h2v1h-2zM17 22h4v1h-4zM22 22h1v1h-1zM24 22h2v1h-2zM27 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h2v1h-2zM11 23h1v1h-1zM13 23h3v1h-3zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h2v1h-2zM28 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM12 24h1v1h-1zM16 24h1v1h-1zM18 24h1v1h-1zM20 24h5v1h-5zM26 24h1v1h-1zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM8 25h3v1h-3zM13 25h1v1h-1zM19 25h1v1h-1zM21 25h1v1h-1zM23 25h3v1h-3zM27 25h1v1h-1zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h1v1h-1zM12 26h2v1h-2zM17 26h2v1h-2zM20 26h1v1h-1zM23 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM13 27h1v1h-1zM15 27h1v1h-1zM17 27h2v1h-2zM20 27h1v1h-1zM23 27h3v1h-3zM27 27h1v1h-1zM0 28h7v1h-7zM8 28h2v1h-2zM11 28h2v1h-2zM17 28h2v1h-2zM20 28h2v1h-2zM23 28h3v1h-3zM27 28h1v1h-1z",
+     "live": false,
      "poster_local": "posters/112571.jpg",
      "first_seen": "2000-01-01"
     },
@@ -386,10 +405,12 @@
       {
        "time": "16:45",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49092",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/117127.jpg",
      "first_seen": "2026-12-29"
     },
@@ -405,10 +426,12 @@
       {
        "time": "17:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49088",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "In James Gray’s deeply felt and intense drama, two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafiya, family bonds begin to fray with life-altering consequences.",
+     "live": false,
      "poster_local": "posters/116497.jpg",
      "first_seen": "2026-12-29"
     },
@@ -424,10 +447,14 @@
       {
        "time": "14:15",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49089",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
+     "trailer": "a9DB_aUMzME",
+     "qr": "M0 0h7v1h-7zM8 0h2v1h-2zM13 0h3v1h-3zM18 0h3v1h-3zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h2v1h-2zM12 1h2v1h-2zM16 1h2v1h-2zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM10 2h3v1h-3zM16 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h2v1h-2zM11 3h1v1h-1zM14 3h2v1h-2zM19 3h2v1h-2zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h1v1h-1zM11 4h1v1h-1zM14 4h1v1h-1zM16 4h3v1h-3zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM9 5h1v1h-1zM12 5h2v1h-2zM15 5h2v1h-2zM18 5h2v1h-2zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM8 7h2v1h-2zM15 7h6v1h-6zM0 8h1v1h-1zM2 8h2v1h-2zM5 8h3v1h-3zM9 8h3v1h-3zM13 8h1v1h-1zM15 8h1v1h-1zM18 8h2v1h-2zM22 8h1v1h-1zM25 8h1v1h-1zM27 8h2v1h-2zM0 9h3v1h-3zM5 9h1v1h-1zM13 9h3v1h-3zM17 9h2v1h-2zM20 9h1v1h-1zM22 9h3v1h-3zM28 9h1v1h-1zM0 10h1v1h-1zM2 10h1v1h-1zM4 10h6v1h-6zM12 10h2v1h-2zM16 10h3v1h-3zM20 10h2v1h-2zM23 10h1v1h-1zM26 10h2v1h-2zM0 11h2v1h-2zM3 11h3v1h-3zM7 11h1v1h-1zM12 11h1v1h-1zM16 11h1v1h-1zM18 11h6v1h-6zM28 11h1v1h-1zM0 12h1v1h-1zM4 12h1v1h-1zM6 12h1v1h-1zM9 12h1v1h-1zM12 12h1v1h-1zM14 12h2v1h-2zM17 12h1v1h-1zM21 12h1v1h-1zM23 12h1v1h-1zM25 12h2v1h-2zM3 13h1v1h-1zM7 13h1v1h-1zM9 13h4v1h-4zM14 13h1v1h-1zM16 13h1v1h-1zM18 13h1v1h-1zM22 13h1v1h-1zM26 13h3v1h-3zM0 14h2v1h-2zM5 14h3v1h-3zM9 14h1v1h-1zM11 14h3v1h-3zM15 14h3v1h-3zM19 14h3v1h-3zM23 14h1v1h-1zM26 14h3v1h-3zM1 15h1v1h-1zM3 15h2v1h-2zM7 15h1v1h-1zM9 15h2v1h-2zM12 15h1v1h-1zM14 15h1v1h-1zM16 15h1v1h-1zM18 15h1v1h-1zM21 15h4v1h-4zM27 15h1v1h-1zM0 16h1v1h-1zM6 16h1v1h-1zM9 16h2v1h-2zM14 16h6v1h-6zM21 16h1v1h-1zM24 16h2v1h-2zM27 16h1v1h-1zM1 17h2v1h-2zM4 17h1v1h-1zM7 17h1v1h-1zM11 17h2v1h-2zM14 17h1v1h-1zM16 17h2v1h-2zM23 17h1v1h-1zM25 17h3v1h-3zM0 18h1v1h-1zM3 18h4v1h-4zM8 18h3v1h-3zM13 18h4v1h-4zM20 18h2v1h-2zM23 18h1v1h-1zM26 18h1v1h-1zM5 19h1v1h-1zM7 19h2v1h-2zM13 19h2v1h-2zM17 19h2v1h-2zM20 19h1v1h-1zM22 19h1v1h-1zM24 19h1v1h-1zM26 19h1v1h-1zM1 20h4v1h-4zM6 20h1v1h-1zM11 20h4v1h-4zM16 20h1v1h-1zM18 20h9v1h-9zM8 21h3v1h-3zM12 21h1v1h-1zM15 21h2v1h-2zM18 21h1v1h-1zM20 21h1v1h-1zM24 21h5v1h-5zM0 22h7v1h-7zM8 22h1v1h-1zM10 22h2v1h-2zM14 22h2v1h-2zM17 22h4v1h-4zM22 22h1v1h-1zM24 22h2v1h-2zM27 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h1v1h-1zM10 23h1v1h-1zM12 23h4v1h-4zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h2v1h-2zM28 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM10 24h1v1h-1zM16 24h1v1h-1zM18 24h1v1h-1zM20 24h5v1h-5zM26 24h1v1h-1zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM8 25h1v1h-1zM10 25h2v1h-2zM13 25h1v1h-1zM19 25h1v1h-1zM21 25h1v1h-1zM23 25h3v1h-3zM27 25h1v1h-1zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h4v1h-4zM13 26h2v1h-2zM17 26h2v1h-2zM20 26h1v1h-1zM23 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h1v1h-1zM15 27h1v1h-1zM17 27h2v1h-2zM20 27h1v1h-1zM23 27h3v1h-3zM27 27h1v1h-1zM0 28h7v1h-7zM8 28h2v1h-2zM11 28h1v1h-1zM14 28h1v1h-1zM17 28h2v1h-2zM20 28h2v1h-2zM23 28h3v1h-3zM27 28h1v1h-1z",
+     "live": false,
      "poster_local": "posters/112582.jpg",
      "first_seen": "2000-01-01"
     }
@@ -448,10 +475,14 @@
       {
        "time": "19:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49099",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+     "trailer": "3_9vCamtuPY",
+     "qr": "M0 0h7v1h-7zM8 0h2v1h-2zM12 0h1v1h-1zM15 0h4v1h-4zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM11 1h4v1h-4zM16 1h1v1h-1zM20 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h3v1h-3zM12 2h1v1h-1zM14 2h4v1h-4zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM10 3h3v1h-3zM14 3h1v1h-1zM17 3h2v1h-2zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h1v1h-1zM13 4h3v1h-3zM18 4h2v1h-2zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h2v1h-2zM15 5h1v1h-1zM18 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM9 7h4v1h-4zM14 7h3v1h-3zM18 7h3v1h-3zM0 8h1v1h-1zM2 8h1v1h-1zM6 8h2v1h-2zM13 8h2v1h-2zM19 8h1v1h-1zM23 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM2 9h4v1h-4zM8 9h4v1h-4zM13 9h2v1h-2zM18 9h6v1h-6zM27 9h2v1h-2zM2 10h1v1h-1zM4 10h1v1h-1zM6 10h2v1h-2zM12 10h1v1h-1zM15 10h1v1h-1zM17 10h1v1h-1zM19 10h1v1h-1zM22 10h5v1h-5zM28 10h1v1h-1zM1 11h2v1h-2zM4 11h1v1h-1zM7 11h2v1h-2zM10 11h1v1h-1zM12 11h2v1h-2zM21 11h1v1h-1zM23 11h1v1h-1zM25 11h1v1h-1zM0 12h1v1h-1zM2 12h3v1h-3zM6 12h2v1h-2zM9 12h1v1h-1zM13 12h1v1h-1zM15 12h2v1h-2zM21 12h2v1h-2zM28 12h1v1h-1zM2 13h4v1h-4zM8 13h2v1h-2zM11 13h1v1h-1zM16 13h1v1h-1zM18 13h2v1h-2zM22 13h2v1h-2zM27 13h2v1h-2zM0 14h1v1h-1zM3 14h4v1h-4zM8 14h2v1h-2zM11 14h4v1h-4zM16 14h2v1h-2zM19 14h1v1h-1zM24 14h1v1h-1zM28 14h1v1h-1zM1 15h1v1h-1zM4 15h2v1h-2zM8 15h3v1h-3zM14 15h3v1h-3zM18 15h3v1h-3zM22 15h2v1h-2zM0 16h2v1h-2zM3 16h1v1h-1zM5 16h2v1h-2zM9 16h1v1h-1zM11 16h1v1h-1zM13 16h2v1h-2zM17 16h1v1h-1zM22 16h1v1h-1zM28 16h1v1h-1zM1 17h2v1h-2zM4 17h1v1h-1zM7 17h2v1h-2zM10 17h1v1h-1zM13 17h2v1h-2zM18 17h1v1h-1zM20 17h1v1h-1zM22 17h2v1h-2zM26 17h3v1h-3zM0 18h4v1h-4zM6 18h1v1h-1zM10 18h1v1h-1zM15 18h1v1h-1zM17 18h3v1h-3zM21 18h2v1h-2zM25 18h1v1h-1zM28 18h1v1h-1zM2 19h1v1h-1zM4 19h2v1h-2zM7 19h1v1h-1zM9 19h1v1h-1zM13 19h1v1h-1zM19 19h1v1h-1zM22 19h3v1h-3zM0 20h4v1h-4zM5 20h2v1h-2zM9 20h5v1h-5zM15 20h3v1h-3zM19 20h7v1h-7zM27 20h1v1h-1zM8 21h1v1h-1zM10 21h1v1h-1zM12 21h1v1h-1zM16 21h5v1h-5zM24 21h3v1h-3zM28 21h1v1h-1zM0 22h7v1h-7zM8 22h1v1h-1zM10 22h1v1h-1zM13 22h2v1h-2zM16 22h3v1h-3zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM28 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM10 23h3v1h-3zM14 23h3v1h-3zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM9 24h2v1h-2zM13 24h2v1h-2zM17 24h9v1h-9zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM9 25h1v1h-1zM11 25h1v1h-1zM13 25h2v1h-2zM17 25h1v1h-1zM19 25h3v1h-3zM24 25h4v1h-4zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h4v1h-4zM13 26h1v1h-1zM15 26h1v1h-1zM21 26h1v1h-1zM24 26h1v1h-1zM27 26h2v1h-2zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h2v1h-2zM12 27h2v1h-2zM17 27h1v1h-1zM20 27h2v1h-2zM23 27h1v1h-1zM25 27h1v1h-1zM0 28h7v1h-7zM8 28h2v1h-2zM11 28h1v1h-1zM13 28h5v1h-5zM19 28h2v1h-2zM22 28h2v1h-2zM28 28h1v1h-1z",
+     "live": false,
      "poster_local": "posters/105951.jpg",
      "first_seen": "2000-01-01"
     },
@@ -467,15 +498,20 @@
       {
        "time": "13:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49093",
-       "screen": null
+       "screen": null,
+       "senior": false
       },
       {
        "time": "16:15",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49094",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
+     "trailer": "nIw1O3zvOfE",
+     "qr": "M0 0h7v1h-7zM8 0h1v1h-1zM11 0h5v1h-5zM19 0h1v1h-1zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM10 1h2v1h-2zM13 1h1v1h-1zM16 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h4v1h-4zM16 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h1v1h-1zM10 3h1v1h-1zM12 3h1v1h-1zM14 3h2v1h-2zM17 3h1v1h-1zM19 3h1v1h-1zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h1v1h-1zM14 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM12 5h2v1h-2zM15 5h3v1h-3zM19 5h2v1h-2zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM8 7h1v1h-1zM12 7h1v1h-1zM15 7h3v1h-3zM20 7h1v1h-1zM0 8h1v1h-1zM2 8h2v1h-2zM5 8h3v1h-3zM9 8h1v1h-1zM12 8h2v1h-2zM15 8h1v1h-1zM17 8h4v1h-4zM22 8h1v1h-1zM25 8h1v1h-1zM27 8h2v1h-2zM0 9h1v1h-1zM3 9h3v1h-3zM7 9h1v1h-1zM9 9h7v1h-7zM19 9h1v1h-1zM22 9h3v1h-3zM28 9h1v1h-1zM1 10h7v1h-7zM10 10h4v1h-4zM16 10h1v1h-1zM18 10h1v1h-1zM21 10h1v1h-1zM23 10h1v1h-1zM26 10h2v1h-2zM0 11h2v1h-2zM3 11h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM11 11h1v1h-1zM16 11h1v1h-1zM20 11h4v1h-4zM28 11h1v1h-1zM1 12h8v1h-8zM10 12h2v1h-2zM14 12h2v1h-2zM20 12h2v1h-2zM23 12h1v1h-1zM25 12h2v1h-2zM0 13h2v1h-2zM4 13h2v1h-2zM10 13h1v1h-1zM12 13h1v1h-1zM14 13h1v1h-1zM16 13h1v1h-1zM19 13h1v1h-1zM22 13h1v1h-1zM26 13h3v1h-3zM0 14h1v1h-1zM2 14h1v1h-1zM4 14h3v1h-3zM8 14h3v1h-3zM12 14h2v1h-2zM15 14h7v1h-7zM23 14h1v1h-1zM26 14h3v1h-3zM0 15h1v1h-1zM2 15h1v1h-1zM4 15h2v1h-2zM8 15h1v1h-1zM10 15h2v1h-2zM14 15h1v1h-1zM16 15h1v1h-1zM21 15h4v1h-4zM27 15h1v1h-1zM0 16h1v1h-1zM4 16h1v1h-1zM6 16h2v1h-2zM10 16h2v1h-2zM14 16h3v1h-3zM18 16h4v1h-4zM24 16h2v1h-2zM27 16h1v1h-1zM1 17h1v1h-1zM4 17h1v1h-1zM7 17h2v1h-2zM12 17h1v1h-1zM14 17h1v1h-1zM16 17h1v1h-1zM19 17h2v1h-2zM23 17h1v1h-1zM25 17h3v1h-3zM0 18h1v1h-1zM3 18h5v1h-5zM11 18h1v1h-1zM13 18h5v1h-5zM21 18h1v1h-1zM23 18h1v1h-1zM26 18h1v1h-1zM4 19h1v1h-1zM8 19h3v1h-3zM13 19h2v1h-2zM17 19h1v1h-1zM19 19h1v1h-1zM22 19h1v1h-1zM24 19h1v1h-1zM26 19h1v1h-1zM1 20h1v1h-1zM3 20h4v1h-4zM9 20h1v1h-1zM11 20h4v1h-4zM16 20h1v1h-1zM18 20h1v1h-1zM20 20h7v1h-7zM8 21h1v1h-1zM10 21h3v1h-3zM15 21h2v1h-2zM18 21h1v1h-1zM20 21h1v1h-1zM24 21h5v1h-5zM0 22h7v1h-7zM8 22h1v1h-1zM12 22h1v1h-1zM14 22h2v1h-2zM17 22h4v1h-4zM22 22h1v1h-1zM24 22h2v1h-2zM27 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h2v1h-2zM11 23h1v1h-1zM13 23h3v1h-3zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h2v1h-2zM28 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM12 24h1v1h-1zM16 24h1v1h-1zM18 24h1v1h-1zM20 24h5v1h-5zM26 24h1v1h-1zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM8 25h3v1h-3zM13 25h1v1h-1zM19 25h1v1h-1zM21 25h1v1h-1zM23 25h3v1h-3zM27 25h1v1h-1zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h1v1h-1zM12 26h2v1h-2zM17 26h2v1h-2zM20 26h1v1h-1zM23 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM13 27h1v1h-1zM15 27h1v1h-1zM17 27h2v1h-2zM20 27h1v1h-1zM23 27h3v1h-3zM27 27h1v1h-1zM0 28h7v1h-7zM8 28h2v1h-2zM11 28h2v1h-2zM17 28h2v1h-2zM20 28h2v1h-2zM23 28h3v1h-3zM27 28h1v1h-1z",
+     "live": false,
      "poster_local": "posters/112571.jpg",
      "first_seen": "2000-01-01"
     },
@@ -491,10 +527,12 @@
       {
        "time": "14:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49100",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/117127.jpg",
      "first_seen": "2026-12-29"
     },
@@ -510,10 +548,12 @@
       {
        "time": "19:15",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49095",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/117241.jpg",
      "first_seen": "2026-12-29"
     },
@@ -529,15 +569,18 @@
       {
        "time": "16:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49097",
-       "screen": null
+       "screen": null,
+       "senior": false
       },
       {
        "time": "19:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49098",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "In James Gray’s deeply felt and intense drama, two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafiya, family bonds begin to fray with life-altering consequences.",
+     "live": false,
      "poster_local": "posters/116497.jpg",
      "first_seen": "2026-12-29"
     },
@@ -553,10 +596,14 @@
       {
        "time": "13:15",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49096",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "The Angry Birds Movie 3 launches the flock back onto the big screen for another chaotic animated adventure based on one of the most successful mobile games of all time. First released in 2009, the original Angry Birds game became a global phenomenon with billions of downloads, spawning toys, theme parks and a hugely popular film series. The new instalment once again brings back the voices that audiences love, including Jason Sudeikis as the permanently grumpy Red, Josh Gad as the hyperactive Chuck and Danny McBride as the explosive Bomb, alongside a returning ensemble cast and a host of new characters joining the mayhem.",
+     "trailer": "a9DB_aUMzME",
+     "qr": "M0 0h7v1h-7zM8 0h2v1h-2zM13 0h3v1h-3zM18 0h3v1h-3zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h2v1h-2zM12 1h2v1h-2zM16 1h2v1h-2zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM10 2h3v1h-3zM16 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h2v1h-2zM11 3h1v1h-1zM14 3h2v1h-2zM19 3h2v1h-2zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h1v1h-1zM11 4h1v1h-1zM14 4h1v1h-1zM16 4h3v1h-3zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM9 5h1v1h-1zM12 5h2v1h-2zM15 5h2v1h-2zM18 5h2v1h-2zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM8 7h2v1h-2zM15 7h6v1h-6zM0 8h1v1h-1zM2 8h2v1h-2zM5 8h3v1h-3zM9 8h3v1h-3zM13 8h1v1h-1zM15 8h1v1h-1zM18 8h2v1h-2zM22 8h1v1h-1zM25 8h1v1h-1zM27 8h2v1h-2zM0 9h3v1h-3zM5 9h1v1h-1zM13 9h3v1h-3zM17 9h2v1h-2zM20 9h1v1h-1zM22 9h3v1h-3zM28 9h1v1h-1zM0 10h1v1h-1zM2 10h1v1h-1zM4 10h6v1h-6zM12 10h2v1h-2zM16 10h3v1h-3zM20 10h2v1h-2zM23 10h1v1h-1zM26 10h2v1h-2zM0 11h2v1h-2zM3 11h3v1h-3zM7 11h1v1h-1zM12 11h1v1h-1zM16 11h1v1h-1zM18 11h6v1h-6zM28 11h1v1h-1zM0 12h1v1h-1zM4 12h1v1h-1zM6 12h1v1h-1zM9 12h1v1h-1zM12 12h1v1h-1zM14 12h2v1h-2zM17 12h1v1h-1zM21 12h1v1h-1zM23 12h1v1h-1zM25 12h2v1h-2zM3 13h1v1h-1zM7 13h1v1h-1zM9 13h4v1h-4zM14 13h1v1h-1zM16 13h1v1h-1zM18 13h1v1h-1zM22 13h1v1h-1zM26 13h3v1h-3zM0 14h2v1h-2zM5 14h3v1h-3zM9 14h1v1h-1zM11 14h3v1h-3zM15 14h3v1h-3zM19 14h3v1h-3zM23 14h1v1h-1zM26 14h3v1h-3zM1 15h1v1h-1zM3 15h2v1h-2zM7 15h1v1h-1zM9 15h2v1h-2zM12 15h1v1h-1zM14 15h1v1h-1zM16 15h1v1h-1zM18 15h1v1h-1zM21 15h4v1h-4zM27 15h1v1h-1zM0 16h1v1h-1zM6 16h1v1h-1zM9 16h2v1h-2zM14 16h6v1h-6zM21 16h1v1h-1zM24 16h2v1h-2zM27 16h1v1h-1zM1 17h2v1h-2zM4 17h1v1h-1zM7 17h1v1h-1zM11 17h2v1h-2zM14 17h1v1h-1zM16 17h2v1h-2zM23 17h1v1h-1zM25 17h3v1h-3zM0 18h1v1h-1zM3 18h4v1h-4zM8 18h3v1h-3zM13 18h4v1h-4zM20 18h2v1h-2zM23 18h1v1h-1zM26 18h1v1h-1zM5 19h1v1h-1zM7 19h2v1h-2zM13 19h2v1h-2zM17 19h2v1h-2zM20 19h1v1h-1zM22 19h1v1h-1zM24 19h1v1h-1zM26 19h1v1h-1zM1 20h4v1h-4zM6 20h1v1h-1zM11 20h4v1h-4zM16 20h1v1h-1zM18 20h9v1h-9zM8 21h3v1h-3zM12 21h1v1h-1zM15 21h2v1h-2zM18 21h1v1h-1zM20 21h1v1h-1zM24 21h5v1h-5zM0 22h7v1h-7zM8 22h1v1h-1zM10 22h2v1h-2zM14 22h2v1h-2zM17 22h4v1h-4zM22 22h1v1h-1zM24 22h2v1h-2zM27 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h1v1h-1zM10 23h1v1h-1zM12 23h4v1h-4zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h2v1h-2zM28 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM10 24h1v1h-1zM16 24h1v1h-1zM18 24h1v1h-1zM20 24h5v1h-5zM26 24h1v1h-1zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM8 25h1v1h-1zM10 25h2v1h-2zM13 25h1v1h-1zM19 25h1v1h-1zM21 25h1v1h-1zM23 25h3v1h-3zM27 25h1v1h-1zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h4v1h-4zM13 26h2v1h-2zM17 26h2v1h-2zM20 26h1v1h-1zM23 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h1v1h-1zM15 27h1v1h-1zM17 27h2v1h-2zM20 27h1v1h-1zM23 27h3v1h-3zM27 27h1v1h-1zM0 28h7v1h-7zM8 28h2v1h-2zM11 28h1v1h-1zM14 28h1v1h-1zM17 28h2v1h-2zM20 28h2v1h-2zM23 28h3v1h-3zM27 28h1v1h-1z",
+     "live": false,
      "poster_local": "posters/112582.jpg",
      "first_seen": "2000-01-01"
     }
@@ -577,15 +624,20 @@
       {
        "time": "14:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49122",
-       "screen": null
+       "screen": null,
+       "senior": false
       },
       {
        "time": "19:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49107",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+     "trailer": "3_9vCamtuPY",
+     "qr": "M0 0h7v1h-7zM8 0h2v1h-2zM12 0h1v1h-1zM15 0h4v1h-4zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM11 1h4v1h-4zM16 1h1v1h-1zM20 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h3v1h-3zM12 2h1v1h-1zM14 2h4v1h-4zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM10 3h3v1h-3zM14 3h1v1h-1zM17 3h2v1h-2zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h1v1h-1zM13 4h3v1h-3zM18 4h2v1h-2zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h2v1h-2zM15 5h1v1h-1zM18 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM9 7h4v1h-4zM14 7h3v1h-3zM18 7h3v1h-3zM0 8h1v1h-1zM2 8h1v1h-1zM6 8h2v1h-2zM13 8h2v1h-2zM19 8h1v1h-1zM23 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM2 9h4v1h-4zM8 9h4v1h-4zM13 9h2v1h-2zM18 9h6v1h-6zM27 9h2v1h-2zM2 10h1v1h-1zM4 10h1v1h-1zM6 10h2v1h-2zM12 10h1v1h-1zM15 10h1v1h-1zM17 10h1v1h-1zM19 10h1v1h-1zM22 10h5v1h-5zM28 10h1v1h-1zM1 11h2v1h-2zM4 11h1v1h-1zM7 11h2v1h-2zM10 11h1v1h-1zM12 11h2v1h-2zM21 11h1v1h-1zM23 11h1v1h-1zM25 11h1v1h-1zM0 12h1v1h-1zM2 12h3v1h-3zM6 12h2v1h-2zM9 12h1v1h-1zM13 12h1v1h-1zM15 12h2v1h-2zM21 12h2v1h-2zM28 12h1v1h-1zM2 13h4v1h-4zM8 13h2v1h-2zM11 13h1v1h-1zM16 13h1v1h-1zM18 13h2v1h-2zM22 13h2v1h-2zM27 13h2v1h-2zM0 14h1v1h-1zM3 14h4v1h-4zM8 14h2v1h-2zM11 14h4v1h-4zM16 14h2v1h-2zM19 14h1v1h-1zM24 14h1v1h-1zM28 14h1v1h-1zM1 15h1v1h-1zM4 15h2v1h-2zM8 15h3v1h-3zM14 15h3v1h-3zM18 15h3v1h-3zM22 15h2v1h-2zM0 16h2v1h-2zM3 16h1v1h-1zM5 16h2v1h-2zM9 16h1v1h-1zM11 16h1v1h-1zM13 16h2v1h-2zM17 16h1v1h-1zM22 16h1v1h-1zM28 16h1v1h-1zM1 17h2v1h-2zM4 17h1v1h-1zM7 17h2v1h-2zM10 17h1v1h-1zM13 17h2v1h-2zM18 17h1v1h-1zM20 17h1v1h-1zM22 17h2v1h-2zM26 17h3v1h-3zM0 18h4v1h-4zM6 18h1v1h-1zM10 18h1v1h-1zM15 18h1v1h-1zM17 18h3v1h-3zM21 18h2v1h-2zM25 18h1v1h-1zM28 18h1v1h-1zM2 19h1v1h-1zM4 19h2v1h-2zM7 19h1v1h-1zM9 19h1v1h-1zM13 19h1v1h-1zM19 19h1v1h-1zM22 19h3v1h-3zM0 20h4v1h-4zM5 20h2v1h-2zM9 20h5v1h-5zM15 20h3v1h-3zM19 20h7v1h-7zM27 20h1v1h-1zM8 21h1v1h-1zM10 21h1v1h-1zM12 21h1v1h-1zM16 21h5v1h-5zM24 21h3v1h-3zM28 21h1v1h-1zM0 22h7v1h-7zM8 22h1v1h-1zM10 22h1v1h-1zM13 22h2v1h-2zM16 22h3v1h-3zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM28 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM10 23h3v1h-3zM14 23h3v1h-3zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM9 24h2v1h-2zM13 24h2v1h-2zM17 24h9v1h-9zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM9 25h1v1h-1zM11 25h1v1h-1zM13 25h2v1h-2zM17 25h1v1h-1zM19 25h3v1h-3zM24 25h4v1h-4zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h4v1h-4zM13 26h1v1h-1zM15 26h1v1h-1zM21 26h1v1h-1zM24 26h1v1h-1zM27 26h2v1h-2zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h2v1h-2zM12 27h2v1h-2zM17 27h1v1h-1zM20 27h2v1h-2zM23 27h1v1h-1zM25 27h1v1h-1zM0 28h7v1h-7zM8 28h2v1h-2zM11 28h1v1h-1zM13 28h5v1h-5zM19 28h2v1h-2zM22 28h2v1h-2zM28 28h1v1h-1z",
+     "live": false,
      "poster_local": "posters/105951.jpg",
      "first_seen": "2000-01-01"
     },
@@ -601,10 +653,14 @@
       {
        "time": "16:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49102",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
+     "trailer": "nIw1O3zvOfE",
+     "qr": "M0 0h7v1h-7zM8 0h1v1h-1zM11 0h5v1h-5zM19 0h1v1h-1zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM10 1h2v1h-2zM13 1h1v1h-1zM16 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h4v1h-4zM16 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h1v1h-1zM10 3h1v1h-1zM12 3h1v1h-1zM14 3h2v1h-2zM17 3h1v1h-1zM19 3h1v1h-1zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h1v1h-1zM14 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM12 5h2v1h-2zM15 5h3v1h-3zM19 5h2v1h-2zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM8 7h1v1h-1zM12 7h1v1h-1zM15 7h3v1h-3zM20 7h1v1h-1zM0 8h1v1h-1zM2 8h2v1h-2zM5 8h3v1h-3zM9 8h1v1h-1zM12 8h2v1h-2zM15 8h1v1h-1zM17 8h4v1h-4zM22 8h1v1h-1zM25 8h1v1h-1zM27 8h2v1h-2zM0 9h1v1h-1zM3 9h3v1h-3zM7 9h1v1h-1zM9 9h7v1h-7zM19 9h1v1h-1zM22 9h3v1h-3zM28 9h1v1h-1zM1 10h7v1h-7zM10 10h4v1h-4zM16 10h1v1h-1zM18 10h1v1h-1zM21 10h1v1h-1zM23 10h1v1h-1zM26 10h2v1h-2zM0 11h2v1h-2zM3 11h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM11 11h1v1h-1zM16 11h1v1h-1zM20 11h4v1h-4zM28 11h1v1h-1zM1 12h8v1h-8zM10 12h2v1h-2zM14 12h2v1h-2zM20 12h2v1h-2zM23 12h1v1h-1zM25 12h2v1h-2zM0 13h2v1h-2zM4 13h2v1h-2zM10 13h1v1h-1zM12 13h1v1h-1zM14 13h1v1h-1zM16 13h1v1h-1zM19 13h1v1h-1zM22 13h1v1h-1zM26 13h3v1h-3zM0 14h1v1h-1zM2 14h1v1h-1zM4 14h3v1h-3zM8 14h3v1h-3zM12 14h2v1h-2zM15 14h7v1h-7zM23 14h1v1h-1zM26 14h3v1h-3zM0 15h1v1h-1zM2 15h1v1h-1zM4 15h2v1h-2zM8 15h1v1h-1zM10 15h2v1h-2zM14 15h1v1h-1zM16 15h1v1h-1zM21 15h4v1h-4zM27 15h1v1h-1zM0 16h1v1h-1zM4 16h1v1h-1zM6 16h2v1h-2zM10 16h2v1h-2zM14 16h3v1h-3zM18 16h4v1h-4zM24 16h2v1h-2zM27 16h1v1h-1zM1 17h1v1h-1zM4 17h1v1h-1zM7 17h2v1h-2zM12 17h1v1h-1zM14 17h1v1h-1zM16 17h1v1h-1zM19 17h2v1h-2zM23 17h1v1h-1zM25 17h3v1h-3zM0 18h1v1h-1zM3 18h5v1h-5zM11 18h1v1h-1zM13 18h5v1h-5zM21 18h1v1h-1zM23 18h1v1h-1zM26 18h1v1h-1zM4 19h1v1h-1zM8 19h3v1h-3zM13 19h2v1h-2zM17 19h1v1h-1zM19 19h1v1h-1zM22 19h1v1h-1zM24 19h1v1h-1zM26 19h1v1h-1zM1 20h1v1h-1zM3 20h4v1h-4zM9 20h1v1h-1zM11 20h4v1h-4zM16 20h1v1h-1zM18 20h1v1h-1zM20 20h7v1h-7zM8 21h1v1h-1zM10 21h3v1h-3zM15 21h2v1h-2zM18 21h1v1h-1zM20 21h1v1h-1zM24 21h5v1h-5zM0 22h7v1h-7zM8 22h1v1h-1zM12 22h1v1h-1zM14 22h2v1h-2zM17 22h4v1h-4zM22 22h1v1h-1zM24 22h2v1h-2zM27 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h2v1h-2zM11 23h1v1h-1zM13 23h3v1h-3zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h2v1h-2zM28 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM12 24h1v1h-1zM16 24h1v1h-1zM18 24h1v1h-1zM20 24h5v1h-5zM26 24h1v1h-1zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM8 25h3v1h-3zM13 25h1v1h-1zM19 25h1v1h-1zM21 25h1v1h-1zM23 25h3v1h-3zM27 25h1v1h-1zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h1v1h-1zM12 26h2v1h-2zM17 26h2v1h-2zM20 26h1v1h-1zM23 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM13 27h1v1h-1zM15 27h1v1h-1zM17 27h2v1h-2zM20 27h1v1h-1zM23 27h3v1h-3zM27 27h1v1h-1zM0 28h7v1h-7zM8 28h2v1h-2zM11 28h2v1h-2zM17 28h2v1h-2zM20 28h2v1h-2zM23 28h3v1h-3zM27 28h1v1h-1z",
+     "live": false,
      "poster_local": "posters/112571.jpg",
      "first_seen": "2000-01-01"
     },
@@ -620,10 +676,12 @@
       {
        "time": "18:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49106",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/117127.jpg",
      "first_seen": "2026-12-29"
     },
@@ -639,10 +697,12 @@
       {
        "time": "14:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49105",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/117241.jpg",
      "first_seen": "2026-12-29"
     },
@@ -658,15 +718,18 @@
       {
        "time": "13:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49101",
-       "screen": null
+       "screen": null,
+       "senior": false
       },
       {
        "time": "19:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49103",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "In James Gray’s deeply felt and intense drama, two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafiya, family bonds begin to fray with life-altering consequences.",
+     "live": false,
      "poster_local": "posters/116497.jpg",
      "first_seen": "2026-12-29"
     }
@@ -687,15 +750,20 @@
       {
        "time": "14:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49112",
-       "screen": null
+       "screen": null,
+       "senior": false
       },
       {
        "time": "19:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49113",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+     "trailer": "3_9vCamtuPY",
+     "qr": "M0 0h7v1h-7zM8 0h2v1h-2zM12 0h1v1h-1zM15 0h4v1h-4zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM11 1h4v1h-4zM16 1h1v1h-1zM20 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h3v1h-3zM12 2h1v1h-1zM14 2h4v1h-4zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM10 3h3v1h-3zM14 3h1v1h-1zM17 3h2v1h-2zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h1v1h-1zM13 4h3v1h-3zM18 4h2v1h-2zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h2v1h-2zM15 5h1v1h-1zM18 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM9 7h4v1h-4zM14 7h3v1h-3zM18 7h3v1h-3zM0 8h1v1h-1zM2 8h1v1h-1zM6 8h2v1h-2zM13 8h2v1h-2zM19 8h1v1h-1zM23 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM2 9h4v1h-4zM8 9h4v1h-4zM13 9h2v1h-2zM18 9h6v1h-6zM27 9h2v1h-2zM2 10h1v1h-1zM4 10h1v1h-1zM6 10h2v1h-2zM12 10h1v1h-1zM15 10h1v1h-1zM17 10h1v1h-1zM19 10h1v1h-1zM22 10h5v1h-5zM28 10h1v1h-1zM1 11h2v1h-2zM4 11h1v1h-1zM7 11h2v1h-2zM10 11h1v1h-1zM12 11h2v1h-2zM21 11h1v1h-1zM23 11h1v1h-1zM25 11h1v1h-1zM0 12h1v1h-1zM2 12h3v1h-3zM6 12h2v1h-2zM9 12h1v1h-1zM13 12h1v1h-1zM15 12h2v1h-2zM21 12h2v1h-2zM28 12h1v1h-1zM2 13h4v1h-4zM8 13h2v1h-2zM11 13h1v1h-1zM16 13h1v1h-1zM18 13h2v1h-2zM22 13h2v1h-2zM27 13h2v1h-2zM0 14h1v1h-1zM3 14h4v1h-4zM8 14h2v1h-2zM11 14h4v1h-4zM16 14h2v1h-2zM19 14h1v1h-1zM24 14h1v1h-1zM28 14h1v1h-1zM1 15h1v1h-1zM4 15h2v1h-2zM8 15h3v1h-3zM14 15h3v1h-3zM18 15h3v1h-3zM22 15h2v1h-2zM0 16h2v1h-2zM3 16h1v1h-1zM5 16h2v1h-2zM9 16h1v1h-1zM11 16h1v1h-1zM13 16h2v1h-2zM17 16h1v1h-1zM22 16h1v1h-1zM28 16h1v1h-1zM1 17h2v1h-2zM4 17h1v1h-1zM7 17h2v1h-2zM10 17h1v1h-1zM13 17h2v1h-2zM18 17h1v1h-1zM20 17h1v1h-1zM22 17h2v1h-2zM26 17h3v1h-3zM0 18h4v1h-4zM6 18h1v1h-1zM10 18h1v1h-1zM15 18h1v1h-1zM17 18h3v1h-3zM21 18h2v1h-2zM25 18h1v1h-1zM28 18h1v1h-1zM2 19h1v1h-1zM4 19h2v1h-2zM7 19h1v1h-1zM9 19h1v1h-1zM13 19h1v1h-1zM19 19h1v1h-1zM22 19h3v1h-3zM0 20h4v1h-4zM5 20h2v1h-2zM9 20h5v1h-5zM15 20h3v1h-3zM19 20h7v1h-7zM27 20h1v1h-1zM8 21h1v1h-1zM10 21h1v1h-1zM12 21h1v1h-1zM16 21h5v1h-5zM24 21h3v1h-3zM28 21h1v1h-1zM0 22h7v1h-7zM8 22h1v1h-1zM10 22h1v1h-1zM13 22h2v1h-2zM16 22h3v1h-3zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM28 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM10 23h3v1h-3zM14 23h3v1h-3zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM9 24h2v1h-2zM13 24h2v1h-2zM17 24h9v1h-9zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM9 25h1v1h-1zM11 25h1v1h-1zM13 25h2v1h-2zM17 25h1v1h-1zM19 25h3v1h-3zM24 25h4v1h-4zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h4v1h-4zM13 26h1v1h-1zM15 26h1v1h-1zM21 26h1v1h-1zM24 26h1v1h-1zM27 26h2v1h-2zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h2v1h-2zM12 27h2v1h-2zM17 27h1v1h-1zM20 27h2v1h-2zM23 27h1v1h-1zM25 27h1v1h-1zM0 28h7v1h-7zM8 28h2v1h-2zM11 28h1v1h-1zM13 28h5v1h-5zM19 28h2v1h-2zM22 28h2v1h-2zM28 28h1v1h-1z",
+     "live": false,
      "poster_local": "posters/105951.jpg",
      "first_seen": "2000-01-01"
     },
@@ -711,10 +779,14 @@
       {
        "time": "16:15",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49110",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
+     "trailer": "nIw1O3zvOfE",
+     "qr": "M0 0h7v1h-7zM8 0h1v1h-1zM11 0h5v1h-5zM19 0h1v1h-1zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM10 1h2v1h-2zM13 1h1v1h-1zM16 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h4v1h-4zM16 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h1v1h-1zM10 3h1v1h-1zM12 3h1v1h-1zM14 3h2v1h-2zM17 3h1v1h-1zM19 3h1v1h-1zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h1v1h-1zM14 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM12 5h2v1h-2zM15 5h3v1h-3zM19 5h2v1h-2zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM8 7h1v1h-1zM12 7h1v1h-1zM15 7h3v1h-3zM20 7h1v1h-1zM0 8h1v1h-1zM2 8h2v1h-2zM5 8h3v1h-3zM9 8h1v1h-1zM12 8h2v1h-2zM15 8h1v1h-1zM17 8h4v1h-4zM22 8h1v1h-1zM25 8h1v1h-1zM27 8h2v1h-2zM0 9h1v1h-1zM3 9h3v1h-3zM7 9h1v1h-1zM9 9h7v1h-7zM19 9h1v1h-1zM22 9h3v1h-3zM28 9h1v1h-1zM1 10h7v1h-7zM10 10h4v1h-4zM16 10h1v1h-1zM18 10h1v1h-1zM21 10h1v1h-1zM23 10h1v1h-1zM26 10h2v1h-2zM0 11h2v1h-2zM3 11h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM11 11h1v1h-1zM16 11h1v1h-1zM20 11h4v1h-4zM28 11h1v1h-1zM1 12h8v1h-8zM10 12h2v1h-2zM14 12h2v1h-2zM20 12h2v1h-2zM23 12h1v1h-1zM25 12h2v1h-2zM0 13h2v1h-2zM4 13h2v1h-2zM10 13h1v1h-1zM12 13h1v1h-1zM14 13h1v1h-1zM16 13h1v1h-1zM19 13h1v1h-1zM22 13h1v1h-1zM26 13h3v1h-3zM0 14h1v1h-1zM2 14h1v1h-1zM4 14h3v1h-3zM8 14h3v1h-3zM12 14h2v1h-2zM15 14h7v1h-7zM23 14h1v1h-1zM26 14h3v1h-3zM0 15h1v1h-1zM2 15h1v1h-1zM4 15h2v1h-2zM8 15h1v1h-1zM10 15h2v1h-2zM14 15h1v1h-1zM16 15h1v1h-1zM21 15h4v1h-4zM27 15h1v1h-1zM0 16h1v1h-1zM4 16h1v1h-1zM6 16h2v1h-2zM10 16h2v1h-2zM14 16h3v1h-3zM18 16h4v1h-4zM24 16h2v1h-2zM27 16h1v1h-1zM1 17h1v1h-1zM4 17h1v1h-1zM7 17h2v1h-2zM12 17h1v1h-1zM14 17h1v1h-1zM16 17h1v1h-1zM19 17h2v1h-2zM23 17h1v1h-1zM25 17h3v1h-3zM0 18h1v1h-1zM3 18h5v1h-5zM11 18h1v1h-1zM13 18h5v1h-5zM21 18h1v1h-1zM23 18h1v1h-1zM26 18h1v1h-1zM4 19h1v1h-1zM8 19h3v1h-3zM13 19h2v1h-2zM17 19h1v1h-1zM19 19h1v1h-1zM22 19h1v1h-1zM24 19h1v1h-1zM26 19h1v1h-1zM1 20h1v1h-1zM3 20h4v1h-4zM9 20h1v1h-1zM11 20h4v1h-4zM16 20h1v1h-1zM18 20h1v1h-1zM20 20h7v1h-7zM8 21h1v1h-1zM10 21h3v1h-3zM15 21h2v1h-2zM18 21h1v1h-1zM20 21h1v1h-1zM24 21h5v1h-5zM0 22h7v1h-7zM8 22h1v1h-1zM12 22h1v1h-1zM14 22h2v1h-2zM17 22h4v1h-4zM22 22h1v1h-1zM24 22h2v1h-2zM27 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h2v1h-2zM11 23h1v1h-1zM13 23h3v1h-3zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h2v1h-2zM28 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM12 24h1v1h-1zM16 24h1v1h-1zM18 24h1v1h-1zM20 24h5v1h-5zM26 24h1v1h-1zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM8 25h3v1h-3zM13 25h1v1h-1zM19 25h1v1h-1zM21 25h1v1h-1zM23 25h3v1h-3zM27 25h1v1h-1zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h1v1h-1zM12 26h2v1h-2zM17 26h2v1h-2zM20 26h1v1h-1zM23 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM13 27h1v1h-1zM15 27h1v1h-1zM17 27h2v1h-2zM20 27h1v1h-1zM23 27h3v1h-3zM27 27h1v1h-1zM0 28h7v1h-7zM8 28h2v1h-2zM11 28h2v1h-2zM17 28h2v1h-2zM20 28h2v1h-2zM23 28h3v1h-3zM27 28h1v1h-1z",
+     "live": false,
      "poster_local": "posters/112571.jpg",
      "first_seen": "2000-01-01"
     },
@@ -730,10 +802,12 @@
       {
        "time": "14:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49111",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/117127.jpg",
      "first_seen": "2026-12-29"
     },
@@ -749,10 +823,12 @@
       {
        "time": "18:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49114",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/117241.jpg",
      "first_seen": "2026-12-29"
     },
@@ -768,15 +844,18 @@
       {
        "time": "13:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49108",
-       "screen": null
+       "screen": null,
+       "senior": false
       },
       {
        "time": "19:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49109",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "In James Gray’s deeply felt and intense drama, two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafiya, family bonds begin to fray with life-altering consequences.",
+     "live": false,
      "poster_local": "posters/116497.jpg",
      "first_seen": "2026-12-29"
     }
@@ -797,10 +876,14 @@
       {
        "time": "14:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49121",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "Directed by Denis Villeneuve and written by Villeneuve and Brian K. Vaughan, Dune: Part Three is based on the novel Dune Messiah by Frank Herbert and delivers the epic conclusion to Villeneuve's trilogy. The film stars Timothee Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson, Isaach De Bankole, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson, Javier Bardem, and also features newcomers Nakoa-Wolf Momoa and Ida Brooke.",
+     "trailer": "3_9vCamtuPY",
+     "qr": "M0 0h7v1h-7zM8 0h2v1h-2zM12 0h1v1h-1zM15 0h4v1h-4zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM11 1h4v1h-4zM16 1h1v1h-1zM20 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h3v1h-3zM12 2h1v1h-1zM14 2h4v1h-4zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM10 3h3v1h-3zM14 3h1v1h-1zM17 3h2v1h-2zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h1v1h-1zM13 4h3v1h-3zM18 4h2v1h-2zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h2v1h-2zM15 5h1v1h-1zM18 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM9 7h4v1h-4zM14 7h3v1h-3zM18 7h3v1h-3zM0 8h1v1h-1zM2 8h1v1h-1zM6 8h2v1h-2zM13 8h2v1h-2zM19 8h1v1h-1zM23 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM2 9h4v1h-4zM8 9h4v1h-4zM13 9h2v1h-2zM18 9h6v1h-6zM27 9h2v1h-2zM2 10h1v1h-1zM4 10h1v1h-1zM6 10h2v1h-2zM12 10h1v1h-1zM15 10h1v1h-1zM17 10h1v1h-1zM19 10h1v1h-1zM22 10h5v1h-5zM28 10h1v1h-1zM1 11h2v1h-2zM4 11h1v1h-1zM7 11h2v1h-2zM10 11h1v1h-1zM12 11h2v1h-2zM21 11h1v1h-1zM23 11h1v1h-1zM25 11h1v1h-1zM0 12h1v1h-1zM2 12h3v1h-3zM6 12h2v1h-2zM9 12h1v1h-1zM13 12h1v1h-1zM15 12h2v1h-2zM21 12h2v1h-2zM28 12h1v1h-1zM2 13h4v1h-4zM8 13h2v1h-2zM11 13h1v1h-1zM16 13h1v1h-1zM18 13h2v1h-2zM22 13h2v1h-2zM27 13h2v1h-2zM0 14h1v1h-1zM3 14h4v1h-4zM8 14h2v1h-2zM11 14h4v1h-4zM16 14h2v1h-2zM19 14h1v1h-1zM24 14h1v1h-1zM28 14h1v1h-1zM1 15h1v1h-1zM4 15h2v1h-2zM8 15h3v1h-3zM14 15h3v1h-3zM18 15h3v1h-3zM22 15h2v1h-2zM0 16h2v1h-2zM3 16h1v1h-1zM5 16h2v1h-2zM9 16h1v1h-1zM11 16h1v1h-1zM13 16h2v1h-2zM17 16h1v1h-1zM22 16h1v1h-1zM28 16h1v1h-1zM1 17h2v1h-2zM4 17h1v1h-1zM7 17h2v1h-2zM10 17h1v1h-1zM13 17h2v1h-2zM18 17h1v1h-1zM20 17h1v1h-1zM22 17h2v1h-2zM26 17h3v1h-3zM0 18h4v1h-4zM6 18h1v1h-1zM10 18h1v1h-1zM15 18h1v1h-1zM17 18h3v1h-3zM21 18h2v1h-2zM25 18h1v1h-1zM28 18h1v1h-1zM2 19h1v1h-1zM4 19h2v1h-2zM7 19h1v1h-1zM9 19h1v1h-1zM13 19h1v1h-1zM19 19h1v1h-1zM22 19h3v1h-3zM0 20h4v1h-4zM5 20h2v1h-2zM9 20h5v1h-5zM15 20h3v1h-3zM19 20h7v1h-7zM27 20h1v1h-1zM8 21h1v1h-1zM10 21h1v1h-1zM12 21h1v1h-1zM16 21h5v1h-5zM24 21h3v1h-3zM28 21h1v1h-1zM0 22h7v1h-7zM8 22h1v1h-1zM10 22h1v1h-1zM13 22h2v1h-2zM16 22h3v1h-3zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM28 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM10 23h3v1h-3zM14 23h3v1h-3zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM9 24h2v1h-2zM13 24h2v1h-2zM17 24h9v1h-9zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM9 25h1v1h-1zM11 25h1v1h-1zM13 25h2v1h-2zM17 25h1v1h-1zM19 25h3v1h-3zM24 25h4v1h-4zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h4v1h-4zM13 26h1v1h-1zM15 26h1v1h-1zM21 26h1v1h-1zM24 26h1v1h-1zM27 26h2v1h-2zM0 27h1v1h-1zM6 27h1v1h-1zM9 27h2v1h-2zM12 27h2v1h-2zM17 27h1v1h-1zM20 27h2v1h-2zM23 27h1v1h-1zM25 27h1v1h-1zM0 28h7v1h-7zM8 28h2v1h-2zM11 28h1v1h-1zM13 28h5v1h-5zM19 28h2v1h-2zM22 28h2v1h-2zM28 28h1v1h-1z",
+     "live": false,
      "poster_local": "posters/105951.jpg",
      "first_seen": "2000-01-01"
     },
@@ -816,10 +899,14 @@
       {
        "time": "16:15",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49117",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "Jumanji 3 directed by Jake Kasdan, is scheduled for release on December 11, 2026, by Sony Pictures, returning stars Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan to the video game world. The film continues the adventures from Welcome to the Jungle and The Next Level, likely following the teenage characters' avatars back into the game, with Brittany O'Grady and Burn Gorman joining the cast.",
+     "trailer": "nIw1O3zvOfE",
+     "qr": "M0 0h7v1h-7zM8 0h1v1h-1zM11 0h5v1h-5zM19 0h1v1h-1zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM10 1h2v1h-2zM13 1h1v1h-1zM16 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h4v1h-4zM16 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h1v1h-1zM10 3h1v1h-1zM12 3h1v1h-1zM14 3h2v1h-2zM17 3h1v1h-1zM19 3h1v1h-1zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM9 4h1v1h-1zM14 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM12 5h2v1h-2zM15 5h3v1h-3zM19 5h2v1h-2zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM8 7h1v1h-1zM12 7h1v1h-1zM15 7h3v1h-3zM20 7h1v1h-1zM0 8h1v1h-1zM2 8h2v1h-2zM5 8h3v1h-3zM9 8h1v1h-1zM12 8h2v1h-2zM15 8h1v1h-1zM17 8h4v1h-4zM22 8h1v1h-1zM25 8h1v1h-1zM27 8h2v1h-2zM0 9h1v1h-1zM3 9h3v1h-3zM7 9h1v1h-1zM9 9h7v1h-7zM19 9h1v1h-1zM22 9h3v1h-3zM28 9h1v1h-1zM1 10h7v1h-7zM10 10h4v1h-4zM16 10h1v1h-1zM18 10h1v1h-1zM21 10h1v1h-1zM23 10h1v1h-1zM26 10h2v1h-2zM0 11h2v1h-2zM3 11h1v1h-1zM7 11h1v1h-1zM9 11h1v1h-1zM11 11h1v1h-1zM16 11h1v1h-1zM20 11h4v1h-4zM28 11h1v1h-1zM1 12h8v1h-8zM10 12h2v1h-2zM14 12h2v1h-2zM20 12h2v1h-2zM23 12h1v1h-1zM25 12h2v1h-2zM0 13h2v1h-2zM4 13h2v1h-2zM10 13h1v1h-1zM12 13h1v1h-1zM14 13h1v1h-1zM16 13h1v1h-1zM19 13h1v1h-1zM22 13h1v1h-1zM26 13h3v1h-3zM0 14h1v1h-1zM2 14h1v1h-1zM4 14h3v1h-3zM8 14h3v1h-3zM12 14h2v1h-2zM15 14h7v1h-7zM23 14h1v1h-1zM26 14h3v1h-3zM0 15h1v1h-1zM2 15h1v1h-1zM4 15h2v1h-2zM8 15h1v1h-1zM10 15h2v1h-2zM14 15h1v1h-1zM16 15h1v1h-1zM21 15h4v1h-4zM27 15h1v1h-1zM0 16h1v1h-1zM4 16h1v1h-1zM6 16h2v1h-2zM10 16h2v1h-2zM14 16h3v1h-3zM18 16h4v1h-4zM24 16h2v1h-2zM27 16h1v1h-1zM1 17h1v1h-1zM4 17h1v1h-1zM7 17h2v1h-2zM12 17h1v1h-1zM14 17h1v1h-1zM16 17h1v1h-1zM19 17h2v1h-2zM23 17h1v1h-1zM25 17h3v1h-3zM0 18h1v1h-1zM3 18h5v1h-5zM11 18h1v1h-1zM13 18h5v1h-5zM21 18h1v1h-1zM23 18h1v1h-1zM26 18h1v1h-1zM4 19h1v1h-1zM8 19h3v1h-3zM13 19h2v1h-2zM17 19h1v1h-1zM19 19h1v1h-1zM22 19h1v1h-1zM24 19h1v1h-1zM26 19h1v1h-1zM1 20h1v1h-1zM3 20h4v1h-4zM9 20h1v1h-1zM11 20h4v1h-4zM16 20h1v1h-1zM18 20h1v1h-1zM20 20h7v1h-7zM8 21h1v1h-1zM10 21h3v1h-3zM15 21h2v1h-2zM18 21h1v1h-1zM20 21h1v1h-1zM24 21h5v1h-5zM0 22h7v1h-7zM8 22h1v1h-1zM12 22h1v1h-1zM14 22h2v1h-2zM17 22h4v1h-4zM22 22h1v1h-1zM24 22h2v1h-2zM27 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h2v1h-2zM11 23h1v1h-1zM13 23h3v1h-3zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h2v1h-2zM28 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM12 24h1v1h-1zM16 24h1v1h-1zM18 24h1v1h-1zM20 24h5v1h-5zM26 24h1v1h-1zM28 24h1v1h-1zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM8 25h3v1h-3zM13 25h1v1h-1zM19 25h1v1h-1zM21 25h1v1h-1zM23 25h3v1h-3zM27 25h1v1h-1zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h1v1h-1zM12 26h2v1h-2zM17 26h2v1h-2zM20 26h1v1h-1zM23 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM13 27h1v1h-1zM15 27h1v1h-1zM17 27h2v1h-2zM20 27h1v1h-1zM23 27h3v1h-3zM27 27h1v1h-1zM0 28h7v1h-7zM8 28h2v1h-2zM11 28h2v1h-2zM17 28h2v1h-2zM20 28h2v1h-2zM23 28h3v1h-3zM27 28h1v1h-1z",
+     "live": false,
      "poster_local": "posters/112571.jpg",
      "first_seen": "2000-01-01"
     },
@@ -835,15 +922,18 @@
       {
        "time": "14:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49119",
-       "screen": null
+       "screen": null,
+       "senior": false
       },
       {
        "time": "19:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49118",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/117127.jpg",
      "first_seen": "2026-12-29"
     },
@@ -859,10 +949,12 @@
       {
        "time": "18:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49120",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/117241.jpg",
      "first_seen": "2026-12-29"
     },
@@ -878,15 +970,18 @@
       {
        "time": "13:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49115",
-       "screen": null
+       "screen": null,
+       "senior": false
       },
       {
        "time": "19:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49116",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "In James Gray’s deeply felt and intense drama, two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafiya, family bonds begin to fray with life-altering consequences.",
+     "live": false,
      "poster_local": "posters/116497.jpg",
      "first_seen": "2026-12-29"
     }
@@ -907,10 +1002,12 @@
       {
        "time": "19:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=46989",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/110901.jpg",
      "first_seen": "2000-01-01"
     }
@@ -931,10 +1028,12 @@
       {
        "time": "19:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=46990",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/110901.jpg",
      "first_seen": "2000-01-01"
     }
@@ -955,10 +1054,12 @@
       {
        "time": "16:45",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47005",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/110906.jpg",
      "first_seen": "2000-01-01"
     }
@@ -979,10 +1080,12 @@
       {
        "time": "19:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=46991",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/110901.jpg",
      "first_seen": "2000-01-01"
     }
@@ -1003,10 +1106,12 @@
       {
        "time": "19:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47903",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/113311.jpg",
      "first_seen": "2000-01-01"
     }
@@ -1027,10 +1132,12 @@
       {
        "time": "18:45",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47006",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/110907.jpg",
      "first_seen": "2000-01-01"
     }
@@ -1051,10 +1158,12 @@
       {
        "time": "19:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=48895",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/114474.jpg",
      "first_seen": "2000-01-01"
     }
@@ -1075,10 +1184,12 @@
       {
        "time": "19:15",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47007",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/110908.jpg",
      "first_seen": "2000-01-01"
     }
@@ -1099,10 +1210,12 @@
       {
        "time": "19:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47009",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/110916.jpg",
      "first_seen": "2000-01-01"
     }
@@ -1123,10 +1236,12 @@
       {
        "time": "13:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47779",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/113296.jpg",
      "first_seen": "2000-01-01"
     }
@@ -1147,10 +1262,12 @@
       {
        "time": "14:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47008",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/110908.jpg",
      "first_seen": "2000-01-01"
     }
@@ -1171,10 +1288,12 @@
       {
        "time": "18:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47010",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/110917.jpg",
      "first_seen": "2000-01-01"
     }
@@ -1195,10 +1314,12 @@
       {
        "time": "19:15",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47013",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/110909.jpg",
      "first_seen": "2000-01-01"
     }
@@ -1219,10 +1340,12 @@
       {
        "time": "14:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47014",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/110909.jpg",
      "first_seen": "2000-01-01"
     }
@@ -1243,10 +1366,12 @@
       {
        "time": "19:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47011",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/110918.jpg",
      "first_seen": "2000-01-01"
     }
@@ -1267,10 +1392,12 @@
       {
        "time": "19:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47015",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/110910.jpg",
      "first_seen": "2000-01-01"
     }
@@ -1291,10 +1418,12 @@
       {
        "time": "14:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47016",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/110910.jpg",
      "first_seen": "2000-01-01"
     }
@@ -1315,10 +1444,12 @@
       {
        "time": "19:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=46992",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/110902.jpg",
      "first_seen": "2000-01-01"
     }
@@ -1339,10 +1470,12 @@
       {
        "time": "14:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=46993",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/110902.jpg",
      "first_seen": "2000-01-01"
     }
@@ -1363,10 +1496,12 @@
       {
        "time": "19:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=46994",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/110902.jpg",
      "first_seen": "2000-01-01"
     }
@@ -1387,10 +1522,12 @@
       {
        "time": "19:15",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47147",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/110911.jpg",
      "first_seen": "2000-01-01"
     }
@@ -1411,10 +1548,12 @@
       {
        "time": "17:00",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47012",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/110919.jpg",
      "first_seen": "2000-01-01"
     }
@@ -1435,10 +1574,12 @@
       {
        "time": "19:30",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=47767",
-       "screen": null
+       "screen": null,
+       "senior": false
       }
      ],
      "description": "",
+     "live": false,
      "poster_local": "posters/113253.jpg",
      "first_seen": "2000-01-01"
     }
