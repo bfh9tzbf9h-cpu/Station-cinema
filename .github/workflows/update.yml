@@ -2,8 +2,12 @@ name: Update listings
 
 on:
   schedule:
-    - cron: "0 5 * * *"   # every day at 05:00 UTC
+    - cron: "17 5 * * *"   # three times a day (UTC)
+    - cron: "17 10 * * *"
+    - cron: "17 15 * * *"
   workflow_dispatch:       # lets you run it by hand from the Actions tab
+  push:
+    paths: ["scraper/**"]
 
 permissions:
   contents: write
@@ -36,7 +40,7 @@ jobs:
           git config user.email "listings-bot@users.noreply.github.com"
           mkdir -p posters
           git add -A -- films.json posters
-          git diff --cached --quiet || (git commit -m "Update listings" && git push)
+          git diff --cached --quiet || (git commit -m "Update listings" && git pull --rebase && git push)
 
       # One small commit a month, even if reading the website is failing, so the repository never looks abandoned.
       - name: Monthly heartbeat

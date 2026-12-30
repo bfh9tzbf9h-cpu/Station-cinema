@@ -19,6 +19,8 @@ from html.parser import HTMLParser
 from urllib.parse import urljoin
 from zoneinfo import ZoneInfo
 
+import qr
+
 URL = "https://www.stationcinema.com/whatson"
 BASE = "https://www.stationcinema.com"
 OUT = "films.json"
@@ -37,7 +39,7 @@ TAB_RE = re.compile(
     r"(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec))$",
     re.I,
 )
-TIME_RE = re.compile(r"^(\d{1,2}):(\d{2})$")
+TIME_RE = re.compile(r"^(\d{1,2}):(\d{2})(?:\s*\(?(?:senior|live|12a as live)\)?)?$", re.I)
 MINS_RE = re.compile(r"(\d+)\s*min", re.I)
 EVENT_RE = re.compile(r"event/(\d+)")  # real links are relative: href="event/105952"
 TAB_FIND_RE = re.compile(
@@ -445,6 +447,15 @@ def extract_screen(html):
     return n if 1 <= n <= 9 else None
 
 
+TRAILER_RE = re.compile(r"""event_trailer-link["']\s*>\s*<a[^>]*?showTrailer\(\s*['"]\s*([A-Za-z0-9_-]{11})\s*['"]""")
+
+
+def extract_trailer(html):
+    """YouTube id from the film's own "Watch trailer" button."""
+    m = TRAILER_RE.search(html)
+    return m.group(1) if m else ""
+
+
 def enrich(data, prev):
     """Add 'description' to each film and 'screen' to each showing (best effort)."""
     start = time.time()
@@ -462,7 +473,9 @@ def enrich(data, prev):
     for d in data["days"][:DETAIL_DAYS]:
         for f in d["films"]:
             films.setdefault(f["id"], f["url"])
-    desc, first_html = {}, None
+    prev_trail = {f["id"]: f["trailer"] for d in (prev or {}).get("days", [])
+                  for f in d.get("films", []) if f.get("trailer")}
+    desc, trail, first_html = {}, {}, None
     for fid, url in films.items():
         if time.time() - start > BUDGET:
             print("Time budget reached; skipping remaining descriptions")
@@ -470,6 +483,7 @@ def enrich(data, prev):
         try:
             html = fetch(url, 20)
             first_html = first_html or html
+            trail[fid] = extract_trailer(html)
             text = extract_description(html)
             if text:
                 desc[fid] = text
@@ -488,8 +502,53 @@ def enrich(data, prev):
     for d in data["days"]:
         for f in d["films"]:
             f["description"] = desc.get(f["id"]) or prev_desc.get(f["id"], "")
+            # a page we read with no trailer button means there is no trailer now
+            vid = trail[f["id"]] if f["id"] in trail else prev_trail.get(f["id"], "")
+            if vid:
+                f["trailer"] = vid
+                f["qr"] = qr.svg_path("https://youtu.be/" + vid)
             for t in f["times"]:
                 t["screen"] = None  # screen numbers are not available on the cinema site
+
+
+PERF_RE = re.compile(r"perfcode=(\d+)", re.I)
+SPECIAL_PAGES = {"live": "/whatson/live", "senior": "/whatson/senior"}
+
+
+def perf(url):
+    m = PERF_RE.search(url or "")
+    return m.group(1) if m else None
+
+
+def mark_special(data, prev, fetcher=None):
+    """Tag senior screenings and live events using the site's own category pages.
+    Only showtimes listed against a film count, matched by booking code."""
+    fetcher = fetcher or fetch
+    old = {"live": set(), "senior": set()}
+    for d in (prev or {}).get("days", []):
+        for f in d.get("films", []):
+            for t in f.get("times", []):
+                if f.get("live"):
+                    old["live"].add(perf(t.get("url")))
+                if t.get("senior"):
+                    old["senior"].add(perf(t.get("url")))
+    codes = {}
+    for name, path in SPECIAL_PAGES.items():
+        try:
+            page = Page()
+            page.feed(fetcher(BASE + path))
+            page.close()
+            codes[name] = {perf(t["url"]) for f in page.films for t in f["times"]} - {None}
+            time.sleep(PAUSE)
+        except Exception as e:  # page unreachable: keep what we knew
+            print(f"  could not read {path}: {e}")
+            codes[name] = old[name] - {None}
+    for d in data["days"]:
+        for f in d["films"]:
+            f["live"] = any(perf(t["url"]) in codes["live"] for t in f["times"])
+            for t in f["times"]:
+                t["senior"] = perf(t["url"]) in codes["senior"]
+    print(f"Live showings found: {len(codes['live'])}; senior showings found: {len(codes['senior'])}")
 
 
 def diagnose(html):
@@ -553,6 +612,10 @@ def main():
                 enrich(data, prev)
             except Exception as e:  # never lose the listings because of the extras
                 print(f"Extras skipped: {e}")
+            try:
+                mark_special(data, prev)
+            except Exception as e:
+                print(f"Category marking skipped: {e}")
             try:
                 download_posters(data)
             except Exception as e:

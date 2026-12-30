@@ -84,6 +84,20 @@
   .sm { display:flex; align-items:center; gap:calc(.7 * var(--vw)); font-size:calc(2.2 * var(--vh)); color:var(--muted); }
   .sd { flex:1; min-height:0; overflow:hidden; position:relative; }
   .sdi { font-size:calc(3 * var(--vh)); line-height:1.38; opacity:.96; padding-bottom:calc(1 * var(--vh)); will-change:transform; }
+  .card, .info > * { flex-shrink:0; }
+  .card { overflow:hidden; flex-shrink:1; }
+  .meta { flex-wrap:wrap; }
+  .seniorb { border:.14em solid #8fd8ff; color:#8fd8ff; border-radius:2em; padding:.1em .6em; font-weight:800; letter-spacing:.05em; }
+  .tf { font-style:normal; font-size:.6em; font-weight:900; background:#8fd8ff; color:#3a0019; border-radius:.25em; padding:0 .35em; margin-top:.15em; }
+  .qr { display:flex; align-items:center; gap:calc(.7 * var(--vw)); margin-top:calc(.3 * var(--vh)); font-size:calc(1.7 * var(--vh)); line-height:1.25; color:var(--muted); }
+  .qr svg { flex:none; width:calc(8.5 * var(--vh)); height:calc(8.5 * var(--vh)); background:var(--cream); fill:#2a0012; border-radius:calc(.5 * var(--vh)); }
+  .soonh { flex:none; text-align:center; font-family:Georgia,serif; font-weight:700; font-size:calc(3.8 * var(--vh)); color:var(--gold); }
+  .soon { flex:1; min-height:0; display:grid; gap:calc(1.2 * var(--vh)) calc(.7 * var(--vw)); grid-template-columns:repeat(var(--c), minmax(0,1fr)); grid-template-rows:repeat(var(--r), minmax(0,calc(45 * var(--vh)))); align-content:center; }
+  .sc { display:flex; flex-direction:column; align-items:center; min-height:0; text-align:center; }
+  .scp { flex:1; min-height:0; width:100%; position:relative; }
+  .scp img { position:absolute; top:0; left:0; width:100%; height:100%; object-fit:contain; object-position:center bottom; }
+  .sct { flex:none; font-size:calc(1.9 * var(--vh)); line-height:1.15; font-weight:700; margin-top:calc(.5 * var(--vh)); display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden; }
+  .scd { flex:none; font-size:calc(1.8 * var(--vh)); color:var(--gold); }
   .rimg { height:1.7em; width:auto; display:block; }
   #prog { position:absolute; left:0; right:0; bottom:0; height:calc(5 * var(--vh)); }
   #track { position:absolute; left:0; right:0; bottom:calc(.5 * var(--vh)); height:calc(.35 * var(--vh)); background:var(--gold-soft);
@@ -288,16 +302,17 @@
     return true;
   }
   function isNew(f) { return !!(f.first_seen && f.first_seen > "2001" && f.first_seen >= addDays(londonNow().date, -7)); }
-  function hasAds(title) {
+  function hasAds(title, live) {
+    if (live) return false;
     for (var i = 0; i < settings.noAd.length; i++) {
       var k = String(settings.noAd[i]).trim(); if (!k) continue;
       if (new RegExp("\\b" + k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b", "i").test(title || "")) return false;
     }
     return true;
   }
-  function endTime(start, runtime, title) {
+  function endTime(start, runtime, title, live) {
     if (!runtime) return "";
-    var m = Math.round(secOf(start) / 60) + runtime + (hasAds(title) ? settings.adMin : 0);
+    var m = Math.round(secOf(start) / 60) + runtime + (hasAds(title, live) ? settings.adMin : 0);
     m = m % 1440;
     return ("0" + Math.floor(m / 60)).slice(-2) + ":" + ("0" + (m % 60)).slice(-2);
   }
@@ -327,6 +342,7 @@
 
   // ---------- carousel of descriptions
   function fit(s) {
+    if (!s.inner) return;
     var fs = 3.0, inner = s.inner;
     inner.style.fontSize = vh(fs);
     while (inner.offsetHeight > s.desc.clientHeight + 1 && fs > 2.3) { fs -= 0.1; inner.style.fontSize = vh(fs.toFixed(1)); }
@@ -334,6 +350,7 @@
   function startScroll(s) {   // if the text is still too long, glide it up slowly during the hold
     if (car.st) { clearTimeout(car.st); car.st = null; }
     var inner = s.inner;
+    if (!inner) return;
     inner.style.transition = "none"; inner.style.transform = "translateY(0)";
     var over = inner.offsetHeight - s.desc.clientHeight;
     if (over <= 2) return;
@@ -368,12 +385,39 @@
     if (car.slides.length > 1) p.className = "run";
     if (car.slides[i]) startScroll(car.slides[i]);
   }
+  // ---------- coming soon: the next live events
+  function shortTitle(t) { return String(t).replace(/^RBO [\d\/-]+:\s*/i, "").replace(/^Met Opera [\d\/-]+:\s*/i, "Met Opera: "); }
+  function comingSoon() {
+    var out = [], seen = {}, today = londonNow().date;
+    ((data && data.days) || []).forEach(function (d) {
+      if (d.date <= today) return;
+      d.films.filter(isShown).forEach(function (f) {
+        if (f.live && !seen[f.id]) { seen[f.id] = 1; out.push({ f: f, note: new Date(d.date + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" }) }); }
+      });
+    });
+    return out.slice(0, 9);
+  }
+  function soonSlide(items) {
+    var n = el("div", "slide"), g = el("div", "soon"), count = items.length;
+    var cols = count === 1 ? 1 : count <= 4 ? 2 : 3;
+    g.style.setProperty("--c", cols); g.style.setProperty("--r", Math.ceil(count / cols));
+    items.forEach(function (it) {
+      var c = el("div", "sc"), pic = el("div", "scp"), img = el("img");
+      img.alt = it.f.title; img.referrerPolicy = "no-referrer"; posterOf(it.f, img);
+      pic.appendChild(img); c.appendChild(pic);
+      c.appendChild(el("div", "sct", shortTitle(it.f.title))); c.appendChild(el("div", "scd", it.note));
+      g.appendChild(c);
+    });
+    n.appendChild(el("div", "soonh", "Coming soon")); n.appendChild(g);
+    return n;
+  }
   function setCarousel(films) {
     var withDesc = films.filter(function (f) { return f.description; });
     var side = document.getElementById("side");
-    var key = withDesc.map(function (f) { return f.id; }).join(",");
-    side.style.display = withDesc.length ? "" : "none";
-    if (key === car.key) return withDesc.length > 0;
+    var soon = comingSoon(), any = withDesc.length + soon.length > 0;
+    var key = withDesc.map(function (f) { return f.id + (f.trailer || ""); }).join(",") + "|" + soon.map(function (x) { return x.f.id + x.note; }).join(",");
+    side.style.display = any ? "" : "none";
+    if (key === car.key) return any;
     car.key = key;
     var keepId = car.ids[car.i];
     if (car.timer) { clearInterval(car.timer); car.timer = null; }
@@ -391,13 +435,24 @@
       if (isNew(f)) sm.appendChild(el("span", "newb", "NEW"));
       if (f.rating) sm.appendChild(ratingNode(f));
       if (f.runtime) sm.appendChild(el("span", null, fmtRuntime(f.runtime)));
-      st.appendChild(sm); sh.appendChild(st); n.appendChild(sh);
+      st.appendChild(sm);
+      if (f.qr && /^[Mhvz0-9 -]+$/.test(f.qr)) {
+        var q = el("div", "qr");
+        q.innerHTML = '<svg viewBox="-3 -3 35 35" shape-rendering="crispEdges" aria-label="Trailer QR code"><path d="' + f.qr + '"/></svg>';
+        q.appendChild(el("span", null, "Scan to watch the trailer"));
+        st.appendChild(q);
+      }
+      sh.appendChild(st); n.appendChild(sh);
       var sd = el("div", "sd"), sdi = el("div", "sdi", f.description); sd.appendChild(sdi); n.appendChild(sd);
       host.appendChild(n);
       var dot = el("i"); dots.appendChild(dot);
       car.slides.push({ node: n, dot: dot, desc: sd, inner: sdi });
     });
-    if (!withDesc.length) return false;
+    if (soon.length) {
+      var sn = soonSlide(soon), sdot = el("i"); host.appendChild(sn); dots.appendChild(sdot);
+      car.ids.push("soon"); car.slides.push({ node: sn, dot: sdot });
+    }
+    if (!car.slides.length) return false;
     car.slides.forEach(fit);
     var start = Math.max(0, car.ids.indexOf(keepId));
     showSlide(start);
@@ -408,6 +463,18 @@
   }
 
   // ---------- departures grid
+  // make the text as big as it can be without anything being cut off
+  function fitCards(base) {
+    var grid = document.getElementById("grid"), k = 1.16;
+    function fits() {
+      return cards.every(function (c) {
+        var info = c.dep.parentNode, kids = info.children, last = kids[kids.length - 1];
+        return last.offsetTop + last.offsetHeight - kids[0].offsetTop <= info.clientHeight;
+      });
+    }
+    grid.style.setProperty("--fs", vh((base * k).toFixed(2)));
+    while (k > 0.8 && !fits()) { k -= 0.02; grid.style.setProperty("--fs", vh((base * k).toFixed(2))); }
+  }
   function nextShow(f, isToday, now) {
     for (var i = 0; i < f.times.length; i++) {
       var s = secOf(f.times[i].time);
@@ -466,6 +533,7 @@
     grid.style.setProperty("--cols", L[0]); grid.style.setProperty("--rows", L[1]); grid.style.setProperty("--fs", vh(L[2]));
     grid.className = (hasSide && L[0] >= 3) || L[1] >= 6 ? "dense" : "";   // very busy day: drop the end times to keep titles readable
 
+    cards.base = L[2];
     films.forEach(function (f) {
       var card = el("div", "card"), pw = el("div", "pw"), img = el("img");
       img.alt = f.title; img.referrerPolicy = "no-referrer";
@@ -477,12 +545,14 @@
       if (isNew(f)) meta.appendChild(el("span", "newb", "NEW"));
       if (f.rating) meta.appendChild(ratingNode(f));
       if (f.runtime) meta.appendChild(el("span", null, fmtRuntime(f.runtime)));
+      if (f.times.some(function (t) { return t.senior; })) meta.appendChild(el("span", "seniorb", "SENIOR SCREENING"));
       info.appendChild(meta);
       var dep = el("div", "dep"); info.appendChild(dep);
       var times = el("div", "times"), chips = [];
       f.times.forEach(function (t) {
         var c = el("span", "t"); c.appendChild(el("span", null, t.time));
-        var en = endTime(t.time, f.runtime, f.title); if (en) c.appendChild(el("i", "te", "Ends " + en));
+        var en = endTime(t.time, f.runtime, f.title, f.live); if (en) c.appendChild(el("i", "te", "Ends " + en));
+        if (t.senior) c.appendChild(el("i", "tf", "SENIOR"));
         times.appendChild(c); chips.push({ node: c, time: t.time });
       });
       info.appendChild(times); card.appendChild(info); grid.appendChild(card);
@@ -511,6 +581,7 @@
       if (label.getAttribute("data-t") !== txt) { label.setAttribute("data-t", txt); label.textContent = txt; }
     }
     updateLive(now);
+    if (day && cards.length && !cards.fitted) { cards.fitted = true; fitCards(cards.base); }
     updateSeason(now);
     if (wxAt && Date.now() - wxAt > 4 * 3600000) { document.getElementById("wx").style.display = "none"; }
 
@@ -737,6 +808,13 @@
   })();
   load(); loadSettings(); loadWeather();
   setInterval(tick, 1000);              // clock, countdowns, rolling to the next day
+  // once a night, reload to pick up any fixes to the screen itself (only if the internet is there)
+  var loadedOn = londonNow().date;
+  setInterval(function () {
+    var n = londonNow();
+    if (n.date === loadedOn || n.sec < 4 * 3600) return;
+    fetch("index.html?v=" + Date.now(), { cache: "no-store" }).then(function (r) { if (r.ok) location.reload(); }).catch(function () {});
+  }, 15 * 60 * 1000);
   window.addEventListener("online", function () { loadDelay = 15000; load(); });
   try { if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(function () {}); } catch (e) {}
   window.addEventListener("resize", function () { scaleBox(); car.slides.forEach(fit); if (car.slides[car.i]) startScroll(car.slides[car.i]); });
