@@ -520,6 +520,18 @@ def perf(url):
     return m.group(1) if m else None
 
 
+class BookingLinks(HTMLParser):
+    """Booking codes from every link on a page, however the page is laid out."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.codes = set()
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            self.codes.update(PERF_RE.findall(" ".join(v for _, v in attrs if v)))
+
+
 def mark_special(data, prev, fetcher=None):
     """Tag senior screenings and live events using the site's own category pages.
     Only showtimes listed against a film count, matched by booking code."""
@@ -535,10 +547,11 @@ def mark_special(data, prev, fetcher=None):
     codes = {}
     for name, path in SPECIAL_PAGES.items():
         try:
-            page = Page()
-            page.feed(fetcher(BASE + path))
-            page.close()
-            codes[name] = {perf(t["url"]) for f in page.films for t in f["times"]} - {None}
+            links = BookingLinks()
+            links.feed(fetcher(BASE + path))
+            links.close()
+            codes[name] = links.codes
+            print(f"  {path}: {len(links.codes)} booking links")
             time.sleep(PAUSE)
         except Exception as e:  # page unreachable: keep what we knew
             print(f"  could not read {path}: {e}")
