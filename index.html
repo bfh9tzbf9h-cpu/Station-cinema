@@ -876,6 +876,16 @@
     if (n.date === loadedOn || n.sec < 4 * 3600) return;
     fetch("index.html?v=" + Date.now(), { cache: "no-store" }).then(function (r) { if (r.ok) location.reload(); }).catch(function () {});
   }, 15 * 60 * 1000);
+  // and every 10 minutes, reload if the screen itself has been changed
+  var pageCopy = null;
+  function checkPage() {
+    fetch("index.html?v=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.ok ? r.text() : null; }).then(function (t) {
+      if (!t || t.indexOf("</html>") < 0) return;
+      if (pageCopy === null) pageCopy = t; else if (t !== pageCopy) location.reload();
+    }).catch(function () {});
+  }
+  checkPage();
+  setInterval(checkPage, 10 * 60 * 1000);
   window.addEventListener("online", function () { loadDelay = 15000; load(); });
   try { if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(function () {}); } catch (e) {}
   window.addEventListener("resize", function () { scaleBox(); car.slides.forEach(fit); if (car.slides[car.i]) startScroll(car.slides[car.i]); });
