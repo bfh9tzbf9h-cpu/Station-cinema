@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T06:07:03+00:00",
+ "generated": "2026-12-31T10:56:29+00:00",
  "source": "https://www.stationcinema.com/whatson",
  "days": [
   {
@@ -14,12 +14,6 @@
      "rating_img": "https://www.stationcinema.com/ratings/UK/12Asml.png",
      "runtime": 151,
      "times": [
-      {
-       "time": "11:00",
-       "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49076",
-       "screen": null,
-       "senior": false
-      },
       {
        "time": "14:45",
        "url": "https://stationcinema.admit-one.eu/seats/?perfCode=49075",
