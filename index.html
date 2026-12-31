@@ -135,6 +135,7 @@
   #fx.summer::before { content:""; position:absolute; top:calc(-30 * var(--vh)); right:calc(-18 * var(--vh)); width:calc(70 * var(--vh)); height:calc(70 * var(--vh)); border-radius:50%;
     background:radial-gradient(circle, rgba(255,214,120,.16), rgba(255,214,120,0) 65%); }
   .p.ice { border-radius:12%; background:rgba(205,230,255,.7); box-shadow:0 0 calc(.6 * var(--vh)) rgba(190,225,255,.6); transform:rotate(45deg); }
+  #fx.newyear { z-index:2; mix-blend-mode:screen; }   /* in front, but only ever brightens, so text stays readable */
   #fx canvas { position:absolute; top:0; left:0; width:100%; height:100%; }
   #nye { display:none; flex:1; align-self:stretch; min-width:0; margin:0 calc(1.5 * var(--vw)); }
   #nye canvas { display:block; width:100%; height:100%; }
@@ -778,21 +779,23 @@
   // fireworks: rockets climb, burst, and the sparks trail and fall
   var fwFrame = null;
   function fireworks(host) {
-    var cv = document.createElement("canvas"), g = cv.getContext("2d"), rockets = [], sparks = [], last = 0, next = 0;
+    var cv = document.createElement("canvas"), g = cv.getContext("2d"), rockets = [], sparks = [], last = 0, next = 0, nextBig = 8;
     host.appendChild(cv);
     var cols = [45, 350, 195, 130, 315, 25, 265];
-    function launch(W, H) {
-      var top = rnd(.14, .45) * H, grav = H * .55;
-      rockets.push({ x: rnd(.08, .92) * W, y: H, vx: rnd(-.03, .03) * W, vy: -Math.sqrt(2 * grav * (H - top)), h: cols[Math.floor(Math.random() * cols.length)] });
+    function launch(W, H, big) {
+      var top = (big ? rnd(.3, .45) : rnd(.14, .45)) * H, grav = H * .55;
+      rockets.push({ big: big, x: (big ? rnd(.3, .7) : rnd(.08, .92)) * W, y: H, vx: rnd(-.03, .03) * W, vy: -Math.sqrt(2 * grav * (H - top)), h: cols[Math.floor(Math.random() * cols.length)] });
     }
     function burst(r, H) {
-      var n = 130, ring = Math.random() < .25, gold = Math.random() < .2, i;
+      var big = r.big, n = big ? 320 : 130, ring = Math.random() < .25, i;
+      var base = rnd(0, 360), mix = [base, base + 120, base + 240];      // three well-spread colours in every burst
       for (i = 0; i < n; i++) {
-        var a = Math.PI * 2 * i / n + rnd(-.03, .03), v = H * .34 * (ring ? rnd(.93, 1) : Math.sqrt(Math.random()));
-        var life = gold ? rnd(1.8, 2.8) : rnd(1.1, 1.9);
-        sparks.push({ x: r.x, y: r.y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, h: gold ? 42 : r.h, l: life, max: life });
+        var a = Math.PI * 2 * i / n + rnd(-.03, .03), j = Math.floor(Math.random() * 3);
+        var reach = ring && !big ? rnd(.93, 1) : Math.sqrt(Math.random()), v = H * (big ? .85 : .34) * reach;
+        var life = big ? rnd(2, 3.2) : rnd(1.1, 1.9);
+        sparks.push({ x: r.x, y: r.y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, h: mix[j] % 360, l: life, max: life, w: big ? 1.6 : 1 });
       }
-      sparks.push({ flash: true, x: r.x, y: r.y, h: r.h, l: .25, max: .25 });
+      sparks.push({ flash: true, x: r.x, y: r.y, h: r.h, l: big ? .5 : .25, max: big ? .5 : .25, size: big ? .55 : .2 });
     }
     function frame(t) {
       if (!cv.parentNode) return;
@@ -803,8 +806,9 @@
       if (!(dt > 0)) return;
       g.globalCompositeOperation = "destination-out";       // fade the old frame to leave trails
       g.fillStyle = "rgba(0,0,0," + Math.min(1, dt * 9) + ")"; g.fillRect(0, 0, W, H);
-      g.globalCompositeOperation = "lighter"; g.lineCap = "round";
-      next -= dt;
+      g.globalCompositeOperation = "source-over"; g.lineCap = "round";
+      next -= dt; nextBig -= dt;
+      if (nextBig <= 0) { launch(W, H, true); nextBig = rnd(18, 28); }
       if (next <= 0) { launch(W, H); if (Math.random() < .3) launch(W, H); next = rnd(.8, 2.0); }
       rockets = rockets.filter(function (r) {
         var x = r.x, y = r.y;
@@ -818,15 +822,15 @@
         p.l -= dt; if (p.l <= 0) return false;
         var k = p.l / p.max;
         if (p.flash) {
-          var glow = g.createRadialGradient(p.x, p.y, 0, p.x, p.y, H * .2);
-          glow.addColorStop(0, "hsla(" + p.h + ",100%,75%," + (.35 * k) + ")"); glow.addColorStop(1, "hsla(" + p.h + ",100%,60%,0)");
-          g.fillStyle = glow; g.fillRect(p.x - H * .2, p.y - H * .2, H * .4, H * .4);
+          var glow = g.createRadialGradient(p.x, p.y, 0, p.x, p.y, H * p.size);
+          glow.addColorStop(0, "hsla(" + p.h + ",100%,75%," + (.2 * k) + ")"); glow.addColorStop(1, "hsla(" + p.h + ",100%,60%,0)");
+          g.fillStyle = glow; g.fillRect(p.x - H * p.size, p.y - H * p.size, H * p.size * 2, H * p.size * 2);
           return true;
         }
         var x = p.x, y = p.y, drag = Math.pow(.18, dt);
         p.vx *= drag; p.vy = p.vy * drag + H * .12 * dt; p.x += p.vx * dt; p.y += p.vy * dt;
         var alpha = k < .35 ? k / .35 * (Math.random() < .3 ? .2 : 1) : 1;   // twinkle as they die
-        g.strokeStyle = "hsla(" + p.h + ",100%," + (55 + 35 * k) + "%," + alpha + ")"; g.lineWidth = H * .0038 * (.5 + k);
+        g.strokeStyle = "hsla(" + p.h + ",100%," + (55 + 15 * k) + "%," + alpha + ")"; g.lineWidth = H * .0038 * (.5 + k) * p.w;
         g.beginPath(); g.moveTo(x, y); g.lineTo(p.x, p.y); g.stroke();
         return true;
       });
