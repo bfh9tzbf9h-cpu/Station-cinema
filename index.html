@@ -808,7 +808,7 @@
       g.fillStyle = "rgba(0,0,0," + Math.min(1, dt * 9) + ")"; g.fillRect(0, 0, W, H);
       g.globalCompositeOperation = "source-over"; g.lineCap = "round";
       next -= dt; nextBig -= dt;
-      if (nextBig <= 0) { launch(W, H, true); nextBig = rnd(40, 60); }
+      if (nextBig <= 0) { launch(W, H, true); nextBig = 100; }
       if (next <= 0) { launch(W, H); next = rnd(3, 6); }
       rockets = rockets.filter(function (r) {
         var x = r.x, y = r.y;
